@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#081523">
 <title>Legal Crime 2027 — Coming soon to iPhone and Android</title>
-<meta name="description" content="Run a crew across Prohibition-era New York. Preview the characters and boroughs of an independent mobile strategy game in development.">
+<meta name="description" content="Challenge a rival boss in Little Italy. Preview the solo prototype, crew and city art for a turn-based strategy game coming to iPhone and Android.">
 <meta property="og:title" content="Legal Crime 2027 · Coming soon">
-<meta property="og:image" content="https://calke96861.github.io/LegalCrime2027-Releases/art/Rooftop.jpg">
+<meta property="og:image" content="https://calke96861.github.io/LegalCrime2027-Releases/art/Mulberry.jpg">
 <meta property="og:type" content="website">
 <link rel="preload" href="fonts/Limelight-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preload" href="fonts/BarlowCondensed-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
@@ -23,9 +23,9 @@ header{min-height:72px;border-bottom:1px solid var(--line);background:#071320}
 .logo{font:22px Limelight,Georgia,serif;letter-spacing:-2px;color:var(--g);border:1px solid;line-height:40px;text-align:center;width:42px;box-shadow:inset 0 0 0 3px #071320,inset 0 0 0 4px var(--line)}
 nav a,.kicker,.button,figcaption{font:600 16px/1.3 Barlow,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}
 nav a{padding-block:15px}nav a:hover,footer a:hover{color:var(--g)}
-.hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(575px,54vw,940px);border-bottom:1px solid var(--line)}
+.hero{position:relative;justify-content:flex-end;isolation:isolate;display:flex;align-items:center;min-height:clamp(575px,54vw,940px);border-bottom:1px solid var(--line)}
 .hero img,.hero:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.hero:after{content:"";background:linear-gradient(90deg,#061320f7,rgba(6,19,32,.73) 30%,transparent 57%),linear-gradient(0deg,#08152398,transparent 30%);z-index:-1}
+.hero:after{content:"";background:linear-gradient(270deg,#061320f7,rgba(6,19,32,.73) 30%,transparent 57%),linear-gradient(0deg,#08152398,transparent 30%);z-index:-1}
 .intro{padding-block:50px;width:40vw;max-width:600px}
 .kicker{color:var(--g);letter-spacing:.23em}
 h1,h2{font:400 1em Limelight,Georgia,serif}
@@ -54,12 +54,12 @@ dialog::backdrop{background:#020a12ed}dialog img{display:block;max-width:94vw;ma
 .tools{display:flex;align-items:center;justify-content:space-between;padding:6px;gap:10px;flex-wrap:wrap}
 button{border:1px solid var(--line);background:#122538;color:var(--g);min-height:48px;min-width:48px;font-size:20px;cursor:pointer}
 @media(max-width:800px){
-.intro{width:48vw}.hero img{object-position:57% center}.hero:after{background:linear-gradient(90deg,#061320f7,rgba(6,19,32,.76) 38%,transparent 72%)}
+.intro{width:48vw}.hero img{object-position:19% center}.hero:after{background:linear-gradient(270deg,#061320f7,rgba(6,19,32,.76) 38%,transparent 72%)}
 #releases,footer{align-items:flex-start;flex-direction:column}.grid{grid-template-columns:1fr 1fr;gap:18px 12px}figure,figure:last-child{grid-column:auto;grid-row:auto}figure:last-child img{aspect-ratio:16/9;object-position:50% 60%}
 }
 @media(max-width:600px){
 header{min-height:62px}nav{gap:16px}nav a{font-size:13px;letter-spacing:.06em}.logo{font-size:19px;width:35px;line-height:33px}
-.hero{display:block;padding-top:65vw;min-height:0}.hero img{height:76vw;object-position:right top}.hero:after{background:linear-gradient(transparent 44vw,#081523 76vw)}
+.hero{display:block;padding-top:65vw;min-height:0}.hero img{height:76vw;object-position:left top}.hero:after{background:linear-gradient(transparent 44vw,#081523 76vw)}
 .intro{width:100%;padding:0 0 40px;text-align:center;max-width:none}
 h1{font-size:14.5vw;line-height:1;margin:15px 0 10px}h1 span{display:block}
 .year,.lead{margin-inline:auto}.lead{margin-block:15px 22px}.kicker{font-size:14px}
@@ -68,6 +68,12 @@ figcaption{font-size:15px}.tools{font-size:12px;gap:4px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}figure img{transition:none}}
 
+.feature{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:4vw}
+.feature figure,.feature figure:last-child{grid-area:auto}
+.feature figure img,.feature figure:last-child img{aspect-ratio:auto}
+.feature p{color:#ccdae1;max-width:54ch;text-wrap:pretty}
+.feature strong{color:#fff1d5}
+@media(max-width:800px){.feature{grid-template-columns:1fr;gap:24px}}
 #game{padding-block:clamp(42px,6vw,92px);background:linear-gradient(155deg,#132e3b,#0b1c2e);border-bottom:1px solid var(--line)}
 .game-copy{max-width:1440px;margin:auto}
 .game-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;margin-top:36px}
@@ -82,30 +88,42 @@ a:focus-visible{outline-offset:2px}
 </style>
 </head>
 <body id="top">
-<header><a class="logo" href="#top" aria-label="Legal Crime home">LC</a><nav><a href="#game">The game</a><a href="#gallery">Concept art</a><a href="#releases">Releases</a></nav></header>
+<header><a class="logo" href="#top" aria-label="Legal Crime home">LC</a><nav><a href="#game">Little Italy</a><a href="#gallery">Concept art</a><a href="#releases">Releases</a></nav></header>
 <main>
 <section class="hero">
-<img src="art/Rooftop.jpg" alt="Three members of the crew on a Brooklyn rooftop overlooking the East River at sunset" fetchpriority="high">
+<img src="art/Mulberry.jpg" alt="A boss looks down Mulberry Street past festival flags, fire escapes and rooftop water tanks at sunset" fetchpriority="high">
 <div class="intro">
 <div class="kicker">Coming soon &nbsp;◆&nbsp; iPhone &amp; Android</div>
 <h1>LEGAL <span>CRIME</span></h1>
 <div class="year">2027</div>
-<p class="lead">New York, 1927. Your collector has the cash. A rival crew has the next block. Who do you send to get him home?</p>
-<a class="button" href="#game">Explore the city <span aria-hidden="true">↓</span></a>
+<p class="lead">New York, 1927. Two bosses. One neighborhood. How much of Little Italy can you hold?</p>
+<a class="button" href="#game">See the first match <span aria-hidden="true">↓</span></a>
 </div>
 </section>
 <section id="game">
 <div class="game-copy">
-<div class="kicker">Real-time strategy</div>
-<h2>One crew. Five boroughs.</h2>
+<div class="feature">
+<div>
+<div class="kicker">Solo prototype &nbsp;◆&nbsp; Turn-based strategy</div>
+<h2>Little Italy</h2>
+<p>Take on one computer rival. Each boss starts with two gangsters and empty pockets. The corner shops are easy money. The bigger prize is in the middle of the neighborhood, where a shopkeeper might call the police.</p>
+<p style="margin-top:1em">Choose your opponent’s skill level from <strong>Beginner, Novice, Advanced</strong> or <strong>Expert</strong>.</p>
+</div>
+<figure><a href="art/Italy-Play.png"><img loading="lazy" src="art/Italy-Play.png" alt="Little Italy on the Mac with Leo selected, Vince ready and eight shops between rival headquarters"></a><figcaption>Little Italy &nbsp; / &nbsp; Mac prototype</figcaption></figure>
+</div>
 <div class="game-grid">
-<article><h3><span>01 &nbsp; / &nbsp; The crew</span>Split the team</h3><p>Leo is heading to the market with Vince. Trouble breaks out by the theater. Send Vince back to cover the collector while Leo finishes the job.</p></article>
-<article><h3><span>02 &nbsp; / &nbsp; The money</span>Make payday</h3><p>The shop has $50 waiting. Your collector picks it up automatically. Until he reaches headquarters, every dollar in that satchel is at risk.</p></article>
-<article><h3><span>03 &nbsp; / &nbsp; The city</span>Watch the bridges</h3><p>Our vision for New York stretches from the Brooklyn waterfront to the Bronx. Zoom out to study the crossings, then follow a single crew down to street level.</p></article>
+<article><h3><span>01 &nbsp; / &nbsp; The crew</span>Two actions each</h3><p>Choose Leo or Vince, then tap a highlighted block. Spend an action to move, demand a cut from a shop or attack. Check the crew panel to see who still has a move.</p></article>
+<article><h3><span>02 &nbsp; / &nbsp; The money</span>Wait for payday</h3><p>Collectors bring in the cash automatically after both bosses take a turn. Money from a distant shop can take several rounds to reach headquarters. Only then can you spend it.</p></article>
+<article><h3><span>03 &nbsp; / &nbsp; The police</span>Get off the block</h3><p>If a shopkeeper calls the cops, move your gangster away before the deadline or lose them to an arrest. Set aside a share of incoming cash to lower the risk.</p></article>
 </div>
 </div>
 </section>
 <section id="gallery">
+<div class="feature" style="margin-bottom:3rem">
+<figure><a href="art/Italy-Title.jpg"><img loading="lazy" src="art/Italy-Title.jpg" alt="The green and gold main menu overlooking Mulberry Street at sunset"></a><figcaption>Opening menu &nbsp; / &nbsp; Mac prototype</figcaption></figure>
+<div><div class="kicker">Explosive Designs</div><h2>Faces on the street</h2>
+<p>Look for Leo’s flat cap and Vince’s fedora. Tap either portrait to find him on the map. Gold dots show his remaining actions. When the block gets crowded, Next takes you straight to someone who can still act.</p></div>
+</div>
 <div class="kicker">Concept art</div><h2>From the docks to Broadway</h2>
 <p>Select an illustration to see it in full. These early concepts show where the game is headed.</p>
 <div class="grid">
@@ -121,8 +139,8 @@ a:focus-visible{outline-offset:2px}
 <a class="button" href="https://github.com/calke96861/LegalCrime2027-Releases/releases">GitHub Releases <span aria-hidden="true">↗</span></a>
 </section>
 </main>
-<footer><p>Legal Crime 2027 is a working title. Independent project unaffiliated with Byte Enchanters.<br>AI-generated concept art. Final gameplay and visuals may change.</p><a href="#top">Back to top ↑</a></footer>
-<dialog aria-label="Concept art viewer">
+<footer><p>Legal Crime 2027 is a working title. Independent project unaffiliated with Byte Enchanters.<br>Concept illustrations include AI-generated art. Gameplay and visuals may change.</p><a href="#top">Back to top ↑</a></footer>
+<dialog aria-label="Image viewer">
 <img alt="" id="large">
 <div class="tools"><button aria-label="Previous artwork">←</button><span aria-live="polite"></span><button aria-label="Next artwork">→</button><button aria-label="Close viewer">×</button></div>
 </dialog>

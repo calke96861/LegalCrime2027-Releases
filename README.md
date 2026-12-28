@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="art/Rooftop.jpg" width="100%" alt="Leo, Vince and the sniper watch the East River at sunset"></a>
+<a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="art/Mulberry.jpg" width="100%" alt="A boss overlooks Little Italy at sunset"></a>
 
 # Legal Crime 2027
 
@@ -10,13 +10,19 @@
 
 </div>
 
-## New York, 1927
+## Little Italy, New York · 1927
 
-Your collector has the cash. A rival crew has the next block. Who do you send to get him home?
+[![Solo prototype on Mac](art/Italy-Play.png)](art/Italy-Play.png)
 
-Legal Crime 2027 is an independent real-time strategy game in development for phones. Give orders to an entire crew or pull one person away while the others keep moving. A shop can earn money all day, but you can only spend it once your collector gets back to headquarters.
+[View the opening menu](art/Italy-Title.jpg)
 
-[![A rainy night outside the theater](art/Marquee.jpg)](art/Marquee.jpg)
+Our first solo prototype pits you against one computer boss in a turn-based fight for the neighborhood. Pick **Beginner**, **Novice**, **Advanced** or **Expert**. Both crews start with two gangsters and no cash.
+
+- **Crew** — Choose a gangster and tap a highlighted block. Each gangster gets two actions per turn.
+- **Income** — Collectors take cash back to headquarters automatically. Distant shops take longer to pay.
+- **Police** — A shopkeeper can call the cops. Leave the block in time to avoid arrest, or commit a share of your income in advance to reduce the risk.
+
+[See the Little Italy preview](https://calke96861.github.io/LegalCrime2027-Releases/#game)
 
 ## Meet the crew
 
@@ -44,6 +50,6 @@ There are no public downloads yet. Select **Watch → Custom → Releases** abov
 
 ---
 
-Legal Crime 2027 is a working title for an independent project unaffiliated with Byte Enchanters. Images are AI-generated concept art. Final gameplay and visuals may change.
+Legal Crime 2027 is a working title for an independent project unaffiliated with Byte Enchanters. Concept illustrations include AI-generated art. Final gameplay and visuals may change.
 
 Website typography uses [Limelight](fonts/limelight-OFL.txt) and [Barlow Condensed](fonts/barlowcondensed-OFL.txt) under the SIL Open Font License.
