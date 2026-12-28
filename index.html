@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#081523">
-<title>Legal Crime 2027 — Coming soon to iPhone and Android</title>
-<meta name="description" content="Challenge a rival boss in Little Italy. Preview the solo prototype, crew and city art for a turn-based strategy game coming to iPhone and Android.">
-<meta property="og:title" content="Legal Crime 2027 · Coming soon">
+<title>Legal Crime 2027 — Little Italy public playtest</title>
+<meta name="description" content="Challenge a rival boss in Little Italy. Preview the solo prototype, crew and city art for a turn-based strategy game for Android and iPhone.">
+<meta property="og:title" content="Legal Crime 2027 · Public playtest">
 <meta property="og:image" content="https://calke96861.github.io/LegalCrime2027-Releases/art/Mulberry.jpg">
 <meta property="og:type" content="website">
 <link rel="preload" href="fonts/Limelight-Regular.ttf" as="font" type="font/ttf" crossorigin>
@@ -85,26 +85,54 @@ a:focus-visible{outline-offset:2px}
 .release-link{font-weight:bold;text-decoration:underline;text-underline-offset:4px;color:var(--g)}
 @media(max-width:800px){.game-grid{grid-template-columns:1fr;gap:26px}.game-grid article{padding-top:18px}.intro .kicker{letter-spacing:.12em}}
 @media(max-width:370px){nav{gap:10px}nav a{font-size:12px}header{gap:10px}.tools span{max-width:110px}}
+#releases{display:block;background:linear-gradient(130deg,#0d2b2b,#0a1c27)}
+#releases .kicker{color:var(--g)}
+#releases p{max-width:75ch}
+.installs{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:28px 0 20px}
+.install{padding:clamp(18px,3vw,38px);border:1px solid #c59a56;border-radius:5px;background:#081c22;display:flex;flex-direction:column}
+.install h3{font:400 clamp(24px,3vw,40px) Limelight,Georgia;margin:0 0 8px;color:#ffdfa6}
+.install details{margin:14px 0 20px;flex:1;color:#e4ddce}
+.install summary{cursor:pointer;padding:12px 0;color:#87e8c2;font-weight:bold}
+.install ol{padding-left:20px;margin:0 0 12px}
+.install li+li{margin-top:.6rem}
+.install .button{justify-content:center;text-align:center;letter-spacing:.08em}
+.button{background:#10583f;color:#ffedbd;border:2px solid #e1ad60;box-shadow:inset 0 0 0 3px #082f2a,inset 0 0 0 4px #b39152;border-radius:10px}
+.button:hover{background:#147352}
+@media(max-width:700px){.installs{grid-template-columns:1fr;gap:14px}}
 </style>
 </head>
 <body id="top">
-<header><a class="logo" href="#top" aria-label="Legal Crime home">LC</a><nav><a href="#game">Little Italy</a><a href="#gallery">Concept art</a><a href="#releases">Releases</a></nav></header>
+<header><a class="logo" href="#top" aria-label="Legal Crime home">LC</a><nav><a href="#releases">Downloads</a><a href="#game">Play</a><a href="#gallery">Gallery</a></nav></header>
 <main>
 <section class="hero">
 <img src="art/Mulberry.jpg" alt="A boss looks down Mulberry Street past festival flags, fire escapes and rooftop water tanks at sunset" fetchpriority="high">
 <div class="intro">
-<div class="kicker">Coming soon &nbsp;◆&nbsp; iPhone &amp; Android</div>
+<div class="kicker">Public playtest &nbsp;◆&nbsp; Build 01</div>
 <h1>LEGAL <span>CRIME</span></h1>
 <div class="year">2027</div>
 <p class="lead">New York, 1927. Two bosses. One neighborhood. How much of Little Italy can you hold?</p>
-<a class="button" href="#game">See the first match <span aria-hidden="true">↓</span></a>
+<a class="button" href="#releases">Get the playtest <span aria-hidden="true">↓</span></a>
 </div>
+</section>
+<section id="releases" aria-labelledby="download-heading">
+<div class="kicker">Explosive Designs &nbsp;◆&nbsp; 0.1.0 &nbsp; / &nbsp; Build 01</div>
+<h2 id="download-heading">Play Little Italy</h2>
+<p>One neighborhood. One computer rival. Choose a phone below to try the first offline match. These early builds have passed packaging checks. Neither has been tested on a physical phone yet.</p>
+<div class="installs">
+<article class="install"><h3>Android</h3><p>Test APK · 40.2 MB · ARM64 phones<br>Android 7.0 or later with OpenGL ES 3.</p>
+<details><summary>Android installation guide</summary><ol><li>Download the APK on your phone. Open LegalCrime2027.apk from Downloads.</li><li>Review any Android security prompts. If you don’t trust the source, cancel installation.</li><li>Tap Install and open Legal Crime 2027. Select Single Player, then Beginner.</li></ol></details>
+<a class="button" href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.1/LegalCrime2027.apk">Download APK ↓</a></article>
+<article class="install"><h3>iPhone</h3><p>Unsigned IPA · 32.7 MB · iOS 15 or later<br><strong>Requires signing before installation.</strong></p>
+<details><summary>iPhone signing guide</summary><ol><li>Save LegalCrime2027-unsigned.ipa to Files.</li><li>Use your existing iOS signing method to sign the file for your device. The download alone cannot install the game.</li><li>Follow your signing provider’s instructions to install. If you don’t have a signing method, wait for a future distribution option.</li></ol></details>
+<a class="button" href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.1/LegalCrime2027-unsigned.ipa">Download unsigned IPA ↓</a></article>
+</div>
+<p><a class="release-link" href="https://github.com/calke96861/LegalCrime2027-Releases/releases/tag/v0.1.0-playtest.1">Release notes and file checksums ↗</a></p>
 </section>
 <section id="game">
 <div class="game-copy">
 <div class="feature">
 <div>
-<div class="kicker">Solo prototype &nbsp;◆&nbsp; Turn-based strategy</div>
+<div class="kicker">What’s in build 01 &nbsp;◆&nbsp; Solo strategy</div>
 <h2>Little Italy</h2>
 <p>Take on one computer rival. Each boss starts with two gangsters and empty pockets. The corner shops are easy money. The bigger prize is in the middle of the neighborhood, where a shopkeeper might call the police.</p>
 <p style="margin-top:1em">Choose your opponent’s skill level from <strong>Beginner, Novice, Advanced</strong> or <strong>Expert</strong>.</p>
@@ -133,11 +161,6 @@ a:focus-visible{outline-offset:2px}
 <figure><a href="art/Neighborhood.jpg"><img loading="lazy" src="art/Neighborhood.jpg" alt="A neighborhood of warehouses, shops and elevated rail tracks"></a><figcaption>The market route</figcaption></figure>
 <figure><a href="art/Boroughs.jpg"><img loading="lazy" src="art/Boroughs.jpg" alt="A stylized map of New York Harbor with Lower Manhattan selected"></a><figcaption>Five boroughs</figcaption></figure>
 </div></section>
-<section id="releases">
-<div><div class="kicker">iPhone &amp; Android</div><h2>Coming soon</h2>
-<p>No public builds are available yet. For an alert when the first build arrives, open the <a class="release-link" href="https://github.com/calke96861/LegalCrime2027-Releases">release repository</a> and choose <strong>Watch → Custom → Releases</strong>.</p></div>
-<a class="button" href="https://github.com/calke96861/LegalCrime2027-Releases/releases">GitHub Releases <span aria-hidden="true">↗</span></a>
-</section>
 </main>
 <footer><p>Legal Crime 2027 is a working title. Independent project unaffiliated with Byte Enchanters.<br>Concept illustrations include AI-generated art. Gameplay and visuals may change.</p><a href="#top">Back to top ↑</a></footer>
 <dialog aria-label="Image viewer">

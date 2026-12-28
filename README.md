@@ -4,7 +4,13 @@
 
 # Legal Crime 2027
 
-**Coming soon to iPhone and Android**
+**Little Italy · Public playtest · 0.1.0 (1)**
+
+[Android test APK](https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.1/LegalCrime2027.apk) &nbsp; ◆ &nbsp; [Unsigned iPhone IPA](https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.1/LegalCrime2027-unsigned.ipa)
+
+**The iPhone download requires signing before installation.** Both packages are awaiting phone testing.
+
+[Installation guides](https://calke96861.github.io/LegalCrime2027-Releases/#releases)
 
 [Visit the website](https://calke96861.github.io/LegalCrime2027-Releases/) &nbsp; ◆ &nbsp; [Full gallery](https://calke96861.github.io/LegalCrime2027-Releases/#gallery) &nbsp; ◆ &nbsp; [Releases](https://github.com/calke96861/LegalCrime2027-Releases/releases)
 
@@ -39,14 +45,9 @@ From the red cap on the docks to the white suit at headquarters, each of these t
 
 [View the five-borough map in portrait](art/Boroughs.jpg)
 
-## Get the first build
+## Build 01
 
-There are no public downloads yet. Select **Watch → Custom → Releases** above to get GitHub notifications. Check [release notes](https://github.com/calke96861/LegalCrime2027-Releases/releases) for device requirements and installation steps once testing begins.
-
-| Platform | Status |
-| --- | --- |
-| Android | APK pending |
-| iPhone | Test distribution pending |
+Android requires ARM64, Android 7.0 or later and OpenGL ES 3. The unsigned iPhone package requires iOS 15 or later and a signing method. [Read the release notes and verify file checksums](https://github.com/calke96861/LegalCrime2027-Releases/releases/tag/v0.1.0-playtest.1).
 
 ---
 
