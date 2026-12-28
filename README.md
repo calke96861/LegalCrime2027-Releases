@@ -6,9 +6,9 @@
 
 # Legal Crime 2027
 
-**Little Italy · Public playtest · 0.1.0 (2)**
+**Little Italy · Public playtest · 0.1.0 (3)**
 
-[Android test APK](https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.2/LegalCrime2027.apk) &nbsp; ◆ &nbsp; [Unsigned iPhone IPA](https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.2/LegalCrime2027-unsigned.ipa)
+[Android test APK](https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.3/LegalCrime2027.apk) &nbsp; ◆ &nbsp; [Unsigned iPhone IPA](https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.3/LegalCrime2027-unsigned.ipa)
 
 **The iPhone download requires signing before installation.** Both packages are awaiting phone testing.
 
@@ -23,6 +23,8 @@
 [![Solo prototype on Mac](art/Italy-Play.png)](art/Italy-Play.png)
 
 [View the opening menu](art/Italy-Title.jpg)
+
+Choose **How to play → Guided payday**. Tap HQ, select Leo, tap the marked shop, confirm Extort and end the turn. In a match, check the hint above the crew. Toggle hints under Menu.
 
 Our first solo prototype pits you against one computer boss in a turn-based fight for the neighborhood. Pick **Beginner**, **Novice**, **Advanced** or **Expert**. Both crews start with two gangsters and no cash.
 
@@ -47,9 +49,9 @@ From the red cap on the docks to the white suit at headquarters, each of these t
 
 [View the five-borough map in portrait](art/Boroughs.jpg)
 
-## Build 01
+## Build 03
 
-Android requires ARM64, Android 7.0 or later and OpenGL ES 3. The unsigned iPhone package requires iOS 15 or later and a signing method. [Read the release notes and verify file checksums](https://github.com/calke96861/LegalCrime2027-Releases/releases/tag/v0.1.0-playtest.2).
+Android requires ARM64, Android 7.0 or later and OpenGL ES 3. The unsigned iPhone package requires iOS 15 or later and a signing method. [Read the release notes and verify file checksums](https://github.com/calke96861/LegalCrime2027-Releases/releases/tag/v0.1.0-playtest.3).
 
 ---
 

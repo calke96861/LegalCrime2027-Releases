@@ -102,6 +102,10 @@ a:focus-visible{outline-offset:2px}
 .button:hover{background:#147352}
 @media(max-width:700px){.installs{grid-template-columns:1fr;gap:14px}}
 .logo{height:auto;border-radius:9px;overflow:hidden}.logo img{height:auto}
+#game .phones{max-width:940px;margin:36px auto 0;display:grid;gap:24px;grid-template-columns:repeat(3,1fr)}
+#game .phones figure{grid-area:auto}
+#game .phones img{aspect-ratio:auto}
+@media(max-width:620px){#game .phones{grid-template-columns:1fr;max-width:340px}}
 </style>
 </head>
 <body id="top">
@@ -110,7 +114,7 @@ a:focus-visible{outline-offset:2px}
 <section class="hero">
 <img src="art/Mulberry.jpg" alt="A boss looks down Mulberry Street past festival flags, fire escapes and rooftop water tanks at sunset" fetchpriority="high">
 <div class="intro">
-<div class="kicker">Public playtest &nbsp;◆&nbsp; Build 02</div>
+<div class="kicker">Public playtest &nbsp;◆&nbsp; Build 03</div>
 <h1>LEGAL <span>CRIME</span></h1>
 <div class="year">2027</div>
 <p class="lead">New York, 1927. Two bosses. One neighborhood. How much of Little Italy can you hold?</p>
@@ -118,32 +122,36 @@ a:focus-visible{outline-offset:2px}
 </div>
 </section>
 <section id="releases" aria-labelledby="download-heading">
-<div class="kicker">Explosive Designs &nbsp;◆&nbsp; 0.1.0 &nbsp; / &nbsp; Build 02</div>
+<div class="kicker">Explosive Designs &nbsp;◆&nbsp; 0.1.0 &nbsp; / &nbsp; Build 03</div>
 <h2 id="download-heading">Play Little Italy</h2>
-<p>Look for Leo’s red cap on your home screen. One neighborhood. One computer rival. Choose a phone below to try the first offline match. These early builds have passed packaging checks. Neither has been tested on a physical phone yet.</p>
+<p>Start in portrait or rotate to landscape. Choose <strong>How to play → Guided payday</strong> for a practice run with Leo. These early builds have passed packaging checks. Neither has been tested on a physical phone yet.</p>
 <div class="installs">
-<article class="install"><h3>Android</h3><p>Test APK · 40.3 MB · ARM64 phones<br>Android 7.0 or later with OpenGL ES 3.</p>
-<details><summary>Android installation guide</summary><ol><li>Download the APK on your phone. Open LegalCrime2027.apk from Downloads.</li><li>Review any Android security prompts. If you don’t trust the source, cancel installation.</li><li>Tap Install and open Legal Crime 2027. Select Single Player, then Beginner.</li></ol></details>
-<a class="button" href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.2/LegalCrime2027.apk">Download APK ↓</a></article>
-<article class="install"><h3>iPhone</h3><p>Unsigned IPA · 34.3 MB · iOS 15 or later<br><strong>Requires signing before installation.</strong></p>
+<article class="install"><h3>Android</h3><p>Test APK · 42.8 MB · ARM64 phones<br>Android 7.0 or later with OpenGL ES 3.</p>
+<details><summary>Android installation guide</summary><ol><li>Download the APK on your phone. Open LegalCrime2027.apk from Downloads.</li><li>Review any Android security prompts. If you don’t trust the source, cancel installation.</li><li>Tap Install and open Legal Crime 2027. Try How to play, then Guided payday.</li></ol></details>
+<a class="button" href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.3/LegalCrime2027.apk">Download APK ↓</a></article>
+<article class="install"><h3>iPhone</h3><p>Unsigned IPA · 36.8 MB · iOS 15 or later<br><strong>Requires signing before installation.</strong></p>
 <details><summary>iPhone signing guide</summary><ol><li>Save LegalCrime2027-unsigned.ipa to Files.</li><li>Use your existing iOS signing method to sign the file for your device. The download alone cannot install the game.</li><li>Follow your signing provider’s instructions to install. If you don’t have a signing method, wait for a future distribution option.</li></ol></details>
-<a class="button" href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.2/LegalCrime2027-unsigned.ipa">Download unsigned IPA ↓</a></article>
+<a class="button" href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.3/LegalCrime2027-unsigned.ipa">Download unsigned IPA ↓</a></article>
 </div>
-<p><a class="release-link" href="https://github.com/calke96861/LegalCrime2027-Releases/releases/tag/v0.1.0-playtest.2">Release notes and file checksums ↗</a></p>
+<p><a class="release-link" href="https://github.com/calke96861/LegalCrime2027-Releases/releases/tag/v0.1.0-playtest.3">Release notes and file checksums ↗</a></p>
 </section>
 <section id="game">
 <div class="game-copy">
 <div class="feature">
 <div>
-<div class="kicker">What’s in build 02 &nbsp;◆&nbsp; Solo strategy</div>
+<div class="kicker">What’s in build 03 &nbsp;◆&nbsp; Solo strategy</div>
 <h2>Little Italy</h2>
 <p>Take on one computer rival. Each boss starts with two gangsters and empty pockets. The corner shops are easy money. The bigger prize is in the middle of the neighborhood, where a shopkeeper might call the police.</p>
 <p style="margin-top:1em">Choose your opponent’s skill level from <strong>Beginner, Novice, Advanced</strong> or <strong>Expert</strong>.</p>
 </div>
 <figure><a href="art/Italy-Play.png"><img loading="lazy" src="art/Italy-Play.png" alt="Little Italy on the Mac with Leo selected, Vince ready and eight shops between rival headquarters"></a><figcaption>Little Italy &nbsp; / &nbsp; Mac prototype</figcaption></figure>
 </div>
+<p style="margin-top:2em">In a match, check the strip above your crew for your next move. Use <strong>Menu</strong> to switch hints on or off. These portrait views were captured on Mac. The police example uses a staged call.</p><div class="phones"><figure><a href="art/Guide-hq.png"><img loading="lazy" src="art/Guide-hq.png" alt="Gold outline around the home base in the guided lesson"></a><figcaption>01 · Find your headquarters</figcaption></figure>
+<figure><a href="art/Guide-board.png"><img loading="lazy" src="art/Guide-board.png" alt="Leo selected with a gold ring around a safe shop"></a><figcaption>02 · Secure a shop</figcaption></figure>
+<figure><a href="art/Guide-police.png"><img loading="lazy" src="art/Guide-police.png" alt="Police warning with a deadline and a Show me button"></a><figcaption>03 · Escape before arrest</figcaption></figure>
+</div>
 <div class="game-grid">
-<article><h3><span>01 &nbsp; / &nbsp; The crew</span>Two actions each</h3><p>Choose Leo or Vince, then tap a highlighted block. Spend an action to move, demand a cut from a shop or attack. Check the crew panel to see who still has a move.</p></article>
+<article><h3><span>01 &nbsp; / &nbsp; The crew</span>Two actions each</h3><p>Choose Leo or Vince, then tap a highlighted block. Spend an action to move, demand a cut from a shop or attack. Gold dots show actions left. Tap Hire $100 for backup at HQ next round.</p></article>
 <article><h3><span>02 &nbsp; / &nbsp; The money</span>Wait for payday</h3><p>Collectors bring in the cash automatically after both bosses take a turn. Money from a distant shop can take several rounds to reach headquarters. Only then can you spend it.</p></article>
 <article><h3><span>03 &nbsp; / &nbsp; The police</span>Get off the block</h3><p>If a shopkeeper calls the cops, move your gangster away before the deadline or lose them to an arrest. Set aside a share of incoming cash to lower the risk.</p></article>
 </div>
