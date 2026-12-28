@@ -2,7 +2,7 @@
 
 <a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="art/Mulberry.jpg" width="100%" alt="A boss overlooks Little Italy at sunset"></a>
 
-<img width="84" src="art/Leo.png" alt="Leo, the Little Italy app icon">
+<img width="84" src="art/Leo-next.png" alt="Leo, proposed next icon">
 
 # Legal Crime 2027
 
@@ -33,6 +33,8 @@ Our first solo prototype pits you against one computer boss in a turn-based figh
 - **Police** — A shopkeeper can call the cops. Leave the block in time to avoid arrest, or commit a share of your income in advance to reduce the risk.
 
 [See the Little Italy preview](https://calke96861.github.io/LegalCrime2027-Releases/#game)
+
+[Explore the four zoom concepts](https://calke96861.github.io/LegalCrime2027-Releases/zoom/) · Art preview for a future build
 
 ## Meet the crew
 
