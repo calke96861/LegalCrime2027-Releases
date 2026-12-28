@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#081523">
+<link rel="icon" type="image/png" href="../art/Leo-next.png">
+<link rel="apple-touch-icon" href="../art/Leo-next.png">
+<title>Building Little Italy · Legal Crime 2027 development journal</title>
+<meta name="description" content="Follow Leo and Vince from their first neighborhood map to the streets of Little Italy. See early artwork, public playtest screens and work in progress from Explosive Designs.">
+<meta property="og:title" content="Building Little Italy · Legal Crime 2027">
+<meta property="og:image" content="https://calke96861.github.io/LegalCrime2027-Releases/art/Dock-Street-Close.jpg">
+<meta property="og:type" content="article">
+<link rel="preload" href="../fonts/Limelight-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="../fonts/BarlowCondensed-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face{font-family:Limelight;src:url(../fonts/Limelight-Regular.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Barlow;src:url(../fonts/BarlowCondensed-SemiBold.ttf) format("truetype");font-weight:600;font-display:swap}
+:root{color-scheme:dark;--gold:#fac477;--cream:#fff1d5;--ink:#081523;--hair:#f8cd8755;--mint:#8deace;--type:Limelight,Georgia,serif;--condensed:Barlow,system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:#cedde5;font:clamp(16px,1.3vw,19px)/1.65 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.23em}
+a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:4px}
+h1,h2,p,figure{margin:0}
+h1,h2{font:400 clamp(32px,4.5vw,61px)/1.08 var(--type);letter-spacing:-.04em;color:var(--cream);text-wrap:balance}
+h1{font-size:clamp(52px,7.5vw,108px);line-height:.97}
+p{text-wrap:pretty;max-width:65ch}
+strong{color:var(--cream)}
+img{max-width:100%;height:auto;display:block}
+header,main,footer{width:min(90%,1240px);margin:auto}
+header,footer,.brand,nav,.meta,.tools{display:flex;align-items:center;gap:1em}
+header,footer{justify-content:space-between;padding:1rem 0;border-bottom:1px solid var(--hair)}
+.brand{color:var(--gold);font:clamp(18px,2.2vw,28px) var(--type);text-decoration:none;gap:12px;letter-spacing:-.04em}
+.brand img{width:44px;border-radius:10px;border:1px solid var(--gold)}
+nav,.meta,figcaption,.label,.action,.contents{font:600 16px/1.4 var(--condensed);letter-spacing:.1em;text-transform:uppercase}
+nav a,.contents a{display:inline-flex;align-items:center;min-height:46px;color:var(--cream);text-decoration:none}
+nav a:hover,.contents a:hover,footer a:hover{color:var(--gold)}
+.masthead{display:grid;grid-template-columns:1.03fr 1fr;align-items:center;gap:4vw;padding:clamp(24px,4vw,60px) 0}
+.label,.meta time,figcaption{color:var(--gold)}
+.label{letter-spacing:.21em;margin-bottom:1.25rem}
+.label:before{content:"◆";margin-right:10px}
+.intro{margin-top:1.25rem;max-width:41ch}
+.poster{position:relative;isolation:isolate;aspect-ratio:1.36;background:linear-gradient(180deg,#06102418,#031825cc),url(../art/Dock-Street-Close.jpg) center/auto 136%;border:1px solid var(--gold);overflow:hidden}
+.poster:after{content:"";inset:8px;pointer-events:none;position:absolute;border:1px solid #ffe6a786}
+.poster img{position:absolute;bottom:-11%;left:0;height:97%;width:auto;filter:drop-shadow(0 9px 12px #0815239e)}
+.poster img+img{left:auto;right:3%;bottom:-12%;height:104%}
+.contents{border-block:3px double var(--hair);display:flex;gap:1.5rem;flex-wrap:wrap;padding-block:.2rem}
+.contents span{color:var(--gold);margin-right:.4rem}
+.entry{padding-block:clamp(36px,5vw,80px);border-bottom:1px solid var(--hair);scroll-margin:12px}
+.meta{flex-wrap:wrap;gap:.3rem 1rem;margin-bottom:1rem;color:var(--mint)}
+.meta span{border-left:1px solid var(--hair);padding-left:1rem}
+.entry p{margin-top:1rem}
+.quartet,.pair,.trio,.archive,.split{display:grid;gap:clamp(12px,1.6vw,24px);margin-top:1.6rem}
+.quartet{grid-template-columns:repeat(4,1fr)}
+.pair{grid-template-columns:repeat(2,1fr)}
+.trio{grid-template-columns:repeat(3,1fr)}
+.split{grid-template-columns:1fr 1.12fr;align-items:center;gap:4vw;margin:0}
+.split .pair{margin-top:0}
+figure{min-width:0}
+figure a{display:block;border:1px solid var(--hair);border-radius:5px;overflow:hidden;cursor:zoom-in}
+figure a:hover{border-color:var(--gold)}
+figure img{width:100%}
+figcaption{font-size:clamp(14px,1.2vw,16px);padding-top:10px;letter-spacing:.055em}
+.pieces a{background:radial-gradient(ellipse at 48% 80%,#325a59,#102332 75%)}
+.pieces img{padding:8%;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 8px 8px #0004)}
+.iconset{display:flex;gap:1em;align-items:center;max-width:540px;border-top:1px solid var(--hair);margin-top:1.4rem;padding-top:1.4rem;color:var(--gold)}
+.iconset figure{flex:1;max-width:180px}
+.iconset a,.iconset img{border-radius:18%}
+.action{display:inline-flex;align-items:center;text-align:center;min-height:48px;padding:12px 20px;border-radius:4px;color:var(--ink);background:var(--gold);text-decoration:none;margin-top:1.4rem}
+.action:hover{background:#ffe4a8}
+.archive{grid-template-columns:repeat(5,1fr)}
+.archive figure:last-child{grid-column:5;grid-row:1/3}
+.archive figure:not(:last-child){grid-column:span 2}
+.archive figure:last-child a{height:calc(100% - 34px)}
+.archive figure:last-child img{height:100%;object-fit:cover}
+footer{padding-block:2rem;border-bottom:none;font-size:14px;align-items:start}
+footer a{color:var(--gold);white-space:nowrap}
+dialog{margin:auto;padding:0;background:var(--ink);color:var(--cream);border:1px solid var(--hair);max-width:96vw;max-height:96dvh}
+dialog::backdrop{background:#020a12ee}
+dialog img{max-width:94vw;max-height:76vh;max-height:76dvh;margin:auto}
+.tools{gap:8px;padding:8px;justify-content:space-between}
+.tools span{font:600 17px/1.2 var(--condensed);text-align:center;max-width:45ch;min-width:0}
+button{color:var(--gold);background:#112638;border:1px solid var(--hair);font-size:20px;flex:0 0 48px;height:48px;cursor:pointer}
+@media(max-width:850px){
+  .masthead,.split{grid-template-columns:1fr}
+  .masthead{gap:24px}
+  .masthead h1 br{display:none}
+  .intro{max-width:60ch}
+  .poster{aspect-ratio:1.8}
+  .poster img{left:8%}
+  .poster img+img{right:9%}
+  .split .pair{max-width:580px}
+  .contents{gap:.1rem 1.25rem}
+  .quartet{grid-template-columns:1fr 1fr}
+  .meta{font-size:15px}
+  .archive{grid-template-columns:1fr 1fr}
+  .archive figure:last-child,.archive figure:not(:last-child){grid-area:auto}
+  .archive figure:last-child a{height:auto}
+}
+@media(max-width:560px){
+  header{flex-wrap:wrap;gap:0 8px;padding:.5rem 0}
+  .brand{gap:8px}.brand img{width:36px}
+  nav{gap:12px;font-size:14px}
+  .label{font-size:14px;letter-spacing:.14em;margin-bottom:.8rem}
+  .poster{aspect-ratio:1.38}
+  .poster img{left:0}.poster img+img{right:1%}
+  .contents{font-size:14px;letter-spacing:.045em;gap:0 1rem}
+  .meta{gap:.35rem .65rem;letter-spacing:.07em}
+  .meta span{padding-left:.65rem}
+  .trio,.archive,.wide{grid-template-columns:1fr}
+  .trio figure,.archive figure:last-child{width:min(100%,310px);margin:auto}
+  .pieces figcaption{letter-spacing:.02em}
+  footer{flex-wrap:wrap}
+  .tools{gap:4px;padding:4px}.tools span{font-size:14px}
+}
+@media(max-width:440px){.brand{font-size:16px}.brand img{width:32px}nav{font-size:13px;gap:10px}nav a{letter-spacing:.05em}}
+@media(max-width:350px){nav{width:100%;justify-content:space-between}h1{font-size:43px}}
+</style>
+</head>
+<body id="top">
+<header>
+  <a class="brand" href="../"><img src="../art/Leo-next.png" alt="" width="44" height="44">Legal Crime 2027</a>
+  <nav aria-label="Game"><a href="../#gallery">Gallery</a><a href="../#releases">Playtest ↗</a></nav>
+</header>
+<main>
+  <div class="masthead">
+    <div>
+      <div class="label">Development journal</div>
+      <h1>Building<br> Little Italy</h1>
+      <p class="intro">How do you fit a 1920s New York neighborhood on a phone and still spot two guys on the sidewalk? Follow Leo and Vince from the sketchbook to the playable streets.</p>
+    </div>
+    <div class="poster" role="img" aria-label="Leo holds a bat over his shoulder as Vince straightens his tie, with Dock Street behind them. New artwork.">
+      <img src="leo.png" alt="" width="345" height="384"><img src="vince.png" alt="" width="289" height="384">
+    </div>
+  </div>
+  <div class="contents" aria-label="Journal entries">
+    <a href="#play"><span>New</span>In the game</a>
+    <a href="#crew"><span>01</span>Crew</a>
+    <a href="#map"><span>02</span>Four views</a>
+    <a href="#opening"><span>03</span>Opening</a>
+    <a href="#payday"><span>04</span>First payday</a>
+    <a href="#archive"><span>05</span>Early art</a>
+  </div>
+  <!-- NEWEST ENTRY -->
+<article class="entry" id="play">
+<div class="meta"><time datetime="2026-12-28">Dec 28, 2026</time><span>In development · Mac</span></div>
+<h2>One corner, four distances</h2>
+<p>Find the green awning in the first picture. That’s home. Pull back and the two men outside shrink to markers, the shops become coins and the family crest tells you where to return. All four screens follow the same match. The darker blocks frame the playable neighborhood.</p>
+<div class="quartet"><figure><a href="game-Street.png"><img src="game-Street.png" width="422" height="800" alt="Leo at the door" loading="lazy"></a><figcaption>Street · Leo at the door</figcaption></figure>
+<figure><a href="game-Neighborhood.png"><img src="game-Neighborhood.png" width="422" height="800" alt="Two $40 shops" loading="lazy"></a><figcaption>Neighborhood · Two $40 shops</figcaption></figure>
+<figure><a href="game-District.png"><img src="game-District.png" width="422" height="800" alt="The playable blocks" loading="lazy"></a><figcaption>District · The playable blocks</figcaption></figure>
+<figure><a href="game-City.png"><img src="game-City.png" width="422" height="800" alt="Home and rival HQs" loading="lazy"></a><figcaption>City · Home and rival HQs</figcaption></figure>
+</div>
+<p>The first test found that turning the screen sideways could hide the HQ marker. We moved it and checked the lesson in both orientations. Fifty automated players then finished five matches each. Five more games reached the round limit. Those runs check the controls and rules. We still need first-time players to tell us how easy the game is to learn.</p>
+<p>These are Mac captures of work in progress. The <a href="../#releases">public downloads</a> still contain Build 03.</p>
+</article>
+  <article class="entry" id="crew">
+    <div class="meta"><time datetime="2026-12-28">Dec 28, 2026</time><span>New artwork</span></div>
+    <h2>One red cap, one fedora</h2>
+    <p>At street level you can see Leo’s grin and Vince’s pocket watch chain. Pull back and those details disappear. We’re counting on two things to stay visible across a busy intersection — a bright red cap and a dark blue fedora.</p>
+    <div class="quartet pieces">
+      <figure><a href="leo.png"><img src="leo.png" alt="Leo in a red flat cap and suspenders, carrying a bat" width="345" height="384"></a><figcaption>Leo · The bat</figcaption></figure>
+      <figure><a href="vince.png"><img src="vince.png" alt="Vince in a navy pinstripe suit and matching fedora" width="289" height="384"></a><figcaption>Vince · The suit</figcaption></figure>
+      <figure><a href="corner.png"><img src="corner.png" alt="Rounded brick corner building with a green awning, glowing windows and rooftop water tank" width="384" height="384"></a><figcaption>Home · Green awning</figcaption></figure>
+      <figure><a href="produce.png"><img src="produce.png" alt="Fruit stand under red and green striped awnings" width="384" height="384"></a><figcaption>Market · Stripes</figcaption></figure>
+    </div>
+    <p>We tried the same idea on the buildings. A green canopy marks the way home. A pair of striped awnings points you toward the produce market. We want you to recognize both before you read a single label.</p>
+    <div class="iconset">
+      <figure><a href="../art/Leo.png"><img src="../art/Leo.png" loading="lazy" alt="Leo against a sunlit skyline" width="256" height="256"></a><figcaption>Build 03 icon</figcaption></figure>
+      <span aria-hidden="true">→</span>
+      <figure><a href="../art/Leo-next.png"><img src="../art/Leo-next.png" loading="lazy" alt="Close portrait of Leo with a bat over his shoulder on deep teal" width="384" height="384"></a><figcaption>New icon study</figcaption></figure>
+    </div>
+    <p>Leo got the app icon, too. We moved in close enough to keep his smirk and the bat in the frame. The current downloads still use the earlier skyline portrait.</p>
+  </article>
+  <article class="entry" id="map">
+    <div class="meta"><time datetime="2026-12-28">Dec 28, 2026</time><span>Concept art</span></div>
+    <h2>Where did my crew go?</h2>
+    <p>We started with a waterfront scene. At full size it was easy to follow the dotted line to the market. On a phone 390 points wide, fitting in the whole scene leaves Leo only about ten points tall.</p>
+    <figure style="margin-top:1.5rem"><a href="../art/Dock-Street-Close.jpg"><img loading="lazy" src="../art/Dock-Street-Close.jpg" width="1672" height="941" alt="Illustrated waterfront with an elevated train, a tug and a dotted route to the fruit stalls"></a><figcaption>Dock Street · Early landscape concept</figcaption></figure>
+    <p>We drew four views to decide what should stay on screen as the camera pulls back. Follow the green awning from the sidewalk to the family crest. These are separate illustrations. The playable map is still taking shape.</p>
+    <div class="quartet">
+      <figure><a href="../zoom/Street.jpg"><img loading="lazy" src="../zoom/Street.jpg" width="941" height="1672" alt="Leo and Vince outside HQ, with a dotted path to the market"></a><figcaption>Street · Pick a gangster</figcaption></figure>
+      <figure><a href="../zoom/Neighborhood.jpg"><img loading="lazy" src="../zoom/Neighborhood.jpg" width="941" height="1672" alt="The crew at a corner amid a park, cinema and shops with prices"></a><figcaption>Neighborhood · Find a shop</figcaption></figure>
+      <figure><a href="../zoom/District.jpg"><img loading="lazy" src="../zoom/District.jpg" width="941" height="1672" alt="Red and mint territories across the elevated railway"></a><figcaption>District · See the boundary</figcaption></figure>
+      <figure><a href="../zoom/City.jpg"><img loading="lazy" src="../zoom/City.jpg" width="941" height="1672" alt="Illustrated harbor with bridges and family crests over Manhattan"></a><figcaption>City · Locate HQ</figcaption></figure>
+    </div>
+    <a class="action" href="../zoom/">Try the four-view art preview ↗</a>
+  </article>
+  <article class="entry" id="opening">
+    <div class="split">
+      <div>
+        <div class="meta"><time datetime="2026-12-28">Dec 28, 2026</time><span>In development</span></div>
+        <h2>One tap to practice</h2>
+        <p>When the studio sign fades, Little Italy lights up at sunset. We’re testing a shortcut on the title screen. Choose <strong>Guided payday</strong> to practice with Leo before taking on a rival.</p>
+        <p>The public Build 03 menu takes you there through <strong>How to play</strong>. This version puts practice right under <strong>Single Player</strong>.</p>
+      </div>
+      <div class="pair">
+        <figure><a href="studio.png"><img loading="lazy" src="studio.png" width="422" height="800" alt="Orange Explosive Designs studio sign on the intro screen"></a><figcaption>Studio intro · Mac</figcaption></figure>
+        <figure><a href="menu.jpg"><img loading="lazy" src="menu.jpg" width="422" height="800" alt="Development menu with Guided payday directly below Single Player"></a><figcaption>New menu · Mac</figcaption></figure>
+      </div>
+    </div>
+  </article>
+  <article class="entry" id="payday">
+    <div class="meta"><time datetime="2026-12-28">Dec 28, 2026</time><span>Public playtest · Build 03</span></div>
+    <h2>From a wide board to a phone</h2>
+    <p>On the early board the crew sat off to the left. When we turned the phone upright, we brought their portraits under the map. That gave us a place to put a hint right above the person it was about.</p>
+    <div class="pair wide">
+      <figure><a href="../art/Italy-Title.jpg"><img loading="lazy" src="../art/Italy-Title.jpg" width="1200" height="676" alt="Early landscape title screen with the skyline behind the menu"></a><figcaption>Earlier opening · Mac prototype</figcaption></figure>
+      <figure><a href="../art/Italy-Play.png"><img loading="lazy" src="../art/Italy-Play.png" width="1200" height="676" alt="Early landscape board with crew portraits on the left"></a><figcaption>Earlier match · Mac prototype</figcaption></figure>
+    </div>
+    <p>Try the first lesson. Find HQ, select Leo, secure the marked shop and end your turn. Your collector delivers $40. In a regular match, if an owner calls the police, the warning names the gangster and tells you how long you have to get him out.</p>
+    <div class="trio">
+      <figure><a href="../art/Guide-hq.png"><img loading="lazy" src="../art/Guide-hq.png" width="422" height="800" alt="A yellow frame highlights the home block in Guided payday"></a><figcaption>Practice · Find HQ</figcaption></figure>
+      <figure><a href="../art/Guide-board.png"><img loading="lazy" src="../art/Guide-board.png" width="422" height="800" alt="A hint above Leo and Vince explains the first shop"></a><figcaption>First move · Read the hint</figcaption></figure>
+      <figure><a href="../art/Guide-police.png"><img loading="lazy" src="../art/Guide-police.png" width="422" height="800" alt="A centered police warning tells Vince to move by the end of round two"></a><figcaption>Police call · Staged test</figcaption></figure>
+    </div>
+    <p>We captured these game screens on a Mac. Physical phone tests are still ahead. The Android download is a test APK. The iPhone IPA is unsigned and needs signing before installation.</p>
+    <a class="action" href="../#releases">Get the public playtest ↗</a>
+  </article>
+  <article class="entry" id="archive">
+    <div class="meta"><time datetime="2026-12-28">Dec 28, 2026</time><span>Early illustrations</span></div>
+    <h2>The sketchbook</h2>
+    <p>Our early drawings explored rain on the theater pavement, the view from a rooftop and the shape of the wider city. Open an illustration to look closer.</p>
+    <div class="archive">
+      <figure><a href="../art/Marquee.jpg"><img loading="lazy" src="../art/Marquee.jpg" width="1672" height="941" alt="A rainy night outside a theater"></a><figcaption>Marquee lights</figcaption></figure>
+      <figure><a href="../art/Crew.jpg"><img loading="lazy" src="../art/Crew.jpg" width="1672" height="941" alt="Ten early crew designs in a lineup"></a><figcaption>The lineup</figcaption></figure>
+      <figure><a href="../art/Rooftop.jpg"><img loading="lazy" src="../art/Rooftop.jpg" width="1672" height="941" alt="New York rooftops in an early city illustration"></a><figcaption>Rooftops</figcaption></figure>
+      <figure><a href="../art/Neighborhood.jpg"><img loading="lazy" src="../art/Neighborhood.jpg" width="1672" height="941" alt="A neighborhood of warehouses and elevated tracks"></a><figcaption>Market streets</figcaption></figure>
+      <figure><a href="../art/Boroughs.jpg"><img loading="lazy" src="../art/Boroughs.jpg" width="941" height="1672" alt="A map study of the boroughs around New York Harbor"></a><figcaption>Five boroughs</figcaption></figure>
+    </div>
+  </article>
+</main>
+<footer>
+  <p>Explosive Designs · Legal Crime 2027 is a working title. This independent project is unaffiliated with Byte Enchanters. Some artwork was created with AI tools. Designs may change.</p>
+  <a href="#top">Back to top ↑</a>
+</footer>
+<dialog aria-label="Artwork viewer">
+  <img id="large" alt="">
+  <div class="tools">
+    <button aria-label="Previous artwork">←</button><span aria-live="polite"></span>
+    <button aria-label="Next artwork">→</button><button aria-label="Close viewer">×</button>
+  </div>
+</dialog>
+<script>
+const viewer=document.querySelector('dialog');
+if(viewer.showModal){
+  const images=[...document.querySelectorAll('figure a')],large=document.querySelector('#large');
+  const [prev,next,close]=viewer.querySelectorAll('button');
+  let active=0;
+  function show(i){
+    active=(i+images.length)%images.length;
+    const item=images[active];
+    large.src=item.href;
+    large.alt=item.querySelector('img').alt;
+    viewer.querySelector('span').textContent=item.closest('figure').querySelector('figcaption').textContent;
+  }
+  images.forEach((image,i)=>image.addEventListener('click',e=>{
+    if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+    e.preventDefault();
+    show(i);
+    viewer.showModal();
+  }));
+  prev.onclick=()=>show(active-1);
+  next.onclick=()=>show(active+1);
+  close.onclick=()=>viewer.close();
+  viewer.onclick=e=>{if(e.target===viewer)viewer.close()};
+  viewer.onkeydown=e=>{
+    if(e.key==='ArrowLeft')show(active-1);
+    if(e.key==='ArrowRight')show(active+1);
+  };
+}
+</script>
+</body>
+</html>

@@ -14,7 +14,7 @@
 
 [Installation guides](https://calke96861.github.io/LegalCrime2027-Releases/#releases)
 
-[Visit the website](https://calke96861.github.io/LegalCrime2027-Releases/) &nbsp; ◆ &nbsp; [Full gallery](https://calke96861.github.io/LegalCrime2027-Releases/#gallery) &nbsp; ◆ &nbsp; [Releases](https://github.com/calke96861/LegalCrime2027-Releases/releases)
+[Visit the website](https://calke96861.github.io/LegalCrime2027-Releases/) &nbsp; ◆ &nbsp; [Development journal](https://calke96861.github.io/LegalCrime2027-Releases/journal/) &nbsp; ◆ &nbsp; [Full gallery](https://calke96861.github.io/LegalCrime2027-Releases/#gallery) &nbsp; ◆ &nbsp; [Releases](https://github.com/calke96861/LegalCrime2027-Releases/releases)
 
 </div>
 
