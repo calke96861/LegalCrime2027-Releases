@@ -1,11 +1,49 @@
+<div align="center">
+
+<a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="art/Rooftop.jpg" width="100%" alt="Leo, Vince and the sniper watch the East River at sunset"></a>
+
 # Legal Crime 2027
 
-[![Leo and Vince overlooking the East River](art/Rooftop.jpg)](https://calke96861.github.io/LegalCrime2027-Releases/)
+**Coming soon to iPhone and Android**
 
-**Coming soon for iPhone and Android.** Lead a crew through Prohibition-era New York in a real-time strategy game about who controls the streets and who gets the cash home.
+[Visit the website](https://calke96861.github.io/LegalCrime2027-Releases/) &nbsp; ◆ &nbsp; [Full gallery](https://calke96861.github.io/LegalCrime2027-Releases/#gallery) &nbsp; ◆ &nbsp; [Releases](https://github.com/calke96861/LegalCrime2027-Releases/releases)
 
-[See the concept gallery](https://calke96861.github.io/LegalCrime2027-Releases/#gallery) · [Check releases](https://github.com/calke96861/LegalCrime2027-Releases/releases)
+</div>
 
-There are no public builds yet. Future release notes will list supported devices and installation instructions. To receive updates on GitHub, choose **Watch → Custom → Releases**.
+## New York, 1927
 
-This repository hosts the website and public release information. Legal Crime 2027 is a working title for an independent project unaffiliated with Byte Enchanters. The illustrations are AI-generated concepts. The game may look different at release.
+Your collector has the cash. A rival crew has the next block. Who do you send to get him home?
+
+Legal Crime 2027 is an independent real-time strategy game in development for phones. Give orders to an entire crew or pull one person away while the others keep moving. A shop can earn money all day, but you can only spend it once your collector gets back to headquarters.
+
+[![A rainy night outside the theater](art/Marquee.jpg)](art/Marquee.jpg)
+
+## Meet the crew
+
+From the red cap on the docks to the white suit at headquarters, each of these ten character concepts has a distinct silhouette. Look for the collector’s satchel when the streets get crowded.
+
+[![Ten illustrated character classes](art/Crew.jpg)](art/Crew.jpg)
+
+## Explore the city
+
+| Street view | Neighborhood view |
+| --- | --- |
+| [![Vince on Dock Street](art/Dock-Street-Close.jpg)](art/Dock-Street-Close.jpg) | [![The crew’s route to the market](art/Neighborhood.jpg)](art/Neighborhood.jpg) |
+| Pick an individual gangster. | See where the crew is headed. |
+
+[View the five-borough map in portrait](art/Boroughs.jpg)
+
+## Get the first build
+
+There are no public downloads yet. Select **Watch → Custom → Releases** above to get GitHub notifications. Check [release notes](https://github.com/calke96861/LegalCrime2027-Releases/releases) for device requirements and installation steps once testing begins.
+
+| Platform | Status |
+| --- | --- |
+| Android | APK pending |
+| iPhone | Test distribution pending |
+
+---
+
+Legal Crime 2027 is a working title for an independent project unaffiliated with Byte Enchanters. Images are AI-generated concept art. Final gameplay and visuals may change.
+
+Website typography uses [Limelight](fonts/limelight-OFL.txt) and [Barlow Condensed](fonts/barlowcondensed-OFL.txt) under the SIL Open Font License.
