@@ -2,13 +2,15 @@
 
 <a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="art/Mulberry.jpg" width="100%" alt="A boss overlooks Little Italy at sunset"></a>
 
+<p align="center"><a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="visit-game-site.svg" width="960" alt="Visit the Legal Crime 2027 website — Preview Little Italy, meet the crew and view the gallery"></a></p>
+
 <img width="84" src="art/Leo-next.png" alt="Leo, proposed next icon">
 
 # Legal Crime 2027
 
 **Little Italy · Public playtest · 0.1.0 (3)**
 
-[**Open the full playtest site →**](https://calke96861.github.io/LegalCrime2027-Releases/) · [Little Italy preview](https://calke96861.github.io/LegalCrime2027-Releases/#game) · [Development journal](https://calke96861.github.io/LegalCrime2027-Releases/journal/) · [Full gallery](https://calke96861.github.io/LegalCrime2027-Releases/#gallery)
+[Little Italy preview](https://calke96861.github.io/LegalCrime2027-Releases/#game) · [Development journal](https://calke96861.github.io/LegalCrime2027-Releases/journal/) · [Full gallery](https://calke96861.github.io/LegalCrime2027-Releases/#gallery)
 
 </div>
 
