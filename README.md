@@ -55,6 +55,14 @@ Our first solo prototype pits you against one computer boss in a turn-based figh
 
 [Hear the new theme and see the opening illustration](https://calke96861.github.io/LegalCrime2027-Releases/journal/#overture)
 
+## Meet the crew
+
+[![Leo and Vince ride with Eddie in the sedan design study](crew/close.png)](https://calke96861.github.io/LegalCrime2027-Releases/crew/)
+
+[Compare five passenger pairs](crew/Motor-Pool.png) · [Try the sedan](https://calke96861.github.io/LegalCrime2027-Releases/crew/) · [All 11 profiles](https://calke96861.github.io/LegalCrime2027-Releases/crew/#lineup) · [Street badges](https://calke96861.github.io/LegalCrime2027-Releases/crew/#street)
+
+In Build 03 you command Leo and Vince. The Collector works automatically. Eddie “Wheels” Costa, the sedan and the street badges are design studies. Brass knuckles mean close combat, a pistol means ranged attack and a gold bag means automatic collection.
+
 ## Explore the city · Mac preview
 
 | City | District | Local | Street |
