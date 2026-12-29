@@ -6,9 +6,9 @@
 <meta name="theme-color" content="#081523">
 <link rel="icon" type="image/png" href="art/AppIcon05.png">
 <link rel="apple-touch-icon" href="art/AppIcon05.png">
-<title>Legal Crime 2027 — Little Italy · Build 05</title>
+<title>Legal Crime 2027 — Little Italy · Build 06</title>
 <meta name="description" content="Challenge a rival boss in Little Italy. Play a turn-based strategy game for Android and iPhone. Meet the crew and explore the streets of 1927 New York.">
-<meta property="og:title" content="Legal Crime 2027 · Build 05">
+<meta property="og:title" content="Legal Crime 2027 · Build 06">
 <meta property="og:image" content="https://calke96861.github.io/LegalCrime2027-Releases/art/Mulberry.jpg">
 <meta property="og:type" content="website">
 <link rel="preload" href="fonts/Limelight-Regular.ttf" as="font" type="font/ttf" crossorigin>
@@ -131,35 +131,39 @@ footer{flex-wrap:wrap}footer .studio-mark{width:100%;display:flex;justify-conten
 .score button:hover{background:#0e433e}.score input{accent-color:#efa945;width:90px;height:44px;cursor:pointer}
 .score small{width:100%;color:#e0e6e4;font:600 16px Barlow,sans-serif;letter-spacing:.04em}
 @media(max-width:600px){.score{justify-content:center}}
+@media(max-width:480px){.latest{grid-template-columns:1fr}.intro .lead{font-size:19px}}
+.logo{min-width:44px;min-height:44px}
+summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ffd27b;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){figure a:hover img{transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body id="top">
-<header><a class="logo" href="#top" aria-label="Legal Crime home"><img style="display:block;width:100%;border-radius:8px" width="42" height="42" src="art/AppIcon05.png" alt="Leo in a red cap"></a><nav><a href="#releases">Downloads</a><a href="journal/?build=05">Journal</a><a href="#gallery">Gallery</a></nav></header>
+<header><a class="logo" href="#top" aria-label="Legal Crime home"><img style="display:block;width:100%;border-radius:8px" width="42" height="42" src="art/AppIcon05.png" alt="Leo in a red cap"></a><nav><a href="#releases">Downloads</a><a href="journal/?build=06">Journal</a><a href="#gallery">Gallery</a></nav></header>
 <main>
 <section class="hero">
 <img src="art/Mulberry.jpg" alt="A boss looks down Mulberry Street past festival flags, fire escapes and rooftop water tanks at sunset" fetchpriority="high">
 <div class="intro">
-<div class="kicker">Public playtest &nbsp;◆&nbsp; Build 05</div>
+<div class="kicker">Public playtest &nbsp;◆&nbsp; Build 06</div>
 <h1>LEGAL <span>CRIME</span></h1>
 <div class="year">2027</div>
-<p class="lead">New York, 1927. Two bosses. One neighborhood. How much of Little Italy can you hold?</p>
-<a class="button" href="#releases">Get Build 05 <span aria-hidden="true">↓</span></a>
-<a class="release-link" href="#walkthrough">Watch the 81-second walkthrough ↓</a>
+<p class="lead">New York, 1927. Two bosses. One neighborhood. Secure a shop, start a racket and get the cash home before your rival does.</p>
+<a class="button" href="#releases">Get Build 06 <span aria-hidden="true">↓</span></a>
+<a class="release-link" href="#walkthrough">Watch the Build 06 walkthrough ↓</a>
 <div class="score">
 <audio id="theme" src="back-room.mp3" loop preload="metadata"></audio>
 <button id="listen" type="button" aria-controls="theme">♫ Play theme</button>
-<input id="gain" type="range" min="0" max="100" value="55" aria-label="Theme volume">
+<input id="gain" type="range" min="0" max="100" value="12" aria-label="Theme volume">
 <small>Back Room on Mulberry · Original score</small>
 </div>
 </div>
 </section>
 <a class="other-game" href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="explore-potato-panic-static.svg" width="960" alt="Explore Potato Panic! — Party game with Patel"></a>
 <section id="releases" aria-labelledby="download-heading">
-<div class="kicker">EDGS &nbsp;◆&nbsp; 0.1.0 &nbsp; / &nbsp; Build 05</div>
-<h2 id="download-heading">Play Build 05</h2>
+<div class="kicker">EDGS &nbsp;◆&nbsp; 0.1.0 &nbsp; / &nbsp; Build 06</div>
+<h2 id="download-heading">Play Build 06</h2>
 <p>Play upright or turn your phone sideways. Choose <strong>Guided payday</strong> to earn your first $40 with Leo. We’ve tested the game on Mac. Physical phone testing is still ahead.</p>
 <div class="installs">
-<div style="text-align:center"><a href="#game"><img style="max-width:100%" src="journal/details-menu.png" width="270" alt="Main menu in the Mac capture"></a><p>Menu · Mac capture</p></div>
+<div style="text-align:center"><a href="#game"><img style="max-width:100%" src="art/play06/menu.png" width="270" alt="Main menu in the Mac capture"></a><p>Menu · Mac capture</p></div>
 <div>
 <div class="install" id="install">
 <h3>Start here · Installation</h3>
@@ -167,78 +171,81 @@ footer{flex-wrap:wrap}footer .studio-mark{width:100%;display:flex;justify-conten
 <details><summary><b>Android · APK installation guide</b></summary><p>You’ll need an ARM64 phone with Android 7.0 or later and OpenGL ES 3.</p><ol><li>Download the APK on your phone. Open LegalCrime2027.apk from Downloads.</li><li>Review any Android security prompts. If you don’t trust the source, cancel installation.</li><li>Tap Install and open Legal Crime 2027. Choose Guided payday for a practice run.</li></ol></details>
 <details><summary><b>iPhone · Unsigned IPA and installation guide</b></summary><p>You’ll need iOS 15 or later. Sign the IPA before installing it.</p><ol><li>Save LegalCrime2027-unsigned.ipa to Files.</li><li>Use your existing iOS signing method to sign the file for your device. You can’t install the unsigned file directly.</li><li>Follow your signing provider’s instructions to install. If you don’t have a signing method, wait for a future distribution option.</li></ol></details>
 </div>
+<p style="text-align:center">Android APK · 64.8 MB<br>iPhone IPA · 58.6 MB · <strong>Unsigned. Signing required.</strong></p>
 <div class="lc-downloads" role="group" aria-label="Download the playtest">
-<a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.5/LegalCrime2027.apk"><img width="440" src="android-05.svg" alt="Download Build 05 APK for Android · 64.8 MB"></a>
-<a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.5/LegalCrime2027-unsigned.ipa"><img width="440" src="iphone-05.svg" alt="Download Build 05 unsigned IPA for iPhone · 58.5 MB · Signing required"></a>
+<a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.6/LegalCrime2027.apk"><img width="440" src="android-06.svg" alt="Download Build 06 APK for Android · 64.8 MB"></a>
+<a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.6/LegalCrime2027-unsigned.ipa"><img width="440" src="iphone-06.svg" alt="Download Build 06 unsigned IPA for iPhone · 58.6 MB · Signing required"></a>
 </div>
-<div class="lc-links"><a class="release-link" href="#game">How to play</a><a class="release-link" href="crew/?build=05#lineup">Crew profiles</a><a class="release-link" href="journal/?build=05">Journal</a><a class="release-link" href="#gallery">Gallery</a><a class="release-link" href="https://github.com/calke96861/LegalCrime2027-Releases/releases">Releases</a></div>
+<div class="lc-links"><a class="release-link" href="#game">How to play</a><a class="release-link" href="crew/?build=06#lineup">Crew profiles</a><a class="release-link" href="journal/?build=06">Journal</a><a class="release-link" href="#gallery">Gallery</a><a class="release-link" href="https://github.com/calke96861/LegalCrime2027-Releases/releases">Releases</a></div>
 </div>
 </div>
-<p><a class="release-link" href="https://github.com/calke96861/LegalCrime2027-Releases/releases/tag/v0.1.0-playtest.5">Release notes and file checksums ↗</a></p>
+<p><a class="release-link" href="https://github.com/calke96861/LegalCrime2027-Releases/releases/tag/v0.1.0-playtest.6">Release notes and file checksums ↗</a></p>
 </section>
 <section id="game">
 <div class="game-copy">
 <div class="feature">
 <div>
-<div class="kicker">Solo strategy &nbsp;◆&nbsp; Build 05</div>
+<div class="kicker">Solo strategy &nbsp;◆&nbsp; Build 06</div>
 <h2>Little Italy</h2>
-<p>Two bosses start with two gangsters each and empty pockets. Choose Beginner, Novice, Advanced or Expert. Secure the corner shops, then decide whether a richer business is worth a police call.</p>
-<p style="margin-top:1em">Choose a family crest and color. Once $100 reaches the Social Club, tap your crest and choose <strong>Hire</strong>. Your recruit can act next round.</p>
+<p>Face a computer rival. Raid their Social Club from the next block. Five hits win. You can also win by wiping out a crew that can’t afford to rebuild. Choose Beginner, Novice, Advanced or Expert. Secure the corner shops, then decide whether a richer business is worth a police call.</p>
+<p style="margin-top:1em">Choose a family crest and color. Once you have $100 in cash, tap your crest and choose <strong>Hire</strong>. Your recruit can act next round.</p>
 <p style="margin-top:1em">When your third member joins, tap <strong>Crew</strong> to see who can still act. If you need a break, the game saves one match on your device.</p>
-</div><figure><a href="journal/details-wideStreet.png"><img loading="lazy" src="journal/details-wideStreet.png" alt="Street · Landscape"></a><figcaption>Street · Landscape</figcaption></figure>
+</div><figure><a href="art/play06/wide.png"><img loading="lazy" src="art/play06/wide.png" alt="Little Italy in landscape · Mac capture"></a><figcaption>Little Italy in landscape · Mac capture</figcaption></figure>
 </div>
-<div class="phones"><figure><a href="journal/details-Family.png"><img loading="lazy" src="journal/details-Family.png" alt="Choose a family crest"></a><figcaption>Choose a family crest</figcaption></figure>
-<figure><a href="journal/solo05-crew.png"><img loading="lazy" src="journal/solo05-crew.png" alt="Check your crew"></a><figcaption>Check your crew</figcaption></figure>
-<figure><a href="journal/details-Club.png"><img loading="lazy" src="journal/details-Club.png" alt="Recruit at the Social Club"></a><figcaption>Recruit at the Social Club</figcaption></figure>
+<div class="phones"><figure><a href="art/play06/hire.png"><img loading="lazy" src="art/play06/hire.png" width="390" height="844" alt="Sal joins the crew and can act next round"></a><figcaption>Welcome a new recruit</figcaption></figure>
+<figure><a href="art/play06/fruit.png"><img loading="lazy" src="art/play06/fruit.png" width="390" height="844" alt="Fruit market income and investment options"></a><figcaption>Choose a racket</figcaption></figure>
+<figure><a href="art/play06/capo.png"><img loading="lazy" src="art/play06/capo.png" width="390" height="844" alt="Sal’s Capo move and police warning"></a><figcaption>Lead the crew</figcaption></figure>
 </div>
 <div class="game-grid">
 <article><h3><span>Your crew</span>Two actions each</h3><p>Choose Leo or Vince, then tap a highlighted block. Spend an action to move, demand a cut from a shop or attack. Gold dots show actions left. Tap Next to find someone who still has an action.</p></article>
-<article><h3><span>Your income</span>Wait for payday</h3><p>Collectors bring in the cash automatically after both bosses take a turn. Money from a distant shop can take several rounds to reach headquarters. Only then can you spend it.</p></article>
-<article><h3><span>The police</span>Get off the block</h3><p>If a shopkeeper calls the cops, move your gangster away before the deadline or lose them to an arrest. Set aside a share of incoming cash to lower the risk.</p></article>
+<article><h3><span>Your income</span>Pick a racket</h3><p>Tap Cash, then My shops. Run numbers at the deli or host a card game at the cinema. Every investment costs cash and draws more police attention.</p></article>
+<article><h3><span>Your territory</span>Protect the payday</h3><p>Collectors move automatically. Tap a gold bag to check its route, guard a delivery or intercept a rival’s cash. Each family can turn one shop into a Collection Center. Collectors take the shortest route to the Center or Club. That shop stops earning.</p></article>
+<article><h3><span>Police patrols</span>Get off the block</h3><p>A patrol stop can cost up to $10. Move before your turn ends to avoid the fee. An arrest warning is more serious. Leave that block by the deadline or lose the crew member.</p></article>
+<article><h3><span>The Social Club</span>Make a promotion</h3><p>With three members, a proven Associate can become a Soldier. With four, pay $40 to promote an eligible Soldier to Capo. Their first move each turn can cover three blocks.</p></article>
+<article><h3><span>Police influence</span>Watch a shop</h3><p>From round three, a threatened business can get one turn of protection from extortion. A watch costs a quarter of the next delivery total. Your savings stay untouched.</p></article>
 </div>
 </div>
 </section>
 <section id="walkthrough" style="padding-block:36px">
 <div class="feature"><div>
-<div class="kicker">Build 05 &nbsp;◆&nbsp; Recorded on Mac</div>
+<div class="kicker">Build 06 &nbsp;◆&nbsp; Recorded on Mac</div>
 <h2>Your first payday</h2>
-<p>Follow the gold rings to see each tap. Watch Leo secure two shops, then spend $100 at the Social Club and bring a third member into the crew.</p>
-<p>Skip to 0:51 for hiring or 1:11 to see how a saved match resumes. This 81-second walkthrough uses scripted taps in the game packaged for both phones.</p>
-<p><a class="release-link" href="journal/?build=05#solo05">Read the results from 100 scripted players ↗</a></p>
+<p>Follow the gold rings as Leo secures two shops. Watch the cash arrive, hire a third member at the Social Club and open a racket at the fruit market.</p>
+<p>Skip to 0:51 to hire, 1:11 to resume or 1:24 to invest. This 98-second recording uses scripted taps and the game data from both downloads.</p>
+<p><a class="release-link" href="journal/?build=06#solo06">Read the results from 100 scripted players ↗</a></p>
 </div>
-<video style="display:block;margin:auto;width:min(100%,350px);border:1px solid #ad864f;border-radius:16px;max-height:78vh;background:#071924" controls playsinline preload="none" poster="journal/solo05-collector.png" aria-label="Build 05 gameplay walkthrough with music and tap markers" src="journal/LegalCrime-Build05.mp4"></video></div>
+<video style="display:block;margin:auto;width:min(100%,350px);border:1px solid #ad864f;border-radius:16px;max-height:78vh;background:#071924" controls playsinline preload="none" poster="art/play06/club.png" aria-label="Build 06 gameplay walkthrough with music and tap markers" src="art/play06/payday.mp4"></video></div>
 </section>
 <section id="gallery">
 <div class="kicker">Little Italy &nbsp;◆&nbsp; The starting crew</div>
 <h2>Meet Leo, Vince and Lou</h2>
 <p>Send Leo in close or let Vince cover him from two blocks away. Lou makes the rounds on his own. Look for the gold bag to follow your money home.</p>
-<a href="crew/?build=05#lineup"><img src="art/Crew05.png" style="width:100%;height:auto;display:block;margin:22px auto" loading="lazy" alt="Read the profiles of Leo Bassi, Vince Marzano and Lou DeMarco"></a>
-<p><a class="release-link" href="crew/?build=05#lineup">Browse the character profiles ↗</a></p>
+<a href="crew/?build=06#lineup"><img src="art/Crew05.png" style="width:100%;height:auto;display:block;margin:22px auto" loading="lazy" alt="Read the profiles of Leo Bassi, Vince Marzano and Lou DeMarco"></a>
+<p><a class="release-link" href="crew/?build=06#lineup">Browse the character profiles ↗</a></p>
 <div class="feature">
 <div><div class="kicker">Design study &nbsp;◆&nbsp; The family sedan</div>
 <h2>Who’s riding?</h2>
-<p>Eddie “Wheels” Costa has the keys. Pick two passengers, swap seats and see who you recognize at street size. The sedan is a website preview only. <a class="release-link" href="journal/?build=05#solo05">See the new badges, crew panel and autosave in our Mac capture ↗</a></p>
-<a class="release-link" href="crew/?build=05">Meet all 11 and try the sedan ↗</a></div>
-<a href="crew/?build=05" aria-label="Try the sedan with Leo and Vince"><img style="display:block;width:100%;height:auto" src="crew/close.png" loading="lazy" alt="Leo in a red cap and Vince in a fedora ride with Eddie"></a>
+<p>Eddie “Wheels” Costa has the keys. Pick two passengers, swap seats and see who you recognize at street size. The sedan is a website preview only. <a class="release-link" href="journal/?build=06#solo06">See the latest playtest in our journal ↗</a></p>
+<a class="release-link" href="crew/?build=06">Meet all 11 and try the sedan ↗</a></div>
+<a href="crew/?build=06" aria-label="Try the sedan with Leo and Vince"><img style="display:block;width:100%;height:auto" src="crew/close.png" loading="lazy" alt="Leo in a red cap and Vince in a fedora ride with Eddie"></a>
 </div>
 <div class="feature" id="street-preview">
 <div>
 <div class="kicker">Development journal &nbsp;◆&nbsp; Mac capture</div>
-<h2>Outside the Social Club</h2>
-<p>Look for Leo beside the green awning. Across the street, new signs mark the deli and fruit stand. Follow the streetlamps along the raised sidewalks, then pull back to see the bridge lights in New York Harbor.</p>
-<p>These screenshots show the game running on Mac at phone size.</p>
-<p><a class="button" href="journal/?build=05#street-details">See all four views ↗</a></p>
+<h2>Little Italy in motion</h2>
+<p>Follow the elevated train, watch a tugboat pass the piers and find Leo outside the Social Club. This silent 16-second clip shows the game running on Mac at phone size.</p>
+<p><a class="button" href="journal/?build=06#solo06">Read the development journal ↗</a></p>
 </div>
-<figure><a href="journal/solo05-collector.png"><img loading="lazy" width="422" height="800" src="journal/solo05-collector.png" alt="Leo outside the Social Club with the deli on the left and the fruit stand on the right"></a><figcaption>Street view · Mac prototype</figcaption></figure>
+<video controls playsinline muted preload="metadata" poster="art/play06/club.png" src="art/play06/walkthrough.mp4" aria-label="Train, waterfront and street life in Little Italy, silent" style="margin:auto;width:100%;max-width:350px;border:1px solid #ad864f;border-radius:16px"></video>
 </div>
 <div class="kicker">One continuous map</div><h2>From harbor to sidewalk</h2>
 <p>Start with the two family crests, then follow the shop markers down to Leo and Vince. Tap a view to enlarge it.</p>
-<div class="latest"><figure><a href="journal/details-City.png"><img loading="lazy" src="journal/details-City.png" alt="City · Locate both families"></a><figcaption>City · Locate both families</figcaption></figure>
-<figure><a href="journal/details-District.png"><img loading="lazy" src="journal/details-District.png" alt="District · Compare routes"></a><figcaption>District · Compare routes</figcaption></figure>
-<figure><a href="journal/details-Max.png"><img loading="lazy" src="journal/details-Max.png" alt="Leo outside the Social Club"></a><figcaption>Leo outside the Social Club</figcaption></figure>
-<figure><a href="journal/details-Vince.png"><img loading="lazy" src="journal/details-Vince.png" alt="Vince by the fire escape"></a><figcaption>Vince by the fire escape</figcaption></figure>
+<div class="latest"><figure><a href="art/play06/city.png"><img loading="lazy" src="art/play06/city.png" alt="City · Locate both families"></a><figcaption>City · Locate both families</figcaption></figure>
+<figure><a href="art/play06/district.png"><img loading="lazy" src="art/play06/district.png" alt="District · Compare routes"></a><figcaption>District · Compare routes</figcaption></figure>
+<figure><a href="art/play06/local.png"><img loading="lazy" src="art/play06/local.png" alt="Collectors and a patrol at Local zoom"></a><figcaption>Local · Track the money bags</figcaption></figure>
+<figure><a href="art/play06/street.png"><img loading="lazy" src="art/play06/street.png" alt="Street · Choose a target"></a><figcaption>Street · Choose a target</figcaption></figure>
 </div>
-<p><a class="release-link" href="journal/?build=05#street-details">Watch the crosswalk animation study in the journal ↗</a></p></section>
+<p><a class="release-link" href="journal/?build=06#street-details">See the earlier crossing study in the journal ↗</a></p></section>
 </main>
 <footer><div class="studio-mark"><div class="edgs" style="text-align:center;width:100%;font:14px/1.7 system-ui,sans-serif;"><img loading="lazy" src="art/explosive-designs.png?v=edgs" width="184" height="184" alt="Explosive Designs Game Studio"><br><strong>EXPLOSIVE DESIGNS GAME STUDIO</strong><br><em>Serious about having fun.</em></div></div><p>Legal Crime 2027 is a working title for an independent project unaffiliated with Byte Enchanters.</p><a href="#top">Back to top ↑</a></footer>
 <dialog aria-label="Image viewer">
@@ -250,7 +257,7 @@ const music=document.querySelector('#theme'),listen=document.querySelector('#lis
 function remember(value){try{localStorage.setItem('lc-theme',value)}catch{}}
 function label(){listen.textContent=music.paused?'♫ Play theme':'Ⅱ Pause theme'}
 function startMusic(){
-  if(!Number(gain.value))gain.value=55;
+  if(!Number(gain.value))gain.value=12;
   music.volume=Number(gain.value)/100;
   music.play().catch(label);
 }
@@ -261,7 +268,9 @@ listen.onclick=()=>{
   if(music.paused){remember('on');startMusic()}
   else{remember('off');music.pause()}
 };
+try{const saved=localStorage.getItem('lc-gain');if(saved!==null)gain.value=saved}catch{}
 gain.oninput=()=>{
+  try{localStorage.setItem('lc-gain',gain.value)}catch{}
   music.volume=Number(gain.value)/100;
   if(!Number(gain.value)){remember('off');music.pause()}
 };
