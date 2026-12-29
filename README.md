@@ -2,7 +2,8 @@
 
 <a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="art/Mulberry.jpg" width="100%" alt="A boss overlooks Little Italy at sunset"></a>
 
-<p align="center"><a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="visit-game-site.svg" width="960" alt="Visit the Legal Crime 2027 website — Preview Little Italy, meet the crew and view the gallery"></a></p>
+<p align="center"><a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="visit-game-site.svg" width="960" alt="Visit the Legal Crime 2027 website — Preview Little Italy, meet the crew and view the gallery"></a><br>
+<a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="explore-potato-panic.svg" width="960" alt="Explore Potato Panic! — Party game with Patel"></a></p>
 
 <img width="84" src="art/Leo-next.png" alt="Leo, proposed next icon">
 
