@@ -76,3 +76,5 @@ Android requires ARM64, Android 7.0 or later and OpenGL ES 3. The unsigned iPhon
 Legal Crime 2027 is a working title for an independent project unaffiliated with Byte Enchanters. Concept illustrations include AI-generated art. Final gameplay and visuals may change.
 
 Website typography uses [Limelight](fonts/limelight-OFL.txt) and [Barlow Condensed](fonts/barlowcondensed-OFL.txt) under the SIL Open Font License.
+
+<p align="center"><img src="art/explosive-designs.png" width="184" height="184" alt="Explosive Designs Game Studio"></p>
