@@ -17,7 +17,7 @@
 
 <table>
 <tr>
-<td width="34%" align="center"><a href="https://calke96861.github.io/LegalCrime2027-Releases/#game"><img src="art/Guide-board.png" width="270" alt="Leo selecting a shop in Little Italy"></a></td>
+<td width="34%" align="center"><a href="https://calke96861.github.io/LegalCrime2027-Releases/#game"><img src="journal/details-menu.png" width="270" alt="Menu · Mac preview"></a><br>Menu · Mac preview</td>
 <td width="66%" align="center">
 <a name="installation"></a>
 <h2>Start here · Installation</h2>
@@ -30,16 +30,18 @@
 <a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.3/LegalCrime2027.apk"><img width="440" src="android.svg" alt="Download APK for Android · 42.8 MB"></a><br>
 <a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.3/LegalCrime2027-unsigned.ipa"><img width="440" src="iphone.svg" alt="Download unsigned IPA for iPhone · 36.8 MB · Signing required"></a>
 </p>
-<p><a href="https://calke96861.github.io/LegalCrime2027-Releases/#game">How to play</a> · <a href="https://calke96861.github.io/LegalCrime2027-Releases/zoom/">Zoom concepts</a> · <a href="https://github.com/calke96861/LegalCrime2027-Releases/releases">Releases</a></p>
+<p><a href="https://calke96861.github.io/LegalCrime2027-Releases/#game">How to play</a> · <a href="https://calke96861.github.io/LegalCrime2027-Releases/journal/#street-details">Current views</a> · <a href="https://github.com/calke96861/LegalCrime2027-Releases/releases">Releases</a></p>
 </td>
 </tr>
 </table>
 
 ## Little Italy, New York · 1927
 
-[![Solo prototype on Mac](art/Italy-Play.png)](art/Italy-Play.png)
+**Mac development preview** · The public phone downloads remain on Build 03.
 
-[View the opening menu](art/Italy-Title.jpg)
+[![Little Italy in landscape](journal/details-wideStreet.png)](journal/details-wideStreet.png)
+
+In the preview, choose your colors and crest. Tap the Social Club to hire with delivered cash. In Build 03, use the Hire button at the bottom of the screen.
 
 Choose **How to play → Guided payday**. Tap HQ, select Leo, tap the marked shop, confirm Extort and end the turn. In a match, check the hint above the crew. Toggle hints under Menu.
 
@@ -51,22 +53,13 @@ Our first solo prototype pits you against one computer boss in a turn-based figh
 
 [See the Little Italy preview](https://calke96861.github.io/LegalCrime2027-Releases/#game)
 
-[Explore the four zoom concepts](https://calke96861.github.io/LegalCrime2027-Releases/zoom/) · Art preview for a future build
+## Explore the city · Mac preview
 
-## Meet the crew
+| City | District | Local | Street |
+| --- | --- | --- | --- |
+| [![City · Locate both families](journal/details-City.png)](journal/details-City.png) | [![District · Compare routes](journal/details-District.png)](journal/details-District.png) | [![Local · Find the corner shops](journal/details-Neighborhood.png)](journal/details-Neighborhood.png) | [![Street · Choose your next move](journal/details-Street.png)](journal/details-Street.png) |
 
-From the red cap on the docks to the white suit at headquarters, each of these ten character concepts has a distinct silhouette. Look for the collector’s satchel when the streets get crowded.
-
-[![Ten illustrated character classes](art/Crew.jpg)](art/Crew.jpg)
-
-## Explore the city
-
-| Street view | Neighborhood view |
-| --- | --- |
-| [![Vince on Dock Street](art/Dock-Street-Close.jpg)](art/Dock-Street-Close.jpg) | [![The crew’s route to the market](art/Neighborhood.jpg)](art/Neighborhood.jpg) |
-| Pick an individual gangster. | See where the crew is headed. |
-
-[View the five-borough map in portrait](art/Boroughs.jpg)
+[Watch the crossing study and see the latest street details](https://calke96861.github.io/LegalCrime2027-Releases/journal/#street-details)
 
 ## Build 03
 

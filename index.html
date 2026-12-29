@@ -104,7 +104,7 @@ a:focus-visible{outline-offset:2px}
 .lc-links{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 20px;margin-top:12px}
 .lc-links a{padding:10px 0}
 #releases>p,#releases>.kicker,#download-heading{text-align:center;margin-inline:auto}
-@media(max-width:700px){.installs>a{display:none}.installs{max-width:500px}}
+@media(max-width:700px){.installs>div:first-child{display:none}.installs{max-width:500px}}
 .button{background:#10583f;color:#ffedbd;border:2px solid #e1ad60;box-shadow:inset 0 0 0 3px #082f2a,inset 0 0 0 4px #b39152;border-radius:10px}
 .button:hover{background:#147352}
 @media(max-width:700px){.installs{grid-template-columns:1fr;gap:14px}}
@@ -116,6 +116,16 @@ a:focus-visible{outline-offset:2px}
 footer{flex-wrap:wrap}footer .studio-mark{width:100%;display:flex;justify-content:center}footer .studio-mark img{max-width:100%;height:auto}
 .other-game{display:block;width:min(92%,680px);margin:8px auto 16px;line-height:0}.other-game img{display:block;width:100%;height:auto}.other-game:hover img,.other-game:focus-visible img,.other-game:active img{filter:brightness(1.09) drop-shadow(0 0 8px #77f6ff55)}
 .other-game:focus-visible{outline:3px solid white;outline-offset:4px}
+.intro .release-link{display:block;width:fit-content;padding-block:13px;text-shadow:0 1px 4px #061320}
+#street-preview{max-width:1000px;margin:0 auto 3rem;padding-bottom:3rem;border-bottom:3px double var(--line)}
+#street-preview figure{width:min(100%,290px);justify-self:center}
+#street-preview img{height:auto}
+#street-preview p+p{margin-top:1em}
+#street-preview figcaption{text-align:center}
+@media(max-width:600px){.intro .release-link{margin-inline:auto}}
+.latest{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:2rem auto}
+.latest figure{grid-area:auto;margin:0}.latest figure img{aspect-ratio:auto;height:auto}
+@media(max-width:820px){.latest{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px}}
 </style>
 </head>
 <body id="top">
@@ -129,6 +139,7 @@ footer{flex-wrap:wrap}footer .studio-mark{width:100%;display:flex;justify-conten
 <div class="year">2027</div>
 <p class="lead">New York, 1927. Two bosses. One neighborhood. How much of Little Italy can you hold?</p>
 <a class="button" href="#releases">Get the playtest <span aria-hidden="true">↓</span></a>
+<a class="release-link" href="#street-preview">Little Italy up close · Mac preview ↓</a>
 </div>
 </section>
 <a class="other-game" href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="explore-potato-panic-static.svg" width="960" alt="Explore Potato Panic! — Party game with Patel"></a>
@@ -137,7 +148,7 @@ footer{flex-wrap:wrap}footer .studio-mark{width:100%;display:flex;justify-conten
 <h2 id="download-heading">Play Little Italy</h2>
 <p>Start in portrait or rotate to landscape. Choose <strong>How to play → Guided payday</strong> for a practice run with Leo. These early builds have passed packaging checks. Phone testing is ongoing.</p>
 <div class="installs">
-<a href="#game"><img src="art/Guide-board.png" width="270" alt="Leo selecting a shop in Little Italy"></a>
+<div style="text-align:center"><a href="#game"><img style="max-width:100%" src="journal/details-menu.png" width="270" alt="Main menu in the Mac preview"></a><p>Menu · Mac preview</p></div>
 <div>
 <div class="install" id="install">
 <h3>Start here · Installation</h3>
@@ -158,45 +169,43 @@ footer{flex-wrap:wrap}footer .studio-mark{width:100%;display:flex;justify-conten
 <div class="game-copy">
 <div class="feature">
 <div>
-<div class="kicker">What’s in build 03 &nbsp;◆&nbsp; Solo strategy</div>
+<div class="kicker">Solo strategy &nbsp;◆&nbsp; In development on Mac</div>
 <h2>Little Italy</h2>
-<p>Take on one computer rival. Each boss starts with two gangsters and empty pockets. The corner shops are easy money. The bigger prize is in the middle of the neighborhood, where a shopkeeper might call the police.</p>
-<p style="margin-top:1em">Choose your opponent’s skill level from <strong>Beginner, Novice, Advanced</strong> or <strong>Expert</strong>.</p>
+<p>Two bosses start with two gangsters each and empty pockets. Choose Beginner, Novice, Advanced or Expert. Secure the corner shops, then decide whether a richer business is worth a police call.</p>
+<p style="margin-top:1em">In the latest preview, choose a family crest and color. Tap your crest or the Social Club to hire. Keep an eye on delivered cash. Money in transit won’t pay for a recruit.</p>
+<p style="margin-top:1em"><strong>Playing Build 03?</strong> Use the Hire button at the bottom of the screen. All screenshots here show the newer Mac version.</p>
+</div><figure><a href="journal/details-wideStreet.png"><img loading="lazy" src="journal/details-wideStreet.png" alt="Street · Landscape"></a><figcaption>Street · Landscape</figcaption></figure>
 </div>
-<figure><a href="art/Italy-Play.png"><img loading="lazy" src="art/Italy-Play.png" alt="Little Italy on the Mac with Leo selected, Vince ready and eight shops between rival headquarters"></a><figcaption>Little Italy &nbsp; / &nbsp; Mac prototype</figcaption></figure>
-</div>
-<p style="margin-top:2em">In a match, check the strip above your crew for your next move. Use <strong>Menu</strong> to switch hints on or off. These portrait views were captured on Mac. The police example uses a staged call.</p><div class="phones"><figure><a href="art/Guide-hq.png"><img loading="lazy" src="art/Guide-hq.png" alt="Gold outline around the home base in the guided lesson"></a><figcaption>01 · Find your headquarters</figcaption></figure>
-<figure><a href="art/Guide-board.png"><img loading="lazy" src="art/Guide-board.png" alt="Leo selected with a gold ring around a safe shop"></a><figcaption>02 · Secure a shop</figcaption></figure>
-<figure><a href="art/Guide-police.png"><img loading="lazy" src="art/Guide-police.png" alt="Police warning with a deadline and a Show me button"></a><figcaption>03 · Escape before arrest</figcaption></figure>
+<div class="phones"><figure><a href="journal/details-Family.png"><img loading="lazy" src="journal/details-Family.png" alt="Choose a family crest"></a><figcaption>Choose a family crest</figcaption></figure>
+<figure><a href="journal/details-Neighborhood.png"><img loading="lazy" src="journal/details-Neighborhood.png" alt="Local · Find the corner shops"></a><figcaption>Local · Find the corner shops</figcaption></figure>
+<figure><a href="journal/details-Club.png"><img loading="lazy" src="journal/details-Club.png" alt="Recruit at the Social Club"></a><figcaption>Recruit at the Social Club</figcaption></figure>
 </div>
 <div class="game-grid">
-<article><h3><span>01 &nbsp; / &nbsp; The crew</span>Two actions each</h3><p>Choose Leo or Vince, then tap a highlighted block. Spend an action to move, demand a cut from a shop or attack. Gold dots show actions left. Tap Hire $100 for backup at HQ next round.</p></article>
+<article><h3><span>01 &nbsp; / &nbsp; The crew</span>Two actions each</h3><p>Choose Leo or Vince, then tap a highlighted block. Spend an action to move, demand a cut from a shop or attack. Gold dots show actions left. Tap Next to find someone who still has an action.</p></article>
 <article><h3><span>02 &nbsp; / &nbsp; The money</span>Wait for payday</h3><p>Collectors bring in the cash automatically after both bosses take a turn. Money from a distant shop can take several rounds to reach headquarters. Only then can you spend it.</p></article>
 <article><h3><span>03 &nbsp; / &nbsp; The police</span>Get off the block</h3><p>If a shopkeeper calls the cops, move your gangster away before the deadline or lose them to an arrest. Set aside a share of incoming cash to lower the risk.</p></article>
 </div>
 </div>
 </section>
 <section id="gallery">
-<p style="margin-bottom:2em"><a class="release-link" href="journal/">Read the development journal · See the new game screens ↗</a></p>
-<div class="feature" style="margin-bottom:3rem">
-<div><div class="kicker">Concept art &nbsp;◆&nbsp; Future game views</div><h2>From street to city</h2>
-<p>Find Leo at the corner shop, watch a tugboat pass the docks and follow the family crests across New York. These illustrated studies explore four camera distances. Build 03 uses the earlier map.</p>
-<p style="margin-top:1.4em"><a class="button" href="zoom/">Explore four views ↗</a></p></div>
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><a href="zoom/"><img style="width:100%" loading="lazy" src="zoom/Neighborhood.jpg" alt="Neighborhood with shops, a fountain and an elevated railway"></a><a href="zoom/"><img style="width:100%" loading="lazy" src="zoom/City.jpg" alt="City overview with family crests"></a></div></div>
-<div class="feature" style="margin-bottom:3rem">
-<figure><a href="art/Italy-Title.jpg"><img loading="lazy" src="art/Italy-Title.jpg" alt="The green and gold main menu overlooking Mulberry Street at sunset"></a><figcaption>Opening menu &nbsp; / &nbsp; Mac prototype</figcaption></figure>
-<div><div class="kicker">EXPLOSIVE DESIGNS GAME STUDIO</div><h2>Faces on the street</h2>
-<p>Look for Leo’s flat cap and Vince’s fedora. Tap either portrait to find him on the map. Gold dots show his remaining actions. When the block gets crowded, Next takes you straight to someone who can still act.</p></div>
+<div class="feature" id="street-preview">
+<div>
+<div class="kicker">Development journal &nbsp;◆&nbsp; Mac preview</div>
+<h2>Outside the Social Club</h2>
+<p>Look for Leo beside the green awning. Across the street, new signs mark the deli and fruit stand. Follow the streetlamps along the raised sidewalks, then pull back to see the bridge lights in New York Harbor.</p>
+<p>We captured these views on Mac. The iPhone and Android downloads still feature the earlier streets of <strong>Build 03</strong>.</p>
+<p><a class="button" href="journal/#street-details">See all four views ↗</a></p>
 </div>
-<div class="kicker">Concept art</div><h2>From the docks to Broadway</h2>
-<p>Select an illustration to see it in full. These early concepts show where the game is headed.</p>
-<div class="grid">
-<figure><a href="art/Marquee.jpg"><img loading="lazy" src="art/Marquee.jpg" alt="A thief watches the collector cross a rainy street outside a theater"></a><figcaption>After the last show</figcaption></figure>
-<figure><a href="art/Crew.jpg"><img loading="lazy" src="art/Crew.jpg" alt="Ten character concepts, from a bat-carrying thug to the Godfather"></a><figcaption>Meet the crew</figcaption></figure>
-<figure><a href="art/Dock-Street-Close.jpg"><img loading="lazy" src="art/Dock-Street-Close.jpg" alt="Vince moves toward the collector while Leo heads to the market"></a><figcaption>Dock Street payday</figcaption></figure>
-<figure><a href="art/Neighborhood.jpg"><img loading="lazy" src="art/Neighborhood.jpg" alt="A neighborhood of warehouses, shops and elevated rail tracks"></a><figcaption>The market route</figcaption></figure>
-<figure><a href="art/Boroughs.jpg"><img loading="lazy" src="art/Boroughs.jpg" alt="A stylized map of New York Harbor with Lower Manhattan selected"></a><figcaption>Five boroughs</figcaption></figure>
-</div></section>
+<figure><a href="journal/details-Street.png"><img loading="lazy" width="422" height="800" src="journal/details-Street.png" alt="Leo outside the Social Club with the deli on the left and the fruit stand on the right"></a><figcaption>Street view · Mac prototype</figcaption></figure>
+</div>
+<div class="kicker">Mac preview &nbsp;◆&nbsp; One continuous map</div><h2>From harbor to sidewalk</h2>
+<p>Start with the two family crests, then follow the shop markers down to Leo and Vince. Tap a view to enlarge it.</p>
+<div class="latest"><figure><a href="journal/details-City.png"><img loading="lazy" src="journal/details-City.png" alt="City · Locate both families"></a><figcaption>City · Locate both families</figcaption></figure>
+<figure><a href="journal/details-District.png"><img loading="lazy" src="journal/details-District.png" alt="District · Compare routes"></a><figcaption>District · Compare routes</figcaption></figure>
+<figure><a href="journal/details-Max.png"><img loading="lazy" src="journal/details-Max.png" alt="Leo outside the Social Club"></a><figcaption>Leo outside the Social Club</figcaption></figure>
+<figure><a href="journal/details-Vince.png"><img loading="lazy" src="journal/details-Vince.png" alt="Vince by the fire escape"></a><figcaption>Vince by the fire escape</figcaption></figure>
+</div>
+<p><a class="release-link" href="journal/#street-details">Watch the crosswalk animation study in the journal ↗</a></p></section>
 </main>
 <footer><div class="studio-mark"><div class="edgs" style="text-align:center;width:100%;font:14px/1.7 system-ui,sans-serif;"><img loading="lazy" src="art/explosive-designs.png?v=edgs" width="184" height="184" alt="Explosive Designs Game Studio"><br><strong>EXPLOSIVE DESIGNS GAME STUDIO</strong><br><em>Serious about having fun.</em></div></div><p>Legal Crime 2027 is a working title. Independent project unaffiliated with Byte Enchanters.<br>Concept illustrations include AI-generated art. Gameplay and visuals may change.</p><a href="#top">Back to top ↑</a></footer>
 <dialog aria-label="Image viewer">
