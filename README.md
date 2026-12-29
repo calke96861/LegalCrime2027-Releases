@@ -53,6 +53,8 @@ Our first solo prototype pits you against one computer boss in a turn-based figh
 
 [See the Little Italy preview](https://calke96861.github.io/LegalCrime2027-Releases/#game)
 
+[Hear the new theme and see the opening illustration](https://calke96861.github.io/LegalCrime2027-Releases/journal/#overture)
+
 ## Explore the city · Mac preview
 
 | City | District | Local | Street |
