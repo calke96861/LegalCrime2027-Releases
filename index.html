@@ -90,14 +90,21 @@ a:focus-visible{outline-offset:2px}
 #releases{display:block;background:linear-gradient(130deg,#0d2b2b,#0a1c27)}
 #releases .kicker{color:var(--g)}
 #releases p{max-width:75ch}
-.installs{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:28px 0 20px}
-.install{padding:clamp(18px,3vw,38px);border:1px solid #c59a56;border-radius:5px;background:#081c22;display:flex;flex-direction:column}
-.install h3{font:400 clamp(24px,3vw,40px) Limelight,Georgia;margin:0 0 8px;color:#ffdfa6}
-.install details{margin:14px 0 20px;flex:1;color:#e4ddce}
-.install summary{cursor:pointer;padding:12px 0;color:#87e8c2;font-weight:bold}
+.installs{display:grid;grid-template-columns:minmax(0,270px) minmax(0,500px);justify-content:center;align-items:center;gap:36px;margin:28px auto 20px}
+.installs img{display:block;width:100%;height:auto;border-radius:12px}
+.install{padding:clamp(12px,2vw,22px);border:2px solid #c59a56;border-radius:16px;background:#081c22;overflow-wrap:anywhere}
+.install h3{font:400 clamp(21px,3vw,30px) Limelight,Georgia;margin:0 0 8px;color:#ffdfa6;text-align:center}
+.install p{font-size:1rem;margin:6px 0 12px}
+.install details{margin:10px 0;color:#e4ddce;border-top:1px solid #526354}
+.install summary{cursor:pointer;padding:14px 0;color:#87e8c2}
 .install ol{padding-left:20px;margin:0 0 12px}
 .install li+li{margin-top:.6rem}
-.install .button{justify-content:center;text-align:center;letter-spacing:.08em}
+.lc-downloads{display:grid;gap:10px;max-width:440px;margin:22px auto 0}
+.lc-downloads a:hover{filter:brightness(1.17)}
+.lc-links{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 20px;margin-top:12px}
+.lc-links a{padding:10px 0}
+#releases>p,#releases>.kicker,#download-heading{text-align:center;margin-inline:auto}
+@media(max-width:700px){.installs>a{display:none}.installs{max-width:500px}}
 .button{background:#10583f;color:#ffedbd;border:2px solid #e1ad60;box-shadow:inset 0 0 0 3px #082f2a,inset 0 0 0 4px #b39152;border-radius:10px}
 .button:hover{background:#147352}
 @media(max-width:700px){.installs{grid-template-columns:1fr;gap:14px}}
@@ -124,14 +131,22 @@ a:focus-visible{outline-offset:2px}
 <section id="releases" aria-labelledby="download-heading">
 <div class="kicker">Explosive Designs &nbsp;◆&nbsp; 0.1.0 &nbsp; / &nbsp; Build 03</div>
 <h2 id="download-heading">Play Little Italy</h2>
-<p>Start in portrait or rotate to landscape. Choose <strong>How to play → Guided payday</strong> for a practice run with Leo. These early builds have passed packaging checks. Neither has been tested on a physical phone yet.</p>
+<p>Start in portrait or rotate to landscape. Choose <strong>How to play → Guided payday</strong> for a practice run with Leo. These early builds have passed packaging checks. Phone testing is ongoing.</p>
 <div class="installs">
-<article class="install"><h3>Android</h3><p>Test APK · 42.8 MB · ARM64 phones<br>Android 7.0 or later with OpenGL ES 3.</p>
-<details><summary>Android installation guide</summary><ol><li>Download the APK on your phone. Open LegalCrime2027.apk from Downloads.</li><li>Review any Android security prompts. If you don’t trust the source, cancel installation.</li><li>Tap Install and open Legal Crime 2027. Try How to play, then Guided payday.</li></ol></details>
-<a class="button" href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.3/LegalCrime2027.apk">Download APK ↓</a></article>
-<article class="install"><h3>iPhone</h3><p>Unsigned IPA · 36.8 MB · iOS 15 or later<br><strong>Requires signing before installation.</strong></p>
-<details><summary>iPhone signing guide</summary><ol><li>Save LegalCrime2027-unsigned.ipa to Files.</li><li>Use your existing iOS signing method to sign the file for your device. The download alone cannot install the game.</li><li>Follow your signing provider’s instructions to install. If you don’t have a signing method, wait for a future distribution option.</li></ol></details>
-<a class="button" href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.3/LegalCrime2027-unsigned.ipa">Download unsigned IPA ↓</a></article>
+<a href="#game"><img src="art/Guide-board.png" width="270" alt="Leo selecting a shop in Little Italy"></a>
+<div>
+<div class="install" id="install">
+<h3>Start here · Installation</h3>
+<p style="text-align:center">Choose your phone before downloading.</p>
+<details><summary><b>Android · APK installation guide</b></summary><p>ARM64 phones running Android 7.0 or later with OpenGL ES 3.</p><ol><li>Download the APK on your phone. Open LegalCrime2027.apk from Downloads.</li><li>Review any Android security prompts. If you don’t trust the source, cancel installation.</li><li>Tap Install and open Legal Crime 2027. Try How to play, then Guided payday.</li></ol></details>
+<details><summary><b>iPhone · IPA signing and installation guide</b></summary><p>iOS 15 or later. Signing is required before installation.</p><ol><li>Save LegalCrime2027-unsigned.ipa to Files.</li><li>Use your existing iOS signing method to sign the file for your device. The download alone cannot install the game.</li><li>Follow your signing provider’s instructions to install. If you don’t have a signing method, wait for a future distribution option.</li></ol></details>
+</div>
+<div class="lc-downloads" role="group" aria-label="Download the playtest">
+<a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.3/LegalCrime2027.apk"><img width="440" src="android.svg" alt="Download APK for Android · 42.8 MB"></a>
+<a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.3/LegalCrime2027-unsigned.ipa"><img width="440" src="iphone.svg" alt="Download unsigned IPA for iPhone · 36.8 MB · Signing required"></a>
+</div>
+<div class="lc-links"><a class="release-link" href="#game">How to play</a><a class="release-link" href="journal/">Journal</a><a class="release-link" href="#gallery">Gallery</a><a class="release-link" href="https://github.com/calke96861/LegalCrime2027-Releases/releases">Releases</a></div>
+</div>
 </div>
 <p><a class="release-link" href="https://github.com/calke96861/LegalCrime2027-Releases/releases/tag/v0.1.0-playtest.3">Release notes and file checksums ↗</a></p>
 </section>

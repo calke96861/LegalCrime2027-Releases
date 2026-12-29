@@ -8,15 +8,29 @@
 
 **Little Italy · Public playtest · 0.1.0 (3)**
 
-[Android test APK](https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.3/LegalCrime2027.apk) &nbsp; ◆ &nbsp; [Unsigned iPhone IPA](https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.3/LegalCrime2027-unsigned.ipa)
-
-**The iPhone download requires signing before installation.** Both packages are awaiting phone testing.
-
-[Installation guides](https://calke96861.github.io/LegalCrime2027-Releases/#releases)
-
-[Visit the website](https://calke96861.github.io/LegalCrime2027-Releases/) &nbsp; ◆ &nbsp; [Development journal](https://calke96861.github.io/LegalCrime2027-Releases/journal/) &nbsp; ◆ &nbsp; [Full gallery](https://calke96861.github.io/LegalCrime2027-Releases/#gallery) &nbsp; ◆ &nbsp; [Releases](https://github.com/calke96861/LegalCrime2027-Releases/releases)
+[**Open the full playtest site →**](https://calke96861.github.io/LegalCrime2027-Releases/) · [Little Italy preview](https://calke96861.github.io/LegalCrime2027-Releases/#game) · [Development journal](https://calke96861.github.io/LegalCrime2027-Releases/journal/) · [Full gallery](https://calke96861.github.io/LegalCrime2027-Releases/#gallery)
 
 </div>
+
+<table>
+<tr>
+<td width="34%" align="center"><a href="https://calke96861.github.io/LegalCrime2027-Releases/#game"><img src="art/Guide-board.png" width="270" alt="Leo selecting a shop in Little Italy"></a></td>
+<td width="66%" align="center">
+<a name="installation"></a>
+<h2>Start here · Installation</h2>
+<p>Choose your phone before downloading. <a href="https://calke96861.github.io/LegalCrime2027-Releases/#releases">Installation guides ↗</a></p>
+<div align="left">
+<details><summary><b>Android · APK installation guide</b></summary><p>ARM64 phones running Android 7.0 or later with OpenGL ES 3.</p><ol><li>Download the APK on your phone. Open LegalCrime2027.apk from Downloads.</li><li>Review any Android security prompts. If you don’t trust the source, cancel installation.</li><li>Tap Install and open Legal Crime 2027. Try How to play, then Guided payday.</li></ol></details>
+<details><summary><b>iPhone · IPA signing and installation guide</b></summary><p>iOS 15 or later. Signing is required before installation.</p><ol><li>Save LegalCrime2027-unsigned.ipa to Files.</li><li>Use your existing iOS signing method to sign the file for your device. The download alone cannot install the game.</li><li>Follow your signing provider’s instructions to install. If you don’t have a signing method, wait for a future distribution option.</li></ol></details>
+</div>
+<p align="center">
+<a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.3/LegalCrime2027.apk"><img width="440" src="android.svg" alt="Download APK for Android · 42.8 MB"></a><br>
+<a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.3/LegalCrime2027-unsigned.ipa"><img width="440" src="iphone.svg" alt="Download unsigned IPA for iPhone · 36.8 MB · Signing required"></a>
+</p>
+<p><a href="https://calke96861.github.io/LegalCrime2027-Releases/#game">How to play</a> · <a href="https://calke96861.github.io/LegalCrime2027-Releases/zoom/">Zoom concepts</a> · <a href="https://github.com/calke96861/LegalCrime2027-Releases/releases">Releases</a></p>
+</td>
+</tr>
+</table>
 
 ## Little Italy, New York · 1927
 
