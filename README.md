@@ -5,11 +5,11 @@
 <p align="center"><a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="visit-game-site-static.svg" width="960" alt="Visit the Legal Crime 2027 website — Preview Little Italy, meet the crew and view the gallery"></a><br>
 <a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="explore-potato-panic-static.svg" width="960" alt="Explore Potato Panic! — Party game with Patel"></a></p>
 
-<img width="84" src="art/Leo-next.png" alt="Leo, proposed next icon">
+<img width="84" src="art/AppIcon05.png" alt="Leo, the Build 05 app icon">
 
 # Legal Crime 2027
 
-**Little Italy · Public playtest · 0.1.0 (3)**
+**Little Italy · Public playtest · 0.1.0 (5)**
 
 [Little Italy preview](https://calke96861.github.io/LegalCrime2027-Releases/#game) · [Development journal](https://calke96861.github.io/LegalCrime2027-Releases/journal/) · [Full gallery](https://calke96861.github.io/LegalCrime2027-Releases/#gallery)
 
@@ -21,14 +21,14 @@
 <td width="66%" align="center">
 <a name="installation"></a>
 <h2>Start here · Installation</h2>
-<p>Choose your phone before downloading. <a href="https://calke96861.github.io/LegalCrime2027-Releases/#releases">Installation guides ↗</a></p>
+<p>Expand the guide for your phone. <a href="https://calke96861.github.io/LegalCrime2027-Releases/#releases">Installation guides ↗</a></p>
 <div align="left">
-<details><summary><b>Android · APK installation guide</b></summary><p>ARM64 phones running Android 7.0 or later with OpenGL ES 3.</p><ol><li>Download the APK on your phone. Open LegalCrime2027.apk from Downloads.</li><li>Review any Android security prompts. If you don’t trust the source, cancel installation.</li><li>Tap Install and open Legal Crime 2027. Try How to play, then Guided payday.</li></ol></details>
-<details><summary><b>iPhone · IPA signing and installation guide</b></summary><p>iOS 15 or later. Signing is required before installation.</p><ol><li>Save LegalCrime2027-unsigned.ipa to Files.</li><li>Use your existing iOS signing method to sign the file for your device. The download alone cannot install the game.</li><li>Follow your signing provider’s instructions to install. If you don’t have a signing method, wait for a future distribution option.</li></ol></details>
+<details><summary><b>Android · APK installation guide</b></summary><p>You’ll need an ARM64 phone with Android 7.0 or later and OpenGL ES 3.</p><ol><li>Download the APK on your phone. Open LegalCrime2027.apk from Downloads.</li><li>Review any Android security prompts. If you don’t trust the source, cancel installation.</li><li>Tap Install and open Legal Crime 2027. Choose Guided payday for a practice run.</li></ol></details>
+<details><summary><b>iPhone · Unsigned IPA and installation guide</b></summary><p>You’ll need iOS 15 or later. Sign the IPA before installing it.</p><ol><li>Save LegalCrime2027-unsigned.ipa to Files.</li><li>Use your existing iOS signing method to sign the file for your device. You can’t install the unsigned file directly.</li><li>Follow your signing provider’s instructions to install. If you don’t have a signing method, wait for a future distribution option.</li></ol></details>
 </div>
 <p align="center">
-<a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.3/LegalCrime2027.apk"><img width="440" src="android.svg" alt="Download APK for Android · 42.8 MB"></a><br>
-<a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.3/LegalCrime2027-unsigned.ipa"><img width="440" src="iphone.svg" alt="Download unsigned IPA for iPhone · 36.8 MB · Signing required"></a>
+<a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.5/LegalCrime2027.apk"><img width="440" src="android.svg" alt="Download APK for Android · 64.8 MB"></a><br>
+<a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.5/LegalCrime2027-unsigned.ipa"><img width="440" src="iphone.svg" alt="Download unsigned IPA for iPhone · 58.5 MB · Signing required"></a>
 </p>
 <p><a href="https://calke96861.github.io/LegalCrime2027-Releases/#game">How to play</a> · <a href="https://calke96861.github.io/LegalCrime2027-Releases/journal/#street-details">Current views</a> · <a href="https://github.com/calke96861/LegalCrime2027-Releases/releases">Releases</a></p>
 </td>
@@ -37,31 +37,30 @@
 
 ## Little Italy, New York · 1927
 
-**Mac development preview** · The public phone downloads remain on Build 03.
+**Build 05** · [Watch the 81-second walkthrough](https://calke96861.github.io/LegalCrime2027-Releases/#walkthrough) · [Read the playtest report](https://calke96861.github.io/LegalCrime2027-Releases/journal/#solo05)
 
 [![Little Italy in landscape](journal/details-wideStreet.png)](journal/details-wideStreet.png)
 
-In the preview, choose your colors and crest. Tap the Social Club to hire with delivered cash. In Build 03, use the Hire button at the bottom of the screen.
+Start with **Guided payday** to collect your first $40. For a full match, choose **Single Player**, pick a difficulty and take on a rival boss. You both start with two people and empty pockets. Protect your Social Club and take down the rival headquarters.
 
-Choose **How to play → Guided payday**. Tap HQ, select Leo, tap the marked shop, confirm Extort and end the turn. In a match, check the hint above the crew. Toggle hints under Menu.
+## Meet your crew
 
-Our first solo prototype pits you against one computer boss in a turn-based fight for the neighborhood. Pick **Beginner**, **Novice**, **Advanced** or **Expert**. Both crews start with two gangsters and no cash.
+[![Leo, Vince and Lou with their roles and street badges](art/Crew05.png)](https://calke96861.github.io/LegalCrime2027-Releases/crew/#lineup)
 
-- **Crew** — Choose a gangster and tap a highlighted block. Each gangster gets two actions per turn.
-- **Income** — Collectors take cash back to headquarters automatically. Distant shops take longer to pay.
-- **Police** — A shopkeeper can call the cops. Leave the block in time to avoid arrest, or commit a share of your income in advance to reduce the risk.
+**Leo** handles close fights. **Vince** can cover two blocks if he has a clear shot down the street. **Lou** collects your money automatically. Watch for the gold bag to see where your cash is headed.
 
-[See the Little Italy preview](https://calke96861.github.io/LegalCrime2027-Releases/#game)
+- **Hire** · Once $100 reaches the Social Club, tap your crest and choose **Hire**. Your recruit joins the action next round.
+- **Give orders** · Tap a portrait, then a highlighted block. Each person gets two actions per turn. Tap **Next** to find someone who can still act.
+- **Check the roster** · When your third member joins, tap **Crew** to see everyone’s health, remaining actions and police warnings.
+- **Resume** · Your device saves one match. Choose **Continue** and then **Resume** to pick up where you left off.
 
-[Hear the new theme and see the opening illustration](https://calke96861.github.io/LegalCrime2027-Releases/journal/#overture)
+[Read the character profiles](https://calke96861.github.io/LegalCrime2027-Releases/crew/#lineup) · [See the street badges](https://calke96861.github.io/LegalCrime2027-Releases/crew/#street)
 
-## Meet the crew
+### On the drawing board
 
-[![Leo and Vince ride with Eddie in the sedan design study](crew/close.png)](https://calke96861.github.io/LegalCrime2027-Releases/crew/)
+[![Eddie at the wheel with Leo and Vince](crew/close.png)](https://calke96861.github.io/LegalCrime2027-Releases/crew/)
 
-[Compare five passenger pairs](crew/Motor-Pool.png) · [Try the sedan](https://calke96861.github.io/LegalCrime2027-Releases/crew/) · [All 11 profiles](https://calke96861.github.io/LegalCrime2027-Releases/crew/#lineup) · [Street badges](https://calke96861.github.io/LegalCrime2027-Releases/crew/#street)
-
-In Build 03 you command Leo and Vince. The Collector works automatically. Eddie “Wheels” Costa, the sedan and the street badges are design studies. Brass knuckles mean close combat, a pistol means ranged attack and a gold bag means automatic collection.
+[Pick two passengers for Eddie’s sedan](https://calke96861.github.io/LegalCrime2027-Releases/crew/). You can try the seating arrangements on the website. The car and driver are still concepts.
 
 ## Explore the city · Mac preview
 
@@ -71,13 +70,15 @@ In Build 03 you command Leo and Vince. The Collector works automatically. Eddie 
 
 [Watch the crossing study and see the latest street details](https://calke96861.github.io/LegalCrime2027-Releases/journal/#street-details)
 
-## Build 03
+## Build 05
 
-Android requires ARM64, Android 7.0 or later and OpenGL ES 3. The unsigned iPhone package requires iOS 15 or later and a signing method. [Read the release notes and verify file checksums](https://github.com/calke96861/LegalCrime2027-Releases/releases/tag/v0.1.0-playtest.3).
+On Mac, 100 scripted players finished 500 matches using the game files packaged for both phones. Three more matches reached the 45-turn test limit. We have yet to test this build on physical phones. [See every match](journal/solo05-matches.csv).
+
+Android requires ARM64, Android 7.0 or later and OpenGL ES 3. The unsigned iPhone package requires iOS 15 or later and a signing method. [Read the release notes and verify file checksums](https://github.com/calke96861/LegalCrime2027-Releases/releases/tag/v0.1.0-playtest.5).
 
 ---
 
-Legal Crime 2027 is a working title for an independent project unaffiliated with Byte Enchanters. Concept illustrations include AI-generated art. Final gameplay and visuals may change.
+Legal Crime 2027 is a working title for an independent project unaffiliated with Byte Enchanters.
 
 Website typography uses [Limelight](fonts/limelight-OFL.txt) and [Barlow Condensed](fonts/barlowcondensed-OFL.txt) under the SIL Open Font License.
 

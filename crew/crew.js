@@ -1,16 +1,16 @@
 'use strict';
 const roster=[
- ['Leo Bassi','Associate','Playable','The corner grocer still calls him Red. Leo grew up carrying produce crates and playing stickball on the same two blocks.','Starts with you. Secure a neighboring shop or fight at close range. The knuckles mark close combat. Leo carries a bat.'],
- ['Vince Marzano','Pistol Man','Playable','Vince used to press suits above a tailor’s shop. He still checks his cuffs before he steps into the street.','Starts with you. In the Mac preview he can reach an opponent two blocks away along a clear, straight street.'],
- ['Benny Porter','Thompson Man','Concept','A former stagehand, Benny knows how to move a whole company through a narrow backstage door. He takes his cues from the driver.','Proposed specialty · Cover the crew from the sedan. A passenger attack spends one of the car’s two actions.'],
- ['Gus Ferraro','Shotgun Man','Concept','Gus worked the door at a basement dance hall. He has never raised his voice, even on a Saturday night.','Proposed specialty · Hold a crowded corner. A short, wide attack could also hurt friendly crew.'],
- ['Lucia Serra','Sniper','Concept','Lucia paints lettering on water towers. She knows which rooftops offer a clear view and which ones shake when the train passes.','Proposed specialty · Cover a long, clear street. She needs time to settle into position after moving.'],
- ['Arthur Vale','Hit Man','Concept','Arthur always arrives early, checks his watch and leaves before dessert. Even his friends disagree about what he does for a living.','Proposed specialty · Pass unnoticed until his first attack. His cover is gone once he acts.'],
- ['Rose Bell','Thief','Concept','Rose worked the coat check at the Rialto. She remembers every face, every pocket and who went home with the wrong hat.','Proposed choice · Take cash from a rival shop or steal a ledger at an unguarded Social Club to reveal a collector route.'],
- ['Nico Vitale','Demolition','Concept','The youngest of three bridge workers, Nico fixes clocks in his spare time. His goggles have survived two winters on the elevated line.','Proposed specialty · Close a rival business for a round. The disruption buys time without changing who owns the block.'],
- ['Lou DeMarco','Collector','Automatic','Lou knows every shopkeeper by name. The leather satchel stays with him from the first morning pickup to the last trip home.','Works on his own. Cash stays in transit until it reaches your Club. Look for the gold bag in the marker study.'],
- ['Don Carlo Riva','The Boss','Concept','Carlo holds court at the back table of the Social Club. He pours the coffee himself when a decision matters.','Proposed role · Lead the family and approve promotions. You run the family today, but the Boss has no separate street orders.'],
- ['Eddie “Wheels” Costa','Driver','Concept','Eddie learned the neighborhood on a bakery route. He can spot a blocked street by the way the delivery boys turn their heads.','Proposed role · Bring the sedan, carry two passengers and move farther than the crew can walk. Look for the teal cap with a gold band.']
+ ['Leo Bassi','Associate','Playable','The corner grocer still calls him Red. Leo grew up hauling produce crates and playing stickball on these same two blocks.','Send Leo to demand a cut from the shop next door. In a fight, he needs to get close enough to swing his bat.'],
+ ['Vince Marzano','Pistol Man','Playable','Vince used to press suits at the tailor’s shop. He still checks his cuffs before stepping into the street.','Vince can hit a rival two blocks away if he has a clear shot down a straight street.'],
+ ['Benny Porter','Thompson Man','Concept','Benny used to work backstage. He could get a whole chorus line through a narrow door without missing a cue.','Benny could cover the crew from the sedan. Firing from his seat would use one of the car’s two actions.'],
+ ['Gus Ferraro','Shotgun Man','Concept','Gus worked the door at a basement dance hall. Even on a packed Saturday night, he never had to raise his voice.','Gus could hold a corner at close range. His shotgun’s wide spread could catch your own crew in the crossfire.'],
+ ['Lucia Serra','Sniper','Concept','Lucia paints signs on water towers. She knows which rooftops have a clear view and which ones shake when the train passes.','Lucia could cover a long stretch of street. After a move, she’d need time to line up her shot.'],
+ ['Arthur Vale','Hit Man','Concept','Arthur always arrives early, checks his watch and leaves before dessert. Even his friends disagree about what he does for a living.','Arthur could blend into the crowd until his first attack gives him away.'],
+ ['Rose Bell','Thief','Concept','Rose worked the coat check at the Rialto. She remembers every face, every pocket and who went home with the wrong hat.','Rose could swipe cash from a rival shop or steal the ledger from an unguarded Social Club to learn the Collector’s route.'],
+ ['Nico Vitale','Demolition','Concept','Nico works on bridges with his two older brothers. At home, he repairs clocks at the kitchen table.','Nico could shut down a rival shop for one round. The rival would keep the shop but miss a payday.'],
+ ['Lou DeMarco','Collector','Automatic','Lou knows every shopkeeper by name. He keeps his leather satchel close from the first pickup to the last trip home.','Lou picks up the cash from your shops after both sides take a turn. You can spend it once he reaches the Social Club.'],
+ ['Don Carlo Riva','The Boss','Concept','Carlo holds court at the back table of the Social Club. When a decision matters, he pours the coffee himself.','Carlo could decide who becomes a made man and who gets to lead a crew.'],
+ ['Eddie “Wheels” Costa','Driver','Concept','Eddie learned the neighborhood on a bakery route. One glance at the delivery boys turning around tells him the next street is blocked.','Eddie could take two passengers farther in a turn than they could walk. Look for his teal cap with the gold band.']
 ];
 const marks=[
  '<g transform="rotate(-12 16 16)"><path fill-rule="evenodd" d="M6 14Q16 10 26 14L24 18Q21 19 21 23Q16 25 11 23Q11 19 8 18ZM10 17Q13 18 13 21Q16 22 19 21Q19 18 22 17Z"/>'+[8.2,13.4,18.6,23.8].map((x,j)=>'<g transform="translate('+x+' '+(j===0||j===3?13:12)+')"><circle r="3.35"/><circle r="1.85" fill="#082729"/></g>').join('')+'</g>',
@@ -65,7 +65,7 @@ function refresh(){
  document.querySelectorAll('select').forEach((s,n)=>{s.value=aboard[n];portrait(s.closest('.seat').querySelector('canvas'),aboard[n],true)})
 }
 function init(){
- for(const i of [10,0,1,2,3,4,5,6,7,8,9]){
+ for(const i of [0,1,8,10,2,3,4,5,6,7,9]){
  const [name,role,status,bio,skill]=roster[i];
  const article=document.createElement('article');article.className='person';
  article.id=role.toLowerCase().replaceAll(' ','-');
@@ -81,11 +81,11 @@ function init(){
  }
  $('#next').onclick=()=>{pair=(pair+1)%pairs.length;aboard=pairs[pair].slice();refresh()};
  $('#swap').onclick=()=>{aboard.reverse();refresh()};
- const notes={detail:'Inspection view · See the faces through the open windows.',street:'Street · About 94 pixels wide. Check the hats, then use the portraits to confirm.',zoom:'Max zoom · About 198 pixels wide. Look for hat bands and coat colors.'};
+ const notes={detail:'Can you tell who’s riding by their hats alone?',street:'At street size, check the portraits to see who’s in each seat.',zoom:'Look for the colors of the passengers’ hats and coats.'};
  document.querySelectorAll('button[data-size]').forEach(b=>b.onclick=()=>{
  document.querySelectorAll('button[data-size]').forEach(a=>a.setAttribute('aria-pressed',a===b));
  $('.scene').dataset.size=b.dataset.size;$('#note').textContent=notes[b.dataset.size]});
- for(const [i,label] of [[0,'Brass knuckles · Close combat'],[1,'Pistol · Ranged attack'],[8,'Money bag · Automatic collection']]){
+ for(const [i,label] of [[0,'Brass knuckles · Close combat'],[1,'Pistol · Ranged attack'],[8,'Gold bag · Cash in transit']]){
  $('#key').insertAdjacentHTML('beforeend','<div class="role">'+badge(i)+label+'</div>')
  }
  refresh();document.body.dataset.ready="yes"

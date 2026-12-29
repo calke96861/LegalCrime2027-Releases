@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#081523">
-<link rel="icon" type="image/png" href="../art/Leo-next.png">
-<link rel="apple-touch-icon" href="../art/Leo-next.png">
+<link rel="icon" type="image/png" href="../art/AppIcon05.png">
+<link rel="apple-touch-icon" href="../art/AppIcon05.png">
 <title>Building Little Italy · Legal Crime 2027 development journal</title>
 <meta name="description" content="Follow Leo and Vince from their first neighborhood map to the streets of Little Italy. See early artwork, public playtest screens and work in progress from Explosive Designs Game Studio.">
 <meta property="og:title" content="Building Little Italy · Legal Crime 2027">
@@ -119,7 +119,7 @@ button{color:var(--gold);background:#112638;border:1px solid var(--hair);font-si
 </head>
 <body id="top">
 <header>
-  <a class="brand" href="../"><img src="../art/Leo-next.png" alt="" width="44" height="44">Legal Crime 2027</a>
+  <a class="brand" href="../"><img src="../art/AppIcon05.png" alt="" width="44" height="44">Legal Crime 2027</a>
   <nav aria-label="Game"><a href="../#gallery">Gallery</a><a href="../#releases">Playtest ↗</a></nav>
 </header>
 <main>
@@ -127,14 +127,14 @@ button{color:var(--gold);background:#112638;border:1px solid var(--hair);font-si
     <div>
       <div class="label">Development journal</div>
       <h1>Building<br> Little Italy</h1>
-      <p class="intro">How do you fit a 1920s New York neighborhood on a phone and still spot two guys on the sidewalk? Follow Leo and Vince from the sketchbook to the playable streets.</p>
+      <p class="intro">How do you fit a neighborhood on a phone and still spot two guys on the sidewalk? Follow Leo and Vince from our first sketches to the streets of 1920s New York.</p>
     </div>
-    <div class="poster" role="img" aria-label="Leo holds a bat over his shoulder as Vince straightens his tie, with Dock Street behind them. New artwork.">
+    <div class="poster" role="img" aria-label="Leo holds a bat over his shoulder as Vince straightens his tie, with Dock Street behind them.">
       <img src="leo.png" alt="" width="345" height="384"><img src="vince.png" alt="" width="289" height="384">
     </div>
   </div>
   <div class="contents" aria-label="Journal entries">
-    <a href="#sedan"><span>New</span>Crew</a><a href="#overture">Music</a><a href="#street-details">Street details</a>
+    <a href="#solo05"><span>New</span>Build 05</a><a href="#sedan">Sedan</a><a href="#overture">Music</a><a href="#street-details">Street details</a>
     <a href="#four-distances">Four views</a>
     <a href="#family-crest">Family crest</a>
     <a href="#social-club">Social Club</a>
@@ -142,86 +142,101 @@ button{color:var(--gold);background:#112638;border:1px solid var(--hair);font-si
     <a href="#lookout">Build 04</a>
     <a href="#play">First map tests</a>
     <a href="#crew"><span>01</span>Crew</a>
-    <a href="#map"><span>02</span>Four views</a>
+    <a href="#map"><span>02</span>Early map art</a>
     <a href="#opening"><span>03</span>Opening</a>
     <a href="#payday"><span>04</span>First payday</a>
     <a href="#archive"><span>05</span>Early art</a>
   </div>
   <!-- NEWEST ENTRY -->
+<article class="entry" id="solo05">
+<div class="meta"><time datetime="2026-12-29">Dec 29, 2026</time><span>Build 05 · Single player</span></div>
+<h2>Who still has a move?</h2>
+<p>When your third crew member joins, tap <strong>Crew</strong> to see who can still act. Tap a name to find that person on the map. Look for the brass knuckles above Leo and the pistol above Vince. The gold money bag follows your Collector as he brings the cash home.</p>
+<div class="trio">
+<figure><a href="solo05-collector.png"><img loading="lazy" width="422" height="800" src="solo05-collector.png" alt="Three role markers over a crew and Collector by the Social Club"></a><figcaption>Street · Follow the money bag</figcaption></figure>
+<figure><a href="solo05-crew.png"><img loading="lazy" width="422" height="800" src="solo05-crew.png" alt="Crew panel listing five people and their health, with three still ready"></a><figcaption>Crew · Three still have actions</figcaption></figure>
+<figure><a href="solo05-continue.png"><img loading="lazy" width="422" height="800" src="solo05-continue.png" alt="Saved match screen with Resume and New match options"></a><figcaption>Resume · Pick up where you left off</figcaption></figure>
+</div>
+<p>Build 05 saves one match on your device. Choose <strong>Continue</strong> and then <strong>Resume</strong> to pick up where you left off. If you tap <strong>New match</strong> by mistake, you can cancel before losing your progress.</p>
+<p>Want to hire someone? Once the Collector delivers $100, tap your family crest to open the Social Club. Your new recruit can act next round.</p>
+<p><a href="../#walkthrough">Watch the Build 05 walkthrough ↗</a> &nbsp; · &nbsp; <a href="../crew/#lineup">Meet the crew ↗</a></p>
+<p>We ran the game on a Mac using the same game data as the phone downloads. Each of 100 scripted players finished five matches, for 500 completed games. Three additional games reached the 45-turn test limit. The scripts recorded no missed taps. We still need to test this build on physical iPhones and Android phones.</p>
+<p>We staged the scenes above in the running game on Mac. <a href="solo05-matches.csv" download>Download the results for all 503 games (CSV)</a></p>
+</article>
 <article class="entry" id="sedan">
 <div class="meta"><time datetime="2026-12-29">Dec 29, 2026</time><span>Interactive design study</span></div>
 <h2>Three hats in a sedan</h2>
-<p>Leo wears red. Vince has a wide brim. Behind the wheel, Eddie wears a teal cap with a gold band. Try swapping passengers and shrinking the car to street size. When faces get too small, the seat portraits tell you who’s aboard.</p>
+<p>Leo wears a red cap. Vince favors a wide-brimmed fedora. Behind the wheel, Eddie wears a teal cap with a gold band. Swap passengers, then choose Street to see how small the car would look on the map. Can you still tell who’s riding with Eddie?</p>
 <a href="../crew/"><img loading="lazy" style="max-width:100%;height:auto" src="../crew/close.png" alt="Try the sedan with Leo, Vince and Eddie"></a>
 <p><a href="../crew/">Try the sedan and meet all eleven characters ↗</a></p>
-<p>We tried a fist over Leo’s head. At phone size it was hard to read. Four brass rings and a curved grip now mark close combat. The pistol marks Vince and the gold bag marks the automatic Collector. <a href="../crew/#street">See the markers on the street ↗</a></p>
-<p>The car and markers are proposals. The public downloads remain on Build 03.</p>
+<p>Our first symbol for close combat was a fist. It was hard to recognize on a phone, so we tried brass knuckles instead. <a href="../crew/#street">See how the badges look on the street ↗</a></p>
+<p>You’ll see the badges in Build 05. Eddie and the sedan are still on the drawing board.</p>
 </article>
 <article class="entry" id="overture">
 <div class="meta"><time datetime="2026-12-29">Dec 29, 2026</time><span>Mac preview · Sound and illustration</span></div>
 <h2>From the back room to the street</h2>
-<p>Listen as the band hands the neighborhood over to the night shift. <em>Back Room on Mulberry</em> plays at the menu. Seven seconds into this Mac recording, the match begins and a quieter tune, <em>Quiet Money</em>, takes over.</p>
+<p><em>Back Room on Mulberry</em> plays on the main menu. About seven seconds into this Mac recording, a match begins. Listen for the switch to <em>Quiet Money</em>, the quieter tune that plays while you plan your moves.</p>
 <audio controls preload="metadata" style="max-width:100%" aria-label="Game music transition and Little Italy street sounds" src="night-shift.mp3"></audio>
-<p>We shortened the wait for the first horn for this demonstration. Listen for the elevated train, then the sound of the street falling away as the camera pulls back. You can adjust music and street effects separately.</p>
+<p>We brought the first car horn in early for this recording. Listen for the elevated train and notice how the street noise fades as you zoom out. You can adjust the music and street sounds separately.</p>
 <details><summary>Hear the earlier theme · Mulberry After Hours</summary>
 <audio controls preload="none" style="max-width:100%" aria-label="Earlier theme, Mulberry After Hours" src="../after-hours.mp3"></audio></details>
-<p>One family portrait now welcomes you while the artwork loads. The public phone downloads remain on Build 03.</p>
+<p>A family portrait fills the screen while Little Italy loads.</p>
 <div class="pair"><figure><a href="details-Launch.png"><img loading="lazy" src="details-Launch.png" alt="The Don, Leo and Vince above the EDGS mark"></a><figcaption>Opening illustration</figcaption></figure>
 <figure><a href="details-menu.png"><img loading="lazy" src="details-menu.png" alt="The rooftop menu with a music control"></a><figcaption>Main menu</figcaption></figure></div>
 </article>
 <article class="entry" id="street-details">
 <div class="meta"><time datetime="2026-12-29">Dec 29, 2026</time><span>Development preview · Godot on Mac</span></div>
-<h2>At the corner of the deli and the Club</h2>
-<p>Follow the green awning down to street level. Leo is waiting outside the Social Club. Vince has moved to the sidewalk by the fire escape, clear of the black car. Brass lamps and painted signs mark the storefronts, and pale gray concrete separates the walking paths from the asphalt.</p>
+<h2>Outside the Social Club</h2>
+<p>Find the green awning and you’ll spot Leo outside the Social Club. Vince is by the fire escape, just past the black car. We added brass lamps and painted signs to the storefronts and switched to pale gray sidewalks so you can see where the road ends.</p>
 <div class="quartet"><figure><a href="details-City.png"><img loading="lazy" src="details-City.png" alt="City · Locate both families"></a><figcaption>City · Locate both families</figcaption></figure>
 <figure><a href="details-District.png"><img loading="lazy" src="details-District.png" alt="District · Compare routes"></a><figcaption>District · Compare routes</figcaption></figure>
 <figure><a href="details-Neighborhood.png"><img loading="lazy" src="details-Neighborhood.png" alt="Local · Find the corner shops"></a><figcaption>Local · Find the corner shops</figcaption></figure>
 <figure><a href="details-Street.png"><img loading="lazy" src="details-Street.png" alt="Street · Choose your next move"></a><figcaption>Street · Choose your next move</figcaption></figure>
 </div>
-<p>All four screenshots show the same neighborhood running on Mac at phone dimensions. The public downloads still contain Build 03.</p>
+<p>We captured all four views of the same neighborhood on a Mac with the game window set to phone size.</p>
 <h3>How should a taxi yield?</h3>
 <video controls playsinline muted preload="none" poster="crossing-study.png" width="654" height="1240" style="display:block;width:min(100%,330px);height:auto;margin:1em auto" aria-label="Animation study of a taxi waiting for a pedestrian at a marked crossing" src="crossing-study.mp4"></video>
-<p>Separate animation study · Watch the yellow cab wait while a pedestrian walks between the two lines. We’re testing how to keep a busy street easy to read. This staged corner illustrates the timing we want.</p>
+<p>Watch the cab stop at the crosswalk and wait for the pedestrian to pass. We made this short animation to test the timing before trying it in the game.</p>
 </article>
 <article class="entry" id="four-distances">
 <div class="meta"><time datetime="2026-12-29">Dec 29, 2026</time><span>Mac playtest · In development</span></div>
 <h2>From the harbor to the Club</h2>
-<p>Follow the jade fedora through four views of the same block. Tap My Club from across the city to hire. Zoom in to spot the shops, find Leo and Vince, then pick your next move.</p>
+<p>Find the green fedora in each view. In the city overview, tap <strong>My Club</strong> to hire from across town. Zoom in to see which shops Leo and Vince can reach.</p>
 <div class="quartet">
 <figure><a href="view-City.png"><img loading="lazy" src="view-City.png" alt="City · Find your Club in Little Italy" width="422" height="800"></a><figcaption>City · Find your Club</figcaption></figure>
 <figure><a href="view-District.png"><img loading="lazy" src="view-District.png" alt="District · Spot your rivals in Little Italy" width="422" height="800"></a><figcaption>District · Spot your rivals</figcaption></figure>
 <figure><a href="view-Neighborhood.png"><img loading="lazy" src="view-Neighborhood.png" alt="Local · Compare shops in Little Italy" width="422" height="800"></a><figcaption>Local · Compare shops</figcaption></figure>
 <figure><a href="view-Street.png"><img loading="lazy" src="view-Street.png" alt="Street · Give orders in Little Italy" width="422" height="800"></a><figcaption>Street · Give orders</figcaption></figure>
-</div><p>Captured in Godot on Mac at phone dimensions. The distant skyline is still in progress. Public phone downloads remain on Build 03.</p></article>
+</div><p>We took these screenshots on Mac while we were still working on the skyline.</p></article>
 <article class="entry" id="family-crest">
 <div class="meta"><time datetime="2026-12-29">Dec 29, 2026</time><span>Mac playtest · In development</span></div>
 <h2>A sign of your own</h2>
 <p>Pick a family crest before the match. Twelve emblems and twelve colors give you 144 combinations. Here a violet anchor marks the Social Club. Tap it to see who you can afford to hire.</p>
-<p>Look for the yellow taxi beside Leo. We brought the cars and pedestrians closer to the crew’s scale and gave each portrait a brass rim. Gold dots show who still has an action.</p>
+<p>Look for the yellow taxi next to Leo. We adjusted the size of cars and pedestrians so they look right beside the crew. Each portrait now has a brass rim. The gold dots below a name show how many actions that person has left.</p>
 <div class="quartet">
 <figure><a href="family-choices.png"><img loading="lazy" src="family-choices.png" alt="Choose your emblem in the Mac prototype" width="422" height="800"></a><figcaption>Choose your emblem</figcaption></figure>
 <figure><a href="family-anchor.png"><img loading="lazy" src="family-anchor.png" alt="Preview a color in the Mac prototype" width="422" height="800"></a><figcaption>Preview a color</figcaption></figure>
 <figure><a href="family-taxi.png"><img loading="lazy" src="family-taxi.png" alt="Leo and the taxi in the Mac prototype" width="422" height="800"></a><figcaption>Leo and the taxi</figcaption></figure>
 <figure><a href="family-club.png"><img loading="lazy" src="family-club.png" alt="The family’s Club in the Mac prototype" width="422" height="800"></a><figcaption>The family’s Club</figcaption></figure>
-</div><p>Captured on Mac at phone dimensions. The downloadable phone builds still contain Build 03.</p></article>
+</div><p>These screenshots show the crest picker and the same crest on the map.</p></article>
 <article class="entry" id="social-club">
 <div class="meta"><time datetime="2026-12-29">Dec 29, 2026</time><span>Mac playtest · In development</span></div>
 <h2>Meet me at the Social Club</h2>
-<p>Two buttons stay under the crew portraits. Next finds someone who can act. End Turn hands the streets to your rival.</p>
-<p>Need backup? Tap the Social Club building or its HQ shield. If you’re across town, tap Club at the top. Check how much cash you’ll have left before you hire. Sal joins the crew now and gets his first move next round.</p>
+<p>Two buttons sit below the portraits. <strong>Next</strong> selects someone who can still act. <strong>End Turn</strong> gives your rival a turn.</p>
+<p>Need backup? Tap the Social Club or the crest above it. From across town, tap <strong>Club</strong> at the top of the screen. You’ll see how much cash you’ll have left after hiring. In this example, Sal joins the crew and can move next round.</p>
 <div class="quartet">
 <figure><a href="hire-street.png"><img loading="lazy" src="hire-street.png" alt="Next and End Turn in Little Italy" width="422" height="800"></a><figcaption>Next and End Turn</figcaption></figure>
 <figure><a href="hire-short.png"><img loading="lazy" src="hire-short.png" alt="Short on cash in Little Italy" width="422" height="800"></a><figcaption>Short on cash</figcaption></figure>
 <figure><a href="hire-club.png"><img loading="lazy" src="hire-club.png" alt="Check the cost in Little Italy" width="422" height="800"></a><figcaption>Check the cost</figcaption></figure>
 <figure><a href="hire-hired.png"><img loading="lazy" src="hire-hired.png" alt="Sal joins the crew in Little Italy" width="422" height="800"></a><figcaption>Sal joins the crew</figcaption></figure>
 </div>
-<p>These Mac captures show two test balances, $0 and $160. The phone downloads still contain Build 03. Earlier entries show the controls as they looked at the time.</p>
+<p>We tried two starting balances on Mac. With $0, the Club shows how much more you need. With $160, you can hire Sal and keep $60.</p>
 </article>
 <article class="entry" id="street-life">
 <div class="meta"><time datetime="2026-12-29">Dec 29, 2026</time><span>Mac playtest · In development</span></div>
 <h2>On the corner with Leo</h2>
 <p>Start outside the Social Club. Watch the traffic lights change and the neighbors walk past. The glowing border now runs behind the buildings. Follow the block out to the harbor, or tap a crew portrait to get back to the action.</p>
-<p>These are captures from the running Mac prototype at phone dimensions. The public phone downloads still contain Build 03.</p>
+<p>These screenshots show the same corner at four zoom levels on Mac.</p>
 <div class="quartet">
 <figure><a href="club-street.png"><img loading="lazy" src="club-street.png" alt="At the Social Club in the Little Italy prototype" width="422" height="800"></a><figcaption>At the Social Club</figcaption></figure>
 <figure><a href="club-neighborhood.png"><img loading="lazy" src="club-neighborhood.png" alt="The shops next door in the Little Italy prototype" width="422" height="800"></a><figcaption>The shops next door</figcaption></figure>
@@ -232,13 +247,13 @@ button{color:var(--gold);background:#112638;border:1px solid var(--hair);font-si
 <figure><a href="club-extort.png"><img loading="lazy" src="club-extort.png" alt="Before you commit in the Little Italy prototype" width="422" height="800"></a><figcaption>Before you commit</figcaption></figure>
 <figure><a href="club-result.png"><img loading="lazy" src="club-result.png" alt="The deal goes through in the Little Italy prototype" width="422" height="800"></a><figcaption>The deal goes through</figcaption></figure>
 </div>
-<p>Leo has a choice at the fruit market. Before he spends an action, the card shows how much the shop brings in and the chance of a police call. The collector takes care of payday.</p>
+<p>Before Leo spends an action at the fruit market, the card shows the shop’s income and the chance that the owner will call the police. If the deal goes through, the Collector picks up the money automatically.</p>
 </article>
 <article class="entry" id="lookout">
-<div class="meta"><time datetime="2026-12-28">Dec 28, 2026</time><span>Build 04 · In testing</span></div>
+<div class="meta"><time datetime="2026-12-28">Dec 28, 2026</time><span>Build 04 · Internal playtest</span></div>
 <h2>Keep an eye on Vince</h2>
 <p>Vince has one move left. The shop is worth $80 a round, but the owner might call the police. Do you take the chance or save your last move for a getaway?</p>
-<p>We wanted the answer to be clear on a small screen. In these separate test scenes, a green card confirms a deal, a red card gives Vince a deadline, and the crew strip shows who can still act. Miss the deadline and the arrest notice tells you who’s gone. Tap Hire when you have $100 in cash.</p>
+<p>We tested four situations on a small screen. Green confirms a deal. Red gives Vince a deadline to move. If he misses it, an arrest notice tells you who you lost. The last screen shows what happens when you spend $100 to hire Sal.</p>
 <div class="quartet">
 <figure><a href="test-upright-deal.png"><img loading="lazy" src="test-upright-deal.png" alt="A green bulletin confirms a shop paying $40 per round." width="422" height="800"></a><figcaption>Leo makes a deal</figcaption></figure>
 <figure><a href="test-upright-police.png"><img loading="lazy" src="test-upright-police.png" alt="A red police notice shows the deadline to move Vince." width="422" height="800"></a><figcaption>Vince gets a warning</figcaption></figure>
@@ -246,19 +261,19 @@ button{color:var(--gold);background:#112638;border:1px solid var(--hair);font-si
 <figure><a href="test-upright-recruit.png"><img loading="lazy" src="test-upright-recruit.png" alt="A new recruit appears near HQ next round." width="422" height="800"></a><figcaption>Sal signs on</figcaption></figure>
 </div>
 <h3>From a hat to a whole neighborhood</h3>
-<p>One test caught a nasty surprise. Tap the top of a rival’s hat and Leo could walk to the block behind him. We changed the touch area so the hat and the red arrow lead to the same attack preview as the rival’s coat. The gold shop ring got the same treatment.</p>
+<p>In one test, tapping a rival’s hat sent Leo walking to the block behind him. Now tapping the hat, coat or red arrow opens the same attack preview. We also made the entire gold ring around a shop respond to taps.</p>
 <div class="quartet">
 <figure><a href="test-04-Street.png"><img loading="lazy" src="test-04-Street.png" alt="Leo stands by the green awning with Vince one block up." width="422" height="800"></a><figcaption>Street · Leo and Vince</figcaption></figure>
 <figure><a href="test-04-Neighborhood.png"><img loading="lazy" src="test-04-Neighborhood.png" alt="Two $40 shops flank the mint headquarters." width="422" height="800"></a><figcaption>Local · Pick a business</figcaption></figure>
 <figure><a href="test-04-District.png"><img loading="lazy" src="test-04-District.png" alt="The suggested business sits inside a gold ring beside the HQ shield." width="422" height="800"></a><figcaption>District · Find the gold coin</figcaption></figure>
 <figure><a href="test-04-City.png"><img loading="lazy" src="test-04-City.png" alt="Two family markers rise above the waterfront." width="422" height="800"></a><figcaption>City · Follow the crest</figcaption></figure>
 </div>
-<p>On the street, look for the messenger with the leather bag. The cash he carries becomes spendable when it reaches home. Tap In Transit to see what’s due next payday.</p>
+<p>Look for the Collector with the leather bag. You can spend the money once he gets home. Tap <strong>In Transit</strong> to see what’s due next payday.</p>
 <div class="pair">
 <figure><a href="study-cast.png"><img loading="lazy" src="study-cast.png" alt="Four illustrated characters including a messenger carrying a leather bag." width="630" height="630"></a><figcaption>The rivals, a recruit and the collector</figcaption></figure>
 <figure><a href="study-blocks.png"><img loading="lazy" src="study-blocks.png" alt="A brick corner, a gold cinema, a domed church and a factory." width="630" height="630"></a><figcaption>Four neighborhood landmarks</figcaption></figure>
 </div>
-<p>These are original artwork studies and Mac captures from the next build. Fifty scripted players completed five matches each on the packaged game data. One additional attempt reached our test limit. Real phone testing is ahead. The <a href="../#releases">public downloads</a> are still Build 03.</p>
+<p>These illustrations and Mac screenshots come from the Build 04 playtest. Fifty scripted players finished five matches each. One more game reached the turn limit.</p>
 </article>
 <article class="entry" id="play">
 <div class="meta"><time datetime="2026-12-28">Dec 28, 2026</time><span>In development · Mac</span></div>
@@ -270,12 +285,12 @@ button{color:var(--gold);background:#112638;border:1px solid var(--hair);font-si
 <figure><a href="game-City.png"><img src="game-City.png" width="422" height="800" alt="Home and rival HQs" loading="lazy"></a><figcaption>City · Home and rival HQs</figcaption></figure>
 </div>
 <p>The first test found that turning the screen sideways could hide the HQ marker. We moved it and checked the lesson in both orientations. Fifty automated players then finished five matches each. Five more games reached the round limit. Those runs check the controls and rules. We still need first-time players to tell us how easy the game is to learn.</p>
-<p>These are Mac captures of work in progress. The <a href="../#releases">public downloads</a> still contain Build 03.</p>
+<p>We captured this early version on Mac. <a href="../#releases">Get the latest playtest ↗</a></p>
 </article>
   <article class="entry" id="crew">
     <div class="meta"><time datetime="2026-12-28">Dec 28, 2026</time><span>New artwork</span></div>
     <h2>One red cap, one fedora</h2>
-    <p>At street level you can see Leo’s grin and Vince’s pocket watch chain. Pull back and those details disappear. We’re counting on two things to stay visible across a busy intersection — a bright red cap and a dark blue fedora.</p>
+    <p>Up close you can see Leo’s grin and Vince’s pocket watch chain. Across a busy street, their hats give them away. Look for a red cap and a dark blue fedora.</p>
     <div class="quartet pieces">
       <figure><a href="leo.png"><img src="leo.png" alt="Leo in a red flat cap and suspenders, carrying a bat" width="345" height="384"></a><figcaption>Leo · The bat</figcaption></figure>
       <figure><a href="vince.png"><img src="vince.png" alt="Vince in a navy pinstripe suit and matching fedora" width="289" height="384"></a><figcaption>Vince · The suit</figcaption></figure>
@@ -288,14 +303,14 @@ button{color:var(--gold);background:#112638;border:1px solid var(--hair);font-si
       <span aria-hidden="true">→</span>
       <figure><a href="../art/Leo-next.png"><img src="../art/Leo-next.png" loading="lazy" alt="Close portrait of Leo with a bat over his shoulder on deep teal" width="384" height="384"></a><figcaption>New icon study</figcaption></figure>
     </div>
-    <p>Leo got the app icon, too. We moved in close enough to keep his smirk and the bat in the frame. The current downloads still use the earlier skyline portrait.</p>
+    <p>We moved in close enough to keep Leo’s smirk and his bat in the frame. That close-up became the Build 05 app icon.</p>
   </article>
   <article class="entry" id="map">
     <div class="meta"><time datetime="2026-12-28">Dec 28, 2026</time><span>Concept art</span></div>
     <h2>Where did my crew go?</h2>
-    <p>We started with a waterfront scene. At full size it was easy to follow the dotted line to the market. On a phone 390 points wide, fitting in the whole scene leaves Leo only about ten points tall.</p>
+    <p>Our first waterfront sketch had a dotted path to the market. At full size it was easy to follow. When we shrank the whole scene to fit a phone screen, Leo was so small we could barely find him.</p>
     <figure style="margin-top:1.5rem"><a href="../art/Dock-Street-Close.jpg"><img loading="lazy" src="../art/Dock-Street-Close.jpg" width="1672" height="941" alt="Illustrated waterfront with an elevated train, a tug and a dotted route to the fruit stalls"></a><figcaption>Dock Street · Early landscape concept</figcaption></figure>
-    <p>We drew four views to decide what should stay on screen as the camera pulls back. Follow the green awning from the sidewalk to the family crest. These are separate illustrations. The playable map is still taking shape.</p>
+    <p>We drew four versions of the scene to decide what should stay visible as you zoom out. Follow the green awning from the sidewalk to the city overview. These are early illustrations from before the map was playable.</p>
     <div class="quartet">
       <figure><a href="../zoom/Street.jpg"><img loading="lazy" src="../zoom/Street.jpg" width="941" height="1672" alt="Leo and Vince outside HQ, with a dotted path to the market"></a><figcaption>Street · Pick a gangster</figcaption></figure>
       <figure><a href="../zoom/Neighborhood.jpg"><img loading="lazy" src="../zoom/Neighborhood.jpg" width="941" height="1672" alt="The crew at a corner amid a park, cinema and shops with prices"></a><figcaption>Neighborhood · Find a shop</figcaption></figure>
@@ -309,8 +324,8 @@ button{color:var(--gold);background:#112638;border:1px solid var(--hair);font-si
       <div>
         <div class="meta"><time datetime="2026-12-28">Dec 28, 2026</time><span>In development</span></div>
         <h2>One tap to practice</h2>
-        <p>When the studio sign fades, Little Italy lights up at sunset. We’re testing a shortcut on the title screen. Choose <strong>Guided payday</strong> to practice with Leo before taking on a rival.</p>
-        <p>The public Build 03 menu takes you there through <strong>How to play</strong>. This version puts practice right under <strong>Single Player</strong>.</p>
+        <p>When the studio sign fades, Little Italy lights up at sunset. We wanted players to be able to practice with Leo before taking on a rival.</p>
+        <p>In Build 03, you had to open <strong>How to play</strong> to find the lesson. Now <strong>Guided payday</strong> sits just below <strong>Single Player</strong>.</p>
       </div>
       <div class="pair">
         <figure><a href="studio.png"><img loading="lazy" src="studio.png" width="422" height="800" alt="Orange Explosive Designs Game Studio sign on the intro screen"></a><figcaption>EDGS development preview · Mac</figcaption></figure>
@@ -321,7 +336,7 @@ button{color:var(--gold);background:#112638;border:1px solid var(--hair);font-si
   <article class="entry" id="payday">
     <div class="meta"><time datetime="2026-12-28">Dec 28, 2026</time><span>Public playtest · Build 03</span></div>
     <h2>From a wide board to a phone</h2>
-    <p>On the early board the crew sat off to the left. When we turned the phone upright, we brought their portraits under the map. That gave us a place to put a hint right above the person it was about.</p>
+    <p>Our first layout put the crew on the left. When we turned the phone upright, we moved their portraits below the map. That left room for a hint just above the crew.</p>
     <div class="pair wide">
       <figure><a href="../art/Italy-Title.jpg"><img loading="lazy" src="../art/Italy-Title.jpg" width="1200" height="676" alt="Early landscape title screen with the skyline behind the menu"></a><figcaption>Earlier opening · Mac prototype</figcaption></figure>
       <figure><a href="../art/Italy-Play.png"><img loading="lazy" src="../art/Italy-Play.png" width="1200" height="676" alt="Early landscape board with crew portraits on the left"></a><figcaption>Earlier match · Mac prototype</figcaption></figure>
@@ -332,7 +347,7 @@ button{color:var(--gold);background:#112638;border:1px solid var(--hair);font-si
       <figure><a href="../art/Guide-board.png"><img loading="lazy" src="../art/Guide-board.png" width="422" height="800" alt="A hint above Leo and Vince explains the first shop"></a><figcaption>First move · Read the hint</figcaption></figure>
       <figure><a href="../art/Guide-police.png"><img loading="lazy" src="../art/Guide-police.png" width="422" height="800" alt="A centered police warning tells Vince to move by the end of round two"></a><figcaption>Police call · Staged test</figcaption></figure>
     </div>
-    <p>We captured these game screens on a Mac. Physical phone tests are still ahead. The Android download is a test APK. The iPhone IPA is unsigned and needs signing before installation.</p>
+    <p>These screenshots show Build 03 running on Mac. For the current phone downloads, use the link below. The iPhone file is unsigned and requires signing before installation.</p>
     <a class="action" href="../#releases">Get the public playtest ↗</a>
   </article>
   <article class="entry" id="archive">
@@ -349,7 +364,7 @@ button{color:var(--gold);background:#112638;border:1px solid var(--hair);font-si
   </article>
 </main>
 <footer>
-  <div class="edgs" style="margin-inline:auto;text-align:center;line-height:1.5;font:600 13px/1.6 system-ui,sans-serif;max-width:100%;padding:12px 0"><img src="../art/explosive-designs.png" style="display:block;width:144px;height:auto;margin:0 auto 8px;object-fit:contain;border:0;border-radius:0" width="144" height="144" alt="Explosive Designs Game Studio"><strong style="letter-spacing:.06em">EXPLOSIVE DESIGNS GAME STUDIO</strong><br><em style="font-weight:400;font-size:15px">Serious about having fun.</em></div><p>Legal Crime 2027 is a working title. This independent project is unaffiliated with Byte Enchanters. Some artwork was created with AI tools. Designs may change.</p>
+  <div class="edgs" style="margin-inline:auto;text-align:center;line-height:1.5;font:600 13px/1.6 system-ui,sans-serif;max-width:100%;padding:12px 0"><img src="../art/explosive-designs.png" style="display:block;width:144px;height:auto;margin:0 auto 8px;object-fit:contain;border:0;border-radius:0" width="144" height="144" alt="Explosive Designs Game Studio"><strong style="letter-spacing:.06em">EXPLOSIVE DESIGNS GAME STUDIO</strong><br><em style="font-weight:400;font-size:15px">Serious about having fun.</em></div><p>Legal Crime 2027 is a working title. This independent project is unaffiliated with Byte Enchanters.</p>
   <a href="#top">Back to top ↑</a>
 </footer>
 <dialog aria-label="Artwork viewer">
