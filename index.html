@@ -143,13 +143,13 @@ summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ff
 #leo summary{cursor:pointer;padding-block:10px;color:#91decd}
 #leo input{width:100%;font-size:16px}
 #leo small{color:#e9c998}
-#collector-route{padding-block:38px;background:linear-gradient(115deg,#091e2d,#0d3335);border-block:1px solid var(--line)}
-#collector-route .feature{max-width:1000px;margin:auto}
-#collector-route p{margin-block:12px}
-#collector-route .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-#collector-route .pair img{height:auto;display:block;width:100%;border:1px solid #ac8b50;border-radius:12px}
-#collector-route .pair a{text-align:center;color:var(--g);font:600 18px/2 Barlow,sans-serif}
-#collector-route small{color:#a0e6d9}
+:is(#collector-route,#lou-and-benny){padding-block:38px;background:linear-gradient(115deg,#091e2d,#0d3335);border-block:1px solid var(--line)}
+:is(#collector-route,#lou-and-benny) .feature{max-width:1000px;margin:auto}
+:is(#collector-route,#lou-and-benny) p{margin-block:12px}
+:is(#collector-route,#lou-and-benny) .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+:is(#collector-route,#lou-and-benny) .pair img{height:auto;display:block;width:100%;border:1px solid #ac8b50;border-radius:12px}
+:is(#collector-route,#lou-and-benny) .pair a{text-align:center;color:var(--g);font:600 18px/2 Barlow,sans-serif}
+:is(#collector-route,#lou-and-benny) small{color:#a0e6d9}
 @media(max-width:700px){#leo{grid-template-columns:1fr;padding-block:26px;gap:14px}#leo video{grid-row:2;max-width:min(100%,max(250px,34svh))}#leo .actions{margin-top:0}#leo .pitch{display:contents}#leo h2{margin-bottom:0}#leo .lead-in p{margin-bottom:0}#leo .kicker{font-size:14px;letter-spacing:.15em}}
 </style>
 </head>
@@ -185,6 +185,7 @@ summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ff
 <p><a class="release-link" href="art/market/Zoom.png">Compare Leo’s close-up and the crew view ↗</a></p>
 <p><a class="release-link" href="#collector-route">Follow the Collector’s route ↓</a></p>
 <details><summary>Read Leo’s lines</summary><p>The fruit market? Leave it to me, boss. One action gets me a word with the owner. Even the traffic stops for me. Nice place you got here. Let’s talk business. Forty bucks a round. How d’you like that? Lou picks up the cash. I head back to the Club. We can spend it once it reaches the Club. So, boss… which corner’s next?</p></details>
+<p><a class="release-link" href="#lou-and-benny">Meet Lou and Benny ↓</a></p>
 <a class="release-link" href="#walkthrough">Watch the Build 06 walkthrough ↓</a></div>
 </div>
 <video controls playsinline preload="none" poster="art/market/leo.jpg" src="art/market/Leos-First-Deal.mp4" aria-label="Leo’s first deal. Music and on-screen callouts by Leo."></video>
@@ -252,6 +253,20 @@ summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ff
 <div class="pair">
 <a href="art/market/to-club.png"><img loading="lazy" width="390" height="844" src="art/market/to-club.png" alt="The seven-block route from the cinema to the Social Club">Four paydays</a>
 <a href="art/market/to-center.png"><img loading="lazy" width="390" height="844" src="art/market/to-center.png" alt="The six-block route to a closer Collection Center">Three paydays</a>
+</div></div>
+</section>
+<section id="lou-and-benny" aria-labelledby="lou-title">
+<div class="feature">
+<div><div class="kicker">Little Italy &nbsp;◆&nbsp; 3D Mac preview</div>
+<h2 id="lou-title">Two men on payday</h2>
+<p>Look for the gold bag above Lou’s hat. He collects the shop money on his own. Follow his walk back to the Social Club, then watch Benny take the corner.</p>
+<p>Once two shops are paying you, tap the Social Club and choose <strong>Benny</strong>. He costs $150 and joins the action next round. His Thompson hits hardest up close.</p>
+<p><small>Staged on Mac. Build 06 on phones includes automatic collection. The 3D walks and hiring Benny are new in this preview.</small></p>
+<p><a class="release-link" href="art/market/Lou-and-Benny.mp4">▶ Watch the walk · 16½s, silent</a></p>
+<a class="release-link" href="art/market/Hire.png">See Benny’s hiring card ↗</a></div>
+<div class="pair">
+<a href="art/market/Lou.png"><img loading="lazy" width="390" height="844" src="art/market/Lou.png" alt="Lou carries a brown satchel past the Social Club awning">Lou DeMarco</a>
+<a href="art/market/Benny.png"><img loading="lazy" width="390" height="844" src="art/market/Benny.png" alt="Benny in a dark suit and cream fedora holding his Thompson">Benny Porter</a>
 </div></div>
 </section>
 <section id="walkthrough" style="padding-block:36px">

@@ -6,6 +6,8 @@
 
 ### [▶ Leo’s first deal · 32 seconds](https://calke96861.github.io/LegalCrime2027-Releases/#leo)
 
+[▶ Lou and Benny on payday · 3D Mac preview, silent](https://calke96861.github.io/LegalCrime2027-Releases/art/market/Lou-and-Benny.mp4)
+
 “The fruit market? Leave it to me, boss.”
 
 [Watch with music and Leo’s callouts](https://calke96861.github.io/LegalCrime2027-Releases/#leo) · [Open the MP4 to share](https://calke96861.github.io/LegalCrime2027-Releases/art/market/Leos-First-Deal.mp4)
