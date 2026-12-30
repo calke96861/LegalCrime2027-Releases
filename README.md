@@ -12,7 +12,7 @@
 
 [Compare Leo’s close-up and the crew view](art/market/Zoom.png)
 
-[Follow the Collector’s route · Compare two drop-offs](https://calke96861.github.io/LegalCrime2027-Releases/#collector-route)
+[Follow the Collector’s route · Compare two drop-offs](https://calke96861.github.io/LegalCrime2027-Releases/#collector-route) · [Watch the 28-second demo](https://calke96861.github.io/LegalCrime2027-Releases/art/market/Collector.mp4)
 
 *Mac development preview with scripted taps. The 3D streets shown here aren’t in the Build 06 phone downloads.*
 
