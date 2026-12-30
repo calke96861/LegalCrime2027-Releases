@@ -135,6 +135,15 @@ footer{flex-wrap:wrap}footer .studio-mark{width:100%;display:flex;justify-conten
 .logo{min-width:44px;min-height:44px}
 summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ffd27b;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){figure a:hover img{transform:none}html{scroll-behavior:auto}}
+#leo{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,340px);align-items:center;gap:5vw;padding-block:44px;padding-inline:max(6vw,calc((100% - 960px)/2));background:radial-gradient(ellipse at 78% 44%,#13423e 0%,#091d27 41%,#081523 78%);border-bottom:1px solid var(--line)}
+#leo video{display:block;width:100%;aspect-ratio:9/16;max-width:clamp(250px,42vh,340px);border:1px solid #dbaf6d;border-radius:14px;background:#06131c;box-shadow:0 16px 45px #03101c88;justify-self:center}
+#leo p{max-width:42ch;color:#d3e1e4;margin-block:12px}
+#leo .actions{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;margin-top:20px}
+#leo button{font:600 19px Barlow;color:var(--g);border:1px solid var(--g);background:transparent;cursor:pointer;border-radius:4px;padding:12px 18px}
+#leo summary{cursor:pointer;padding-block:10px;color:#91decd}
+#leo input{width:100%;font-size:16px}
+#leo small{color:#e9c998}
+@media(max-width:700px){#leo{grid-template-columns:1fr;padding-block:26px;gap:14px}#leo video{grid-row:2;max-width:min(100%,max(250px,34svh))}#leo .actions{margin-top:0}#leo .pitch{display:contents}#leo h2{margin-bottom:0}#leo .lead-in p{margin-bottom:0}#leo .kicker{font-size:14px;letter-spacing:.15em}}
 </style>
 </head>
 <body id="top">
@@ -148,7 +157,7 @@ summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ff
 <div class="year">2027</div>
 <p class="lead">New York, 1927. Two bosses. One neighborhood. Secure a shop, start a racket and get the cash home before your rival does.</p>
 <a class="button" href="#releases">Get Build 06 <span aria-hidden="true">↓</span></a>
-<a class="release-link" href="#walkthrough">Watch the Build 06 walkthrough ↓</a>
+<a class="release-link" href="#leo">▶ Watch Leo’s first deal · 32 seconds</a>
 <div class="score">
 <audio id="theme" src="back-room.mp3" loop preload="metadata"></audio>
 <button id="listen" type="button" aria-controls="theme">♫ Play theme</button>
@@ -156,6 +165,20 @@ summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ff
 <small>Back Room on Mulberry · Original score</small>
 </div>
 </div>
+</section>
+<section id="leo" aria-labelledby="leo-title">
+<div class="pitch">
+<div class="lead-in"><div class="kicker">Mac preview &nbsp;◆&nbsp; 32 seconds</div>
+<h2 id="leo-title">Leo’s first deal</h2>
+<p>“The fruit market? Leave it to me, boss.”</p>
+<p>Follow Leo across Mulberry Street to secure $40 a round. Watch for the car that stops to let him through.</p></div>
+<div><div class="actions"><a class="button" download href="art/market/Leos-First-Deal.mp4">Save video ↓</a><button id="send-clip" type="button">Share link ↗</button></div>
+<input hidden readonly aria-label="Link to Leo’s first deal" id="clip-link"><span role="status" id="share-status"></span>
+<p><small>Scripted Mac gameplay with music and on-screen commentary. These 3D streets aren’t in the Build 06 phone downloads.</small></p>
+<details><summary>Read Leo’s lines</summary><p>The fruit market? Leave it to me, boss. One action gets me a word with the owner. Even the traffic stops for me. Nice place you got here. Let’s talk business. Forty bucks a round. How d’you like that? Lou picks up the cash. I head back to the Club. We can spend it once it reaches the Club. So, boss… which corner’s next?</p></details>
+<a class="release-link" href="#walkthrough">Watch the Build 06 walkthrough ↓</a></div>
+</div>
+<video controls playsinline preload="none" poster="art/market/leo.jpg" src="art/market/Leos-First-Deal.mp4" aria-label="Leo’s first deal. Music and on-screen callouts by Leo."></video>
 </section>
 <a class="other-game" href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="explore-potato-panic-static.svg" width="960" alt="Explore Potato Panic! — Party game with Patel"></a>
 <a class="other-game" href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="explore-hold-my-beer.svg" width="960" alt="Explore Hold My Beer — Backyard stunt challenge"></a>
@@ -279,9 +302,21 @@ gain.oninput=()=>{
 let requested=true;
 try{requested=localStorage.getItem('lc-theme')!=='off'}catch{}
 if(requested)startMusic();
-const walkthrough=document.querySelector('#walkthrough video');
-walkthrough.addEventListener('play',()=>music.pause());
-music.addEventListener('play',()=>walkthrough.pause());
+const players=[music,...document.querySelectorAll('video')];
+for(const player of players)player.addEventListener('play',()=>{
+  for(const other of players)if(other!==player)other.pause();
+});
+const clipLink=document.querySelector('#clip-link'),shareStatus=document.querySelector('#share-status');
+clipLink.value=new URL('art/market/Leos-First-Deal.mp4',location.href).href;
+document.querySelector('#send-clip').onclick=async()=>{
+  shareStatus.textContent='';
+  if(navigator.share){
+    try{await navigator.share({title:'Leo’s first deal · Legal Crime 2027',url:clipLink.value});return}
+    catch(e){if(e.name==='AbortError')return}
+  }
+  try{await navigator.clipboard.writeText(clipLink.value);shareStatus.textContent='Video link copied.'}
+  catch{clipLink.hidden=false;clipLink.select();shareStatus.textContent='Copy the selected video link.'}
+};
 const dialog=document.querySelector('dialog'),items=[...document.querySelectorAll('figure a')],large=document.querySelector('#large');
 let current=0;
 function show(n){

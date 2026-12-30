@@ -2,6 +2,16 @@
 
 <a href="https://calke96861.github.io/LegalCrime2027-Releases/?build=06"><img src="art/Mulberry.jpg" width="100%" alt="A boss overlooks Little Italy at sunset"></a>
 
+<a href="https://calke96861.github.io/LegalCrime2027-Releases/#leo"><img src="art/market/leo.jpg" width="190" alt="Watch Leo’s first deal at the fruit market"></a>
+
+### [▶ Leo’s first deal · 32 seconds](https://calke96861.github.io/LegalCrime2027-Releases/#leo)
+
+“The fruit market? Leave it to me, boss.”
+
+[Watch with music and Leo’s callouts](https://calke96861.github.io/LegalCrime2027-Releases/#leo) · [Open the MP4 to share](https://calke96861.github.io/LegalCrime2027-Releases/art/market/Leos-First-Deal.mp4)
+
+*Mac development preview with scripted taps. The 3D streets shown here aren’t in the Build 06 phone downloads.*
+
 <p align="center"><a href="https://calke96861.github.io/LegalCrime2027-Releases/?build=06"><img src="visit-game-site-static.svg" width="960" alt="Visit the Legal Crime 2027 website — Preview Little Italy, meet the crew and view the gallery"></a><br>
 <a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="explore-potato-panic-static.svg" width="960" alt="Explore Potato Panic! — Party game with Patel"></a><br>
 <a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="explore-hold-my-beer.svg" width="960" alt="Explore Hold My Beer — All gas, no brakes!"></a><br>
