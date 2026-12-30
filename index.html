@@ -147,9 +147,19 @@ body footer img.studio-logo{display:block;width:144px;height:auto;max-width:100%
 #games a{font-size:14px;letter-spacing:.04em}
 body footer img.studio-logo{width:88px}
 </style>
-</head>
+<style>
+/* Studio signature, with this game's display face and palette. */
+a.studio-sign{display:inline-flex;align-items:center;justify-content:flex-start;gap:11px;white-space:nowrap;text-decoration:none;text-align:left;text-transform:none;letter-spacing:normal;vertical-align:middle}
+a.studio-sign img{display:block;width:48px;height:48px;margin:0;object-fit:contain;flex:none;border:0;border-radius:0;box-shadow:none}
+a.studio-sign .studio-type{font:400 20px/1 Limelight,Georgia,serif;color:#fae7bb;letter-spacing:-.025em}
+a.studio-sign .studio-type span{display:block;color:#e4b863;font:800 10px/1.7 system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;text-shadow:none}
+footer .studio-end{display:flex;align-items:center;flex-direction:column;gap:7px;padding:8px 0 18px;text-align:center}
+footer .studio-end em{font:italic 500 14px/1.45 system-ui,sans-serif;color:inherit;letter-spacing:normal;text-transform:none}
+@media(max-width:480px){header a.studio-sign img{width:40px;height:40px}header a.studio-sign{gap:8px}header a.studio-sign .studio-type{font-size:18px}header a.studio-sign .studio-type span{font-size:9px}}
+@media(max-width:650px){body header{flex-direction:column;gap:2px;padding-top:12px}body header nav{justify-content:center;flex-wrap:wrap}}
+</style></head>
 <body id="top">
-<header><a class="logo" href="#top" aria-label="Legal Crime home"><img style="display:block;width:100%;border-radius:8px" width="42" height="42" src="art/AppIcon05.png" alt="Leo in a red cap"></a><nav><a href="#releases">Downloads</a><a href="journal/">Journal</a><a href="crew/">Crew</a></nav></header>
+<header><a class="studio-sign" href="#top" aria-label="Explosive Designs Game Studio, back to top"><img src="art/explosive-designs.png" alt="" width="48" height="48"><span class="studio-type">Explosive Designs<span>Game Studio</span></span></a><nav><a href="#releases">Downloads</a><a href="journal/">Journal</a><a href="crew/">Crew</a></nav></header>
 <main>
 <section class="hero">
 <img src="art/Mulberry.jpg" alt="A boss looks down Mulberry Street past festival flags, fire escapes and rooftop water tanks at sunset" fetchpriority="high">
@@ -224,7 +234,7 @@ body footer img.studio-logo{width:88px}
 <a class="edgs-game" href="https://calke96861.github.io/Core-Rush-Releases/">Core Rush</a>
 
 </nav>
-<footer><p>Legal Crime 2027 is a working title for an independent project unaffiliated with Byte Enchanters.</p><a href="#top">Back to top ↑</a><div><img class="studio-logo" src="art/explosive-designs.png" width="144" alt="Explosive Designs Game Studio"><br><strong>EXPLOSIVE DESIGNS GAME STUDIO</strong><br><em>Serious about having fun.</em></div></footer>
+<footer><p>Legal Crime 2027 is a working title for an independent project unaffiliated with Byte Enchanters.</p><a href="#top">Back to top ↑</a><div class="studio-end"><a class="studio-sign" href="#" aria-label="Explosive Designs Game Studio, back to top"><img src="art/explosive-designs.png" alt="" width="48" height="48"><span class="studio-type">Explosive Designs<span>Game Studio</span></span></a><em>Serious about having fun.</em></div></footer>
 <script>
 if (location.hash==='#eddie') location.replace('journal/archive.html#wheels');
 if (location.hash==='#gallery') location.replace('journal/#gallery');
