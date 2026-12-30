@@ -5,7 +5,7 @@
 <p align="center"><a href="https://calke96861.github.io/LegalCrime2027-Releases/?build=06"><img src="visit-game-site-static.svg" width="960" alt="Visit the Legal Crime 2027 website — Preview Little Italy, meet the crew and view the gallery"></a><br>
 <a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="explore-potato-panic-static.svg" width="960" alt="Explore Potato Panic! — Party game with Patel"></a><br>
 <a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="explore-hold-my-beer.svg" width="960" alt="Explore Hold My Beer — All gas, no brakes!"></a><br>
-<a href="https://calke96861.github.io/Potato-Panic-Releases/executive-disorder/"><img src="explore-executive-disorder.svg" width="960" alt="Explore Executive Disorder — Coming soon"></a></p>
+<a href="https://calke96861.github.io/Executive-Disorder-Releases/"><img src="explore-executive-disorder.svg" width="960" alt="Explore Executive Disorder — Coming soon"></a></p>
 
 <img width="84" src="art/AppIcon05.png" alt="Leo, the game icon">
 
