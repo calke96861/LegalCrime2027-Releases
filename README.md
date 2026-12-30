@@ -2,19 +2,13 @@
 
 <a href="https://calke96861.github.io/LegalCrime2027-Releases/?build=06"><img src="art/Mulberry.jpg" width="100%" alt="A boss overlooks Little Italy at sunset"></a>
 
-<a href="https://calke96861.github.io/LegalCrime2027-Releases/#leo"><img src="art/market/leo.jpg" width="190" alt="Watch Leo’s first deal at the fruit market"></a>
+### [▶ Lou and Benny on payday · 16½ seconds](https://calke96861.github.io/LegalCrime2027-Releases/#lou-and-benny)
 
-### [▶ Leo’s first deal · 32 seconds](https://calke96861.github.io/LegalCrime2027-Releases/#leo)
+<a href="art/market/Lou.png"><img src="art/market/Lou.png" width="30%" alt="Lou brings the cash home"></a>
+<a href="art/market/Benny.png"><img src="art/market/Benny.png" width="30%" alt="Benny takes the corner"></a>
+<a href="art/market/Hire.png"><img src="art/market/Hire.png" width="30%" alt="Benny’s Social Club hiring card"></a>
 
-[▶ Lou and Benny on payday · 3D Mac preview, silent](https://calke96861.github.io/LegalCrime2027-Releases/art/market/Lou-and-Benny.mp4)
-
-“The fruit market? Leave it to me, boss.”
-
-[Watch with music and Leo’s callouts](https://calke96861.github.io/LegalCrime2027-Releases/#leo) · [Open the MP4 to share](https://calke96861.github.io/LegalCrime2027-Releases/art/market/Leos-First-Deal.mp4)
-
-[Compare Leo’s close-up and the crew view](art/market/Zoom.png)
-
-[Follow the Collector’s route · Compare two drop-offs](https://calke96861.github.io/LegalCrime2027-Releases/#collector-route) · [Watch the 28-second demo](https://calke96861.github.io/LegalCrime2027-Releases/art/market/Collector.mp4)
+[Share the silent clip](https://calke96861.github.io/LegalCrime2027-Releases/art/market/Lou-and-Benny.mp4)
 
 *Mac development preview with scripted taps. The 3D streets shown here aren’t in the Build 06 phone downloads.*
 
@@ -29,14 +23,10 @@
 
 **Little Italy · Public playtest · Build 06 · v0.1.0**
 
-[Little Italy preview](https://calke96861.github.io/LegalCrime2027-Releases/?build=06#game) · [Development journal](https://calke96861.github.io/LegalCrime2027-Releases/journal/?build=06) · [Full gallery](https://calke96861.github.io/LegalCrime2027-Releases/?build=06#gallery)
+[Little Italy preview](https://calke96861.github.io/LegalCrime2027-Releases/?build=06#game) · [Development journal](https://calke96861.github.io/LegalCrime2027-Releases/journal/) · [Latest screenshots](https://calke96861.github.io/LegalCrime2027-Releases/?build=06#gallery)
 
 </div>
 
-<table>
-<tr>
-<td width="34%" align="center"><a href="https://calke96861.github.io/LegalCrime2027-Releases/?build=06#game"><img src="art/play06/menu.png" width="270" alt="Menu · Mac preview"></a><br>Menu · Mac preview</td>
-<td width="66%" align="center">
 <a name="installation"></a>
 <h2>Start here · Installation</h2>
 <p>Expand the guide for your phone. <a href="https://calke96861.github.io/LegalCrime2027-Releases/?build=06#releases">Installation guides ↗</a></p>
@@ -49,16 +39,11 @@
 <a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.6/LegalCrime2027.apk"><img width="440" src="android-06.svg" alt="Download Build 06 APK for Android · 64.8 MB"></a><br>
 <a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.6/LegalCrime2027-unsigned.ipa"><img width="440" src="iphone-06.svg" alt="Download Build 06 unsigned IPA for iPhone · 58.6 MB · Signing required"></a>
 </p>
-<p><a href="https://calke96861.github.io/LegalCrime2027-Releases/?build=06#game">How to play</a> · <a href="https://calke96861.github.io/LegalCrime2027-Releases/journal/?build=06#solo06">Current views</a> · <a href="https://github.com/calke96861/LegalCrime2027-Releases/releases">Releases</a></p>
-</td>
-</tr>
-</table>
+<p><a href="https://calke96861.github.io/LegalCrime2027-Releases/?build=06#game">How to play</a> · <a href="https://calke96861.github.io/LegalCrime2027-Releases/#gallery">Latest screenshots</a> · <a href="https://github.com/calke96861/LegalCrime2027-Releases/releases">Releases</a></p>
 
 ## Little Italy, New York · 1927
 
-**Build 06** · [Watch the Build 06 walkthrough](https://calke96861.github.io/LegalCrime2027-Releases/?build=06#walkthrough) · [Read the playtest report](https://calke96861.github.io/LegalCrime2027-Releases/journal/?build=06#solo06)
-
-[![Little Italy in landscape](art/play06/wide.png)](art/play06/wide.png)
+**Build 06** · [Read the playtest report](https://calke96861.github.io/LegalCrime2027-Releases/journal/archive.html#solo06)
 
 Start with **Guided payday** to collect your first $40. For a full match, choose **Single Player**, pick a difficulty and take on a rival boss. You both start with two people and empty pockets. Protect your Social Club and take down the rival headquarters.
 
@@ -66,13 +51,7 @@ Start with **Guided payday** to collect your first $40. For a full match, choose
 
 Use **Cash → My shops** to start a racket or turn one business into a Collection Center. Collectors choose the shortest route automatically. Guard your cash, intercept exposed rival bags and move away from a patrol before it costs you money.
 
-| Recruit at the Club | Check a hit | Lead as Capo |
-| --- | --- | --- |
-| ![New recruit](art/play06/hire.png) | ![Combat result](art/play06/hit.png) | ![Capo with an arrest warning](art/play06/capo.png) |
-
 ## Meet your crew
-
-[![Leo, Vince and Lou with their roles and street badges](art/Crew05.png)](https://calke96861.github.io/LegalCrime2027-Releases/crew/?build=06#lineup)
 
 **Leo** handles close fights. **Vince** can cover two blocks if he has a clear shot down the street. **Lou** collects your money automatically. Watch for the gold bag to see where your cash is headed.
 
@@ -82,20 +61,6 @@ Use **Cash → My shops** to start a racket or turn one business into a Collecti
 - **Resume** · Your device saves one match. Choose **Continue** and then **Resume** to pick up where you left off.
 
 [Read the character profiles](https://calke96861.github.io/LegalCrime2027-Releases/crew/?build=06#lineup) · [See the street badges](https://calke96861.github.io/LegalCrime2027-Releases/crew/?build=06#street)
-
-### On the drawing board
-
-[![Eddie at the wheel with Leo and Vince](crew/close.png)](https://calke96861.github.io/LegalCrime2027-Releases/crew/?build=06)
-
-[Pick two passengers for Eddie’s sedan](https://calke96861.github.io/LegalCrime2027-Releases/crew/?build=06). You can try the seating arrangements on the website. The car and driver are still concepts.
-
-## Explore the city · Mac preview
-
-| City | District | Local | Street |
-| --- | --- | --- | --- |
-| [![City · Locate both families](art/play06/city.png)](art/play06/city.png) | [![District · Compare routes](art/play06/district.png)](art/play06/district.png) | [![Local · Find the corner shops](art/play06/local.png)](art/play06/local.png) | [![Street · Choose your next move](art/play06/street.png)](art/play06/street.png) |
-
-[See the latest street video and playtest results](https://calke96861.github.io/LegalCrime2027-Releases/journal/?build=06#solo06)
 
 ## Build 06
 

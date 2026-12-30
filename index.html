@@ -38,7 +38,7 @@ h1 span{display:block}
 .lead{margin:24px 0 28px;max-width:37ch;font-size:clamp(16px,1.34vw,22px);text-wrap:pretty}
 .button{display:inline-flex;align-items:center;justify-content:center;background:var(--g);color:#10202e;padding:16px 24px;border-radius:4px;gap:20px}
 .button:hover{background:#ffda9c}
-#gallery{max-width:1800px;margin:auto;padding-block:70px}
+#gallery{max-width:1100px;margin:auto;padding-block:70px}
 h2{font-size:clamp(30px,3.6vw,60px);line-height:1.1;letter-spacing:-.04em;margin:10px 0 16px}
 .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;margin-top:22px}
 figure{grid-column:span 2;min-width:0}
@@ -90,7 +90,7 @@ a:focus-visible{outline-offset:2px}
 #releases{display:block;background:linear-gradient(130deg,#0d2b2b,#0a1c27)}
 #releases .kicker{color:var(--g)}
 #releases p{max-width:75ch}
-.installs{display:grid;grid-template-columns:minmax(0,270px) minmax(0,500px);justify-content:center;align-items:center;gap:36px;margin:28px auto 20px}
+.installs{display:grid;grid-template-columns:minmax(0,500px);justify-content:center;align-items:center;gap:36px;margin:28px auto 20px}
 .installs img{display:block;width:100%;height:auto;border-radius:12px}
 .install{padding:clamp(12px,2vw,22px);border:2px solid #c59a56;border-radius:16px;background:#081c22;overflow-wrap:anywhere}
 .install h3{font:400 clamp(21px,3vw,30px) Limelight,Georgia;margin:0 0 8px;color:#ffdfa6;text-align:center}
@@ -104,7 +104,7 @@ a:focus-visible{outline-offset:2px}
 .lc-links{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 20px;margin-top:12px}
 .lc-links a{padding:10px 0}
 #releases>p,#releases>.kicker,#download-heading{text-align:center;margin-inline:auto}
-@media(max-width:700px){.installs>div:first-child{display:none}.installs{max-width:500px}}
+@media(max-width:700px){.installs{max-width:500px}}
 .button{background:#10583f;color:#ffedbd;border:2px solid #e1ad60;box-shadow:inset 0 0 0 3px #082f2a,inset 0 0 0 4px #b39152;border-radius:10px}
 .button:hover{background:#147352}
 @media(max-width:700px){.installs{grid-template-columns:1fr;gap:14px}}
@@ -123,9 +123,9 @@ footer{flex-wrap:wrap}footer .studio-mark{width:100%;display:flex;justify-conten
 #street-preview p+p{margin-top:1em}
 #street-preview figcaption{text-align:center}
 @media(max-width:600px){.intro .release-link{margin-inline:auto}}
-.latest{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:2rem auto}
+.latest{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:2rem auto}
 .latest figure{grid-area:auto;margin:0}.latest figure img{aspect-ratio:auto;height:auto}
-@media(max-width:820px){.latest{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px}}
+@media(max-width:820px){.latest{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 10px}}
 .score{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:12px}
 .score button{font:600 17px Barlow,sans-serif;padding:0 16px;min-height:46px;border:1px solid #cca961;border-radius:24px;background:#061723e6;color:#ffdc99}
 .score button:hover{background:#0e433e}.score input{accent-color:#efa945;width:90px;height:44px;cursor:pointer}
@@ -135,26 +135,19 @@ footer{flex-wrap:wrap}footer .studio-mark{width:100%;display:flex;justify-conten
 .logo{min-width:44px;min-height:44px}
 summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ffd27b;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){figure a:hover img{transform:none}html{scroll-behavior:auto}}
-#leo{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,340px);align-items:center;gap:5vw;padding-block:44px;padding-inline:max(6vw,calc((100% - 960px)/2));background:radial-gradient(ellipse at 78% 44%,#13423e 0%,#091d27 41%,#081523 78%);border-bottom:1px solid var(--line)}
-#leo video{display:block;width:100%;aspect-ratio:9/16;max-width:clamp(250px,42vh,340px);border:1px solid #dbaf6d;border-radius:14px;background:#06131c;box-shadow:0 16px 45px #03101c88;justify-self:center}
-#leo p{max-width:42ch;color:#d3e1e4;margin-block:12px}
-#leo .actions{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;margin-top:20px}
-#leo button{font:600 19px Barlow;color:var(--g);border:1px solid var(--g);background:transparent;cursor:pointer;border-radius:4px;padding:12px 18px}
-#leo summary{cursor:pointer;padding-block:10px;color:#91decd}
-#leo input{width:100%;font-size:16px}
-#leo small{color:#e9c998}
-:is(#collector-route,#lou-and-benny){padding-block:38px;background:linear-gradient(115deg,#091e2d,#0d3335);border-block:1px solid var(--line)}
-:is(#collector-route,#lou-and-benny) .feature{max-width:1000px;margin:auto}
-:is(#collector-route,#lou-and-benny) p{margin-block:12px}
-:is(#collector-route,#lou-and-benny) .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-:is(#collector-route,#lou-and-benny) .pair img{height:auto;display:block;width:100%;border:1px solid #ac8b50;border-radius:12px}
-:is(#collector-route,#lou-and-benny) .pair a{text-align:center;color:var(--g);font:600 18px/2 Barlow,sans-serif}
-:is(#collector-route,#lou-and-benny) small{color:#a0e6d9}
-@media(max-width:700px){#leo{grid-template-columns:1fr;padding-block:26px;gap:14px}#leo video{grid-row:2;max-width:min(100%,max(250px,34svh))}#leo .actions{margin-top:0}#leo .pitch{display:contents}#leo h2{margin-bottom:0}#leo .lead-in p{margin-bottom:0}#leo .kicker{font-size:14px;letter-spacing:.15em}}
+#lou-and-benny{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,340px);align-items:center;gap:5vw;padding-block:44px;padding-inline:max(6vw,calc((100% - 960px)/2));background:radial-gradient(ellipse at 78% 44%,#13423e 0%,#091d27 41%,#081523 78%);border-bottom:1px solid var(--line)}
+#lou-and-benny video{display:block;width:100%;aspect-ratio:390/844;max-width:clamp(250px,42vh,340px);border:1px solid #dbaf6d;border-radius:14px;background:#06131c;box-shadow:0 16px 45px #03101c88;justify-self:center}
+#lou-and-benny p{max-width:42ch;color:#d3e1e4;margin-block:12px}
+#lou-and-benny .actions{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;margin-top:20px}
+#lou-and-benny button{font:600 19px Barlow;color:var(--g);border:1px solid var(--g);background:transparent;cursor:pointer;border-radius:4px;padding:12px 18px}
+#lou-and-benny summary{cursor:pointer;padding-block:10px;color:#91decd}
+#lou-and-benny input{width:100%;font-size:16px}
+#lou-and-benny small{color:#e9c998}
+@media(max-width:700px){#lou-and-benny{grid-template-columns:1fr;padding-block:26px;gap:14px}#lou-and-benny video{grid-row:2;max-width:min(100%,max(250px,34svh))}#lou-and-benny .actions{margin-top:0}#lou-and-benny .pitch{display:contents}#lou-and-benny h2{margin-bottom:0}#lou-and-benny .lead-in p{margin-bottom:0}#lou-and-benny .kicker{font-size:14px;letter-spacing:.15em}}
 </style>
 </head>
 <body id="top">
-<header><a class="logo" href="#top" aria-label="Legal Crime home"><img style="display:block;width:100%;border-radius:8px" width="42" height="42" src="art/AppIcon05.png" alt="Leo in a red cap"></a><nav><a href="#releases">Downloads</a><a href="journal/?build=06">Journal</a><a href="#gallery">Gallery</a></nav></header>
+<header><a class="logo" href="#top" aria-label="Legal Crime home"><img style="display:block;width:100%;border-radius:8px" width="42" height="42" src="art/AppIcon05.png" alt="Leo in a red cap"></a><nav><a href="#releases">Downloads</a><a href="journal/">Journal</a><a href="#gallery">Gallery</a></nav></header>
 <main>
 <section class="hero">
 <img src="art/Mulberry.jpg" alt="A boss looks down Mulberry Street past festival flags, fire escapes and rooftop water tanks at sunset" fetchpriority="high">
@@ -164,7 +157,7 @@ summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ff
 <div class="year">2027</div>
 <p class="lead">New York, 1927. Two bosses. One neighborhood. Secure a shop, start a racket and get the cash home before your rival does.</p>
 <a class="button" href="#releases">Get Build 06 <span aria-hidden="true">↓</span></a>
-<a class="release-link" href="#leo">▶ Watch Leo’s first deal · 32 seconds</a>
+<a class="release-link" href="#lou-and-benny">▶ Watch Lou and Benny · 16½ seconds</a>
 <div class="score">
 <audio id="theme" src="back-room.mp3" loop preload="metadata"></audio>
 <button id="listen" type="button" aria-controls="theme">♫ Play theme</button>
@@ -173,32 +166,34 @@ summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ff
 </div>
 </div>
 </section>
-<section id="leo" aria-labelledby="leo-title">
+<section id="lou-and-benny" aria-labelledby="preview-title">
 <div class="pitch">
-<div class="lead-in"><div class="kicker">Mac preview &nbsp;◆&nbsp; 32 seconds</div>
-<h2 id="leo-title">Leo’s first deal</h2>
-<p>“The fruit market? Leave it to me, boss.”</p>
-<p>Follow Leo across Mulberry Street to secure $40 a round. Watch for the car that stops to let him through.</p></div>
-<div><div class="actions"><a class="button" download href="art/market/Leos-First-Deal.mp4">Save video ↓</a><button id="send-clip" type="button">Share link ↗</button></div>
-<input hidden readonly aria-label="Link to Leo’s first deal" id="clip-link"><span role="status" id="share-status"></span>
-<p><small>Scripted Mac gameplay with music and on-screen commentary. These 3D streets aren’t in the Build 06 phone downloads.</small></p>
-<p><a class="release-link" href="art/market/Zoom.png">Compare Leo’s close-up and the crew view ↗</a></p>
-<p><a class="release-link" href="#collector-route">Follow the Collector’s route ↓</a></p>
-<details><summary>Read Leo’s lines</summary><p>The fruit market? Leave it to me, boss. One action gets me a word with the owner. Even the traffic stops for me. Nice place you got here. Let’s talk business. Forty bucks a round. How d’you like that? Lou picks up the cash. I head back to the Club. We can spend it once it reaches the Club. So, boss… which corner’s next?</p></details>
-<p><a class="release-link" href="#lou-and-benny">Meet Lou and Benny ↓</a></p>
-<a class="release-link" href="#walkthrough">Watch the Build 06 walkthrough ↓</a></div>
+<div class="lead-in"><div class="kicker">3D Mac preview &nbsp;◆&nbsp; 16½ seconds</div>
+<h2 id="preview-title">Lou and Benny on payday</h2>
+<p>Follow the gold bag as Lou brings the money home. Then watch Benny cross the street and take the corner.</p></div>
+<div><div class="actions"><a class="button" download href="art/market/Lou-and-Benny.mp4">Save video ↓</a><button id="send-clip" type="button">Share link ↗</button></div>
+<input hidden readonly aria-label="Link to Lou and Benny" id="clip-link"><span role="status" id="share-status"></span>
+<p><small>Silent gameplay staged on Mac. The 3D streets and Benny’s hire are still in development. Phone downloads remain on Build 06.</small></p>
+<a class="release-link" href="#gallery">See the latest screenshots ↓</a></div>
 </div>
-<video controls playsinline preload="none" poster="art/market/leo.jpg" src="art/market/Leos-First-Deal.mp4" aria-label="Leo’s first deal. Music and on-screen callouts by Leo."></video>
+<video controls playsinline preload="none" poster="art/market/Lou.png" src="art/market/Lou-and-Benny.mp4" aria-label="Lou delivers the cash and Benny takes the corner"></video>
 </section>
-<a class="other-game" href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="explore-potato-panic-static.svg" width="960" alt="Explore Potato Panic! — Party game with Patel"></a>
-<a class="other-game" href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="explore-hold-my-beer.svg" width="960" alt="Explore Hold My Beer — Backyard stunt challenge"></a>
-<a class="other-game" href="https://calke96861.github.io/Executive-Disorder-Releases/"><img src="explore-executive-disorder.svg" width="960" alt="Explore Executive Disorder — Coming soon"></a>
+<section id="gallery" aria-labelledby="shots">
+<div class="kicker">Little Italy &nbsp;◆&nbsp; Mac screenshots</div>
+<h2 id="shots">On the street</h2>
+<div class="latest">
+<figure><a href="art/market/Lou.png"><img loading="lazy" width="390" height="844" src="art/market/Lou.png" alt="Lou carries a leather satchel past the Social Club"></a><figcaption>Lou DeMarco · Collector</figcaption></figure>
+<figure><a href="art/market/Benny.png"><img loading="lazy" width="390" height="844" src="art/market/Benny.png" alt="Benny in a cream fedora holding his Thompson"></a><figcaption>Benny Porter · Thompson Man</figcaption></figure>
+<figure><a href="art/market/Hire.png"><img loading="lazy" width="390" height="844" src="art/market/Hire.png" alt="Benny’s hiring card shows the cost and cash remaining"></a><figcaption>Social Club · Recruitment</figcaption></figure>
+</div>
+<p>Lou collects automatically. In the Mac preview, once you control two paying shops, you can hire Benny at the Social Club for $150. He can act next round.</p>
+<p><a class="release-link" href="crew/#lineup">Meet the crew ↗</a></p>
+</section>
 <section id="releases" aria-labelledby="download-heading">
 <div class="kicker">EDGS &nbsp;◆&nbsp; 0.1.0 &nbsp; / &nbsp; Build 06</div>
 <h2 id="download-heading">Play Build 06</h2>
 <p>Play upright or turn your phone sideways. Choose <strong>Guided payday</strong> to earn your first $40 with Leo. We’ve tested the game on Mac. Physical phone testing is still ahead.</p>
 <div class="installs">
-<div style="text-align:center"><a href="#game"><img style="max-width:100%" src="art/play06/menu.png" width="270" alt="Main menu in the Mac capture"></a><p>Menu · Mac capture</p></div>
 <div>
 <div class="install" id="install">
 <h3>Start here · Installation</h3>
@@ -211,25 +206,19 @@ summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ff
 <a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.6/LegalCrime2027.apk"><img width="440" src="android-06.svg" alt="Download Build 06 APK for Android · 64.8 MB"></a>
 <a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.6/LegalCrime2027-unsigned.ipa"><img width="440" src="iphone-06.svg" alt="Download Build 06 unsigned IPA for iPhone · 58.6 MB · Signing required"></a>
 </div>
-<div class="lc-links"><a class="release-link" href="#game">How to play</a><a class="release-link" href="crew/?build=06#lineup">Crew profiles</a><a class="release-link" href="journal/?build=06">Journal</a><a class="release-link" href="#gallery">Gallery</a><a class="release-link" href="https://github.com/calke96861/LegalCrime2027-Releases/releases">Releases</a></div>
+<div class="lc-links"><a class="release-link" href="#game">How to play</a><a class="release-link" href="crew/?build=06#lineup">Crew profiles</a><a class="release-link" href="journal/">Journal</a><a class="release-link" href="#gallery">Gallery</a><a class="release-link" href="https://github.com/calke96861/LegalCrime2027-Releases/releases">Releases</a></div>
 </div>
 </div>
 <p><a class="release-link" href="https://github.com/calke96861/LegalCrime2027-Releases/releases/tag/v0.1.0-playtest.6">Release notes and file checksums ↗</a></p>
 </section>
 <section id="game">
 <div class="game-copy">
-<div class="feature">
-<div>
+<div style="max-width:76ch">
 <div class="kicker">Solo strategy &nbsp;◆&nbsp; Build 06</div>
 <h2>Little Italy</h2>
 <p>Face a computer rival. Raid their Social Club from the next block. Five hits win. You can also win by wiping out a crew that can’t afford to rebuild. Choose Beginner, Novice, Advanced or Expert. Secure the corner shops, then decide whether a richer business is worth a police call.</p>
 <p style="margin-top:1em">Choose a family crest and color. Once you have $100 in cash, tap your crest and choose <strong>Hire</strong>. Your recruit can act next round.</p>
 <p style="margin-top:1em">When your third member joins, tap <strong>Crew</strong> to see who can still act. If you need a break, the game saves one match on your device.</p>
-</div><figure><a href="art/play06/wide.png"><img loading="lazy" src="art/play06/wide.png" alt="Little Italy in landscape · Mac capture"></a><figcaption>Little Italy in landscape · Mac capture</figcaption></figure>
-</div>
-<div class="phones"><figure><a href="art/play06/hire.png"><img loading="lazy" src="art/play06/hire.png" width="390" height="844" alt="Sal joins the crew and can act next round"></a><figcaption>Welcome a new recruit</figcaption></figure>
-<figure><a href="art/play06/fruit.png"><img loading="lazy" src="art/play06/fruit.png" width="390" height="844" alt="Fruit market income and investment options"></a><figcaption>Choose a racket</figcaption></figure>
-<figure><a href="art/play06/capo.png"><img loading="lazy" src="art/play06/capo.png" width="390" height="844" alt="Sal’s Capo move and police warning"></a><figcaption>Lead the crew</figcaption></figure>
 </div>
 <div class="game-grid">
 <article><h3><span>Your crew</span>Two actions each</h3><p>Choose Leo or Vince, then tap a highlighted block. Spend an action to move, demand a cut from a shop or attack. Gold dots show actions left. Tap Next to find someone who still has an action.</p></article>
@@ -241,74 +230,9 @@ summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ff
 </div>
 </div>
 </section>
-<section id="collector-route" aria-labelledby="route-title">
-<div class="feature">
-<div><div class="kicker">Mac preview &nbsp;◆&nbsp; Little Italy</div>
-<h2 id="route-title">Follow the money</h2>
-<p>The cinema earns $80 a round. The Collector needs four paydays to bring it to the Social Club. Turn the fruit market into a Collection Center and the trip takes three. Is a faster delivery worth giving up the market’s income?</p>
-<p>In the 3D preview, tap <strong>Cash → My shops</strong>, choose a business or one of your bags, then tap <strong>Route</strong>. Checking the route costs no actions.</p>
-<p><small>Staged on Mac. The route map isn’t in the Build 06 phone downloads.</small></p>
-<p><a class="release-link" href="art/market/Collector.mp4">▶ Watch the route change · 28 seconds, silent</a></p>
-<a class="release-link" href="art/market/in-transit.png">See a delivery in landscape ↗</a></div>
-<div class="pair">
-<a href="art/market/to-club.png"><img loading="lazy" width="390" height="844" src="art/market/to-club.png" alt="The seven-block route from the cinema to the Social Club">Four paydays</a>
-<a href="art/market/to-center.png"><img loading="lazy" width="390" height="844" src="art/market/to-center.png" alt="The six-block route to a closer Collection Center">Three paydays</a>
-</div></div>
-</section>
-<section id="lou-and-benny" aria-labelledby="lou-title">
-<div class="feature">
-<div><div class="kicker">Little Italy &nbsp;◆&nbsp; 3D Mac preview</div>
-<h2 id="lou-title">Two men on payday</h2>
-<p>Look for the gold bag above Lou’s hat. He collects the shop money on his own. Follow his walk back to the Social Club, then watch Benny take the corner.</p>
-<p>Once two shops are paying you, tap the Social Club and choose <strong>Benny</strong>. He costs $150 and joins the action next round. His Thompson hits hardest up close.</p>
-<p><small>Staged on Mac. Build 06 on phones includes automatic collection. The 3D walks and hiring Benny are new in this preview.</small></p>
-<p><a class="release-link" href="art/market/Lou-and-Benny.mp4">▶ Watch the walk · 16½s, silent</a></p>
-<a class="release-link" href="art/market/Hire.png">See Benny’s hiring card ↗</a></div>
-<div class="pair">
-<a href="art/market/Lou.png"><img loading="lazy" width="390" height="844" src="art/market/Lou.png" alt="Lou carries a brown satchel past the Social Club awning">Lou DeMarco</a>
-<a href="art/market/Benny.png"><img loading="lazy" width="390" height="844" src="art/market/Benny.png" alt="Benny in a dark suit and cream fedora holding his Thompson">Benny Porter</a>
-</div></div>
-</section>
-<section id="walkthrough" style="padding-block:36px">
-<div class="feature"><div>
-<div class="kicker">Build 06 &nbsp;◆&nbsp; Recorded on Mac</div>
-<h2>Your first payday</h2>
-<p>Follow the gold rings as Leo secures two shops. Watch the cash arrive, hire a third member at the Social Club and open a racket at the fruit market.</p>
-<p>Skip to 0:51 to hire, 1:11 to resume or 1:24 to invest. This 98-second recording uses scripted taps and the game data from both downloads.</p>
-<p><a class="release-link" href="journal/?build=06#solo06">Read the results from 100 scripted players ↗</a></p>
-</div>
-<video style="display:block;margin:auto;width:min(100%,350px);border:1px solid #ad864f;border-radius:16px;max-height:78vh;background:#071924" controls playsinline preload="none" poster="art/play06/club.png" aria-label="Build 06 gameplay walkthrough with music and tap markers" src="art/play06/payday.mp4"></video></div>
-</section>
-<section id="gallery">
-<div class="kicker">Little Italy &nbsp;◆&nbsp; The starting crew</div>
-<h2>Meet Leo, Vince and Lou</h2>
-<p>Send Leo in close or let Vince cover him from two blocks away. Lou makes the rounds on his own. Look for the gold bag to follow your money home.</p>
-<a href="crew/?build=06#lineup"><img src="art/Crew05.png" style="width:100%;height:auto;display:block;margin:22px auto" loading="lazy" alt="Read the profiles of Leo Bassi, Vince Marzano and Lou DeMarco"></a>
-<p><a class="release-link" href="crew/?build=06#lineup">Browse the character profiles ↗</a></p>
-<div class="feature">
-<div><div class="kicker">Design study &nbsp;◆&nbsp; The family sedan</div>
-<h2>Who’s riding?</h2>
-<p>Eddie “Wheels” Costa has the keys. Pick two passengers, swap seats and see who you recognize at street size. The sedan is a website preview only. <a class="release-link" href="journal/?build=06#solo06">See the latest playtest in our journal ↗</a></p>
-<a class="release-link" href="crew/?build=06">Meet all 11 and try the sedan ↗</a></div>
-<a href="crew/?build=06" aria-label="Try the sedan with Leo and Vince"><img style="display:block;width:100%;height:auto" src="crew/close.png" loading="lazy" alt="Leo in a red cap and Vince in a fedora ride with Eddie"></a>
-</div>
-<div class="feature" id="street-preview">
-<div>
-<div class="kicker">Development journal &nbsp;◆&nbsp; Mac capture</div>
-<h2>Little Italy in motion</h2>
-<p>Follow the elevated train, watch a tugboat pass the piers and find Leo outside the Social Club. This silent 16-second clip shows the game running on Mac at phone size.</p>
-<p><a class="button" href="journal/?build=06#solo06">Read the development journal ↗</a></p>
-</div>
-<video controls playsinline muted preload="metadata" poster="art/play06/club.png" src="art/play06/walkthrough.mp4" aria-label="Train, waterfront and street life in Little Italy, silent" style="margin:auto;width:100%;max-width:350px;border:1px solid #ad864f;border-radius:16px"></video>
-</div>
-<div class="kicker">One continuous map</div><h2>From harbor to sidewalk</h2>
-<p>Start with the two family crests, then follow the shop markers down to Leo and Vince. Tap a view to enlarge it.</p>
-<div class="latest"><figure><a href="art/play06/city.png"><img loading="lazy" src="art/play06/city.png" alt="City · Locate both families"></a><figcaption>City · Locate both families</figcaption></figure>
-<figure><a href="art/play06/district.png"><img loading="lazy" src="art/play06/district.png" alt="District · Compare routes"></a><figcaption>District · Compare routes</figcaption></figure>
-<figure><a href="art/play06/local.png"><img loading="lazy" src="art/play06/local.png" alt="Collectors and a patrol at Local zoom"></a><figcaption>Local · Track the money bags</figcaption></figure>
-<figure><a href="art/play06/street.png"><img loading="lazy" src="art/play06/street.png" alt="Street · Choose a target"></a><figcaption>Street · Choose a target</figcaption></figure>
-</div>
-<p><a class="release-link" href="journal/?build=06#street-details">See the earlier crossing study in the journal ↗</a></p></section>
+<a class="other-game" href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="explore-potato-panic-static.svg" width="960" alt="Explore Potato Panic! — Party game with Patel"></a>
+<a class="other-game" href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="explore-hold-my-beer.svg" width="960" alt="Explore Hold My Beer — Backyard stunt challenge"></a>
+<a class="other-game" href="https://calke96861.github.io/Executive-Disorder-Releases/"><img src="explore-executive-disorder.svg" width="960" alt="Explore Executive Disorder — Coming soon"></a>
 </main>
 <footer><div class="studio-mark"><div class="edgs" style="text-align:center;width:100%;font:14px/1.7 system-ui,sans-serif;"><img loading="lazy" src="art/explosive-designs.png?v=edgs" width="184" height="184" alt="Explosive Designs Game Studio"><br><strong>EXPLOSIVE DESIGNS GAME STUDIO</strong><br><em>Serious about having fun.</em></div></div><p>Legal Crime 2027 is a working title for an independent project unaffiliated with Byte Enchanters.</p><a href="#top">Back to top ↑</a></footer>
 <dialog aria-label="Image viewer">
@@ -316,6 +240,7 @@ summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ff
 <div class="tools"><button aria-label="Previous artwork">←</button><span aria-live="polite"></span><button aria-label="Next artwork">→</button><button aria-label="Close viewer">×</button></div>
 </dialog>
 <script>
+if (['#leo','#walkthrough','#collector-route'].includes(location.hash)) location.replace('#lou-and-benny');
 const music=document.querySelector('#theme'),listen=document.querySelector('#listen'),gain=document.querySelector('#gain');
 function remember(value){try{localStorage.setItem('lc-theme',value)}catch{}}
 function label(){listen.textContent=music.paused?'♫ Play theme':'Ⅱ Pause theme'}
@@ -345,11 +270,11 @@ for(const player of players)player.addEventListener('play',()=>{
   for(const other of players)if(other!==player)other.pause();
 });
 const clipLink=document.querySelector('#clip-link'),shareStatus=document.querySelector('#share-status');
-clipLink.value=new URL('art/market/Leos-First-Deal.mp4',location.href).href;
+clipLink.value=new URL('art/market/Lou-and-Benny.mp4',location.href).href;
 document.querySelector('#send-clip').onclick=async()=>{
   shareStatus.textContent='';
   if(navigator.share){
-    try{await navigator.share({title:'Leo’s first deal · Legal Crime 2027',url:clipLink.value});return}
+    try{await navigator.share({title:'Lou and Benny · Legal Crime 2027',url:clipLink.value});return}
     catch(e){if(e.name==='AbortError')return}
   }
   try{await navigator.clipboard.writeText(clipLink.value);shareStatus.textContent='Video link copied.'}
