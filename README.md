@@ -1,21 +1,16 @@
+<p align="center"><a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="art/Mulberry.jpg" width="100%" alt="Legal Crime 2027"></a></p>
+
+<p align="center"><a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="homepage.svg" width="560" alt="Visit the Legal Crime 2027 homepage"></a></p>
+
+<p align="center">
+<a href="https://calke96861.github.io/Potato-Panic-Releases/"><img width="143" src="games/Potato-Panic-Releases.svg" alt="Potato Panic"></a>
+<a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img width="143" src="games/Hold-My-Beer-Releases.svg" alt="Hold My Beer"></a>
+<a href="https://calke96861.github.io/Executive-Disorder-Releases/"><img width="143" src="games/Executive-Disorder-Releases.svg" alt="Executive Disorder"></a>
+<a href="https://calke96861.github.io/Back-It-Up-Releases/"><img width="143" src="games/Back-It-Up-Releases.svg" alt="Back It Up!"></a>
+<a href="https://calke96861.github.io/Core-Rush-Releases/"><img width="143" src="games/Core-Rush-Releases.svg" alt="Core Rush"></a>
+</p>
+
 <div align="center">
-
-<a href="https://calke96861.github.io/LegalCrime2027-Releases/?build=06"><img src="art/Mulberry.jpg" width="100%" alt="A boss overlooks Little Italy at sunset"></a>
-
-### [▶ Lou and Benny on payday · 16½ seconds](https://calke96861.github.io/LegalCrime2027-Releases/#lou-and-benny)
-
-<a href="art/market/Lou.png"><img src="art/market/Lou.png" width="30%" alt="Lou brings the cash home"></a>
-<a href="art/market/Benny.png"><img src="art/market/Benny.png" width="30%" alt="Benny takes the corner"></a>
-<a href="art/market/Hire.png"><img src="art/market/Hire.png" width="30%" alt="Benny’s Social Club hiring card"></a>
-
-[Share the silent clip](https://calke96861.github.io/LegalCrime2027-Releases/art/market/Lou-and-Benny.mp4)
-
-*Mac development preview with scripted taps. The 3D streets shown here aren’t in the Build 06 phone downloads.*
-
-<p align="center"><a href="https://calke96861.github.io/LegalCrime2027-Releases/?build=06"><img src="visit-game-site-static.svg" width="960" alt="Visit the Legal Crime 2027 website — Preview Little Italy, meet the crew and view the gallery"></a><br>
-<a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="explore-potato-panic-static.svg" width="960" alt="Explore Potato Panic! — Party game with Patel"></a><br>
-<a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="explore-hold-my-beer.svg" width="960" alt="Explore Hold My Beer — All gas, no brakes!"></a><br>
-<a href="https://calke96861.github.io/Executive-Disorder-Releases/"><img src="explore-executive-disorder.svg" width="960" alt="Explore Executive Disorder — Coming soon"></a></p>
 
 <img width="84" src="art/AppIcon05.png" alt="Leo, the game icon">
 
@@ -35,11 +30,23 @@
 <details><summary><b>iPhone · Unsigned IPA and installation guide</b></summary><p>You’ll need iOS 15 or later. Sign the IPA before installing it.</p><ol><li>Save LegalCrime2027-unsigned.ipa to Files.</li><li>Use your existing iOS signing method to sign the file for your device. You can’t install the unsigned file directly.</li><li>Follow your signing provider’s instructions to install. If you don’t have a signing method, wait for a future distribution option.</li></ol></details>
 </div>
 <p align="center"><b>Android APK · 64.8 MB<br>iPhone IPA · 58.6 MB · Unsigned, signing required</b></p>
+
 <p align="center">
-<a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.6/LegalCrime2027.apk"><img width="440" src="android-06.svg" alt="Download Build 06 APK for Android · 64.8 MB"></a><br>
-<a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.6/LegalCrime2027-unsigned.ipa"><img width="440" src="iphone-06.svg" alt="Download Build 06 unsigned IPA for iPhone · 58.6 MB · Signing required"></a>
+<a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.6/LegalCrime2027.apk"><img src="mobile-apk.svg" width="46%" alt="Android APK — Download APK"></a>
+<a href="https://github.com/calke96861/LegalCrime2027-Releases/releases/download/v0.1.0-playtest.6/LegalCrime2027-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="iPhone IPA — Download IPA · Unsigned, signing required"></a><br><b>iPhone IPA is unsigned. Signing required.</b>
 </p>
+
 <p><a href="https://calke96861.github.io/LegalCrime2027-Releases/?build=06#game">How to play</a> · <a href="https://calke96861.github.io/LegalCrime2027-Releases/#gallery">Latest screenshots</a> · <a href="https://github.com/calke96861/LegalCrime2027-Releases/releases">Releases</a></p>
+
+### [▶ Lou and Benny on payday · 16½ seconds](https://calke96861.github.io/LegalCrime2027-Releases/#lou-and-benny)
+
+<a href="art/market/Lou.png"><img src="art/market/Lou.png" width="30%" alt="Lou brings the cash home"></a>
+<a href="art/market/Benny.png"><img src="art/market/Benny.png" width="30%" alt="Benny takes the corner"></a>
+<a href="art/market/Hire.png"><img src="art/market/Hire.png" width="30%" alt="Benny’s Social Club hiring card"></a>
+
+[Share the silent clip](https://calke96861.github.io/LegalCrime2027-Releases/art/market/Lou-and-Benny.mp4)
+
+*Mac development preview with scripted taps. The 3D streets shown here aren’t in the Build 06 phone downloads.*
 
 ## Little Italy, New York · 1927
 
@@ -74,4 +81,4 @@ Legal Crime 2027 is a working title for an independent project unaffiliated with
 
 Website typography uses [Limelight](fonts/limelight-OFL.txt) and [Barlow Condensed](fonts/barlowcondensed-OFL.txt) under the SIL Open Font License.
 
-<p align="center"><img src="art/explosive-designs.png" width="184" height="184" alt="Explosive Designs Game Studio"><br><strong>EXPLOSIVE DESIGNS GAME STUDIO</strong><br><em>Serious about having fun.</em></p>
+<p align="center"><img class="studio-logo" src="art/explosive-designs.png" width="144" alt="Explosive Designs Game Studio"><br><strong>EXPLOSIVE DESIGNS GAME STUDIO</strong><br><em>Serious about having fun.</em></p>
