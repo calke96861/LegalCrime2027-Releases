@@ -48,16 +48,6 @@
 
 <p><a href="https://calke96861.github.io/LegalCrime2027-Releases/?build=06#game">How to play</a> · <a href="https://calke96861.github.io/LegalCrime2027-Releases/#gallery">Latest screenshots</a> · <a href="https://github.com/calke96861/LegalCrime2027-Releases/releases">Releases</a></p>
 
-### [▶ Lou and Benny on payday · 16½ seconds](https://calke96861.github.io/LegalCrime2027-Releases/#lou-and-benny)
-
-<a href="art/market/Lou.png"><img src="art/market/Lou.png" width="30%" alt="Lou brings the cash home"></a>
-<a href="art/market/Benny.png"><img src="art/market/Benny.png" width="30%" alt="Benny takes the corner"></a>
-<a href="art/market/Hire.png"><img src="art/market/Hire.png" width="30%" alt="Benny’s Social Club hiring card"></a>
-
-[Share the silent clip](https://calke96861.github.io/LegalCrime2027-Releases/art/market/Lou-and-Benny.mp4)
-
-*Mac development preview with scripted taps. The 3D streets shown here aren’t in the Build 06 phone downloads.*
-
 ## Little Italy, New York · 1927
 
 **Build 06** · [Read the playtest report](https://calke96861.github.io/LegalCrime2027-Releases/journal/archive.html#solo06)
