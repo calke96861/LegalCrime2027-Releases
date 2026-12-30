@@ -12,6 +12,8 @@
 
 [Compare Leo’s close-up and the crew view](art/market/Zoom.png)
 
+[Follow the Collector’s route · Compare two drop-offs](https://calke96861.github.io/LegalCrime2027-Releases/#collector-route)
+
 *Mac development preview with scripted taps. The 3D streets shown here aren’t in the Build 06 phone downloads.*
 
 <p align="center"><a href="https://calke96861.github.io/LegalCrime2027-Releases/?build=06"><img src="visit-game-site-static.svg" width="960" alt="Visit the Legal Crime 2027 website — Preview Little Italy, meet the crew and view the gallery"></a><br>

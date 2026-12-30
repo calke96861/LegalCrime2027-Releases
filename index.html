@@ -143,6 +143,13 @@ summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ff
 #leo summary{cursor:pointer;padding-block:10px;color:#91decd}
 #leo input{width:100%;font-size:16px}
 #leo small{color:#e9c998}
+#collector-route{padding-block:38px;background:linear-gradient(115deg,#091e2d,#0d3335);border-block:1px solid var(--line)}
+#collector-route .feature{max-width:1000px;margin:auto}
+#collector-route p{margin-block:12px}
+#collector-route .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#collector-route .pair img{height:auto;display:block;width:100%;border:1px solid #ac8b50;border-radius:12px}
+#collector-route .pair a{text-align:center;color:var(--g);font:600 18px/2 Barlow,sans-serif}
+#collector-route small{color:#a0e6d9}
 @media(max-width:700px){#leo{grid-template-columns:1fr;padding-block:26px;gap:14px}#leo video{grid-row:2;max-width:min(100%,max(250px,34svh))}#leo .actions{margin-top:0}#leo .pitch{display:contents}#leo h2{margin-bottom:0}#leo .lead-in p{margin-bottom:0}#leo .kicker{font-size:14px;letter-spacing:.15em}}
 </style>
 </head>
@@ -176,6 +183,7 @@ summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ff
 <input hidden readonly aria-label="Link to Leo’s first deal" id="clip-link"><span role="status" id="share-status"></span>
 <p><small>Scripted Mac gameplay with music and on-screen commentary. These 3D streets aren’t in the Build 06 phone downloads.</small></p>
 <p><a class="release-link" href="art/market/Zoom.png">Compare Leo’s close-up and the crew view ↗</a></p>
+<p><a class="release-link" href="#collector-route">Follow the Collector’s route ↓</a></p>
 <details><summary>Read Leo’s lines</summary><p>The fruit market? Leave it to me, boss. One action gets me a word with the owner. Even the traffic stops for me. Nice place you got here. Let’s talk business. Forty bucks a round. How d’you like that? Lou picks up the cash. I head back to the Club. We can spend it once it reaches the Club. So, boss… which corner’s next?</p></details>
 <a class="release-link" href="#walkthrough">Watch the Build 06 walkthrough ↓</a></div>
 </div>
@@ -231,6 +239,19 @@ summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ff
 <article><h3><span>Police influence</span>Watch a shop</h3><p>From round three, a threatened business can get one turn of protection from extortion. A watch costs a quarter of the next delivery total. Your savings stay untouched.</p></article>
 </div>
 </div>
+</section>
+<section id="collector-route" aria-labelledby="route-title">
+<div class="feature">
+<div><div class="kicker">Mac preview &nbsp;◆&nbsp; Little Italy</div>
+<h2 id="route-title">Follow the money</h2>
+<p>The cinema earns $80 a round. The Collector needs four paydays to bring it to the Social Club. Turn the fruit market into a Collection Center and the trip takes three. Is a faster delivery worth giving up the market’s income?</p>
+<p>In the 3D preview, tap <strong>Cash → My shops</strong>, choose a business or one of your bags, then tap <strong>Route</strong>. Checking the route costs no actions.</p>
+<p><small>Staged Mac screenshots. The route map isn’t in the Build 06 phone downloads.</small></p>
+<a class="release-link" href="art/market/in-transit.png">See a delivery in landscape ↗</a></div>
+<div class="pair">
+<a href="art/market/to-club.png"><img loading="lazy" width="390" height="844" src="art/market/to-club.png" alt="The seven-block route from the cinema to the Social Club">Four paydays</a>
+<a href="art/market/to-center.png"><img loading="lazy" width="390" height="844" src="art/market/to-center.png" alt="The six-block route to a closer Collection Center">Three paydays</a>
+</div></div>
 </section>
 <section id="walkthrough" style="padding-block:36px">
 <div class="feature"><div>
