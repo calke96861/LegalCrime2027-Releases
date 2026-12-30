@@ -2,13 +2,13 @@
 
 <a href="https://calke96861.github.io/LegalCrime2027-Releases/?build=06"><img src="art/Mulberry.jpg" width="100%" alt="A boss overlooks Little Italy at sunset"></a>
 
-### [▶ Lou and Benny on payday · 16½ seconds](https://calke96861.github.io/LegalCrime2027-Releases/#lou-and-benny)
+### [▶ Eddie takes the wheel · 15 seconds](https://calke96861.github.io/LegalCrime2027-Releases/#eddie)
 
-<a href="art/market/Lou.png"><img src="art/market/Lou.png" width="30%" alt="Lou brings the cash home"></a>
-<a href="art/market/Benny.png"><img src="art/market/Benny.png" width="30%" alt="Benny takes the corner"></a>
-<a href="art/market/Hire.png"><img src="art/market/Hire.png" width="30%" alt="Benny’s Social Club hiring card"></a>
+<a href="art/market/Eddie.png"><img src="art/market/Eddie.png" width="30%" alt="Eddie at the market"></a>
+<a href="art/market/Manifest.png"><img src="art/market/Manifest.png" width="30%" alt="Choose two passengers"></a>
+<a href="art/market/Watch.png"><img src="art/market/Watch.png" width="30%" alt="Watch Little Italy"></a>
 
-[Share the silent clip](https://calke96861.github.io/LegalCrime2027-Releases/art/market/Lou-and-Benny.mp4)
+[Share the silent clip](https://calke96861.github.io/LegalCrime2027-Releases/art/market/Ride.mp4)
 
 *Mac development preview with scripted taps. The 3D streets shown here aren’t in the Build 06 phone downloads.*
 
