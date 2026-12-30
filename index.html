@@ -135,15 +135,15 @@ footer{flex-wrap:wrap}footer .studio-mark{width:100%;display:flex;justify-conten
 .logo{min-width:44px;min-height:44px}
 summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ffd27b;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){figure a:hover img{transform:none}html{scroll-behavior:auto}}
-#eddie{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,340px);align-items:center;gap:5vw;padding-block:44px;padding-inline:max(6vw,calc((100% - 960px)/2));background:radial-gradient(ellipse at 78% 44%,#13423e 0%,#091d27 41%,#081523 78%);border-bottom:1px solid var(--line)}
-#eddie video{display:block;width:100%;aspect-ratio:390/844;max-width:clamp(250px,42vh,340px);border:1px solid #dbaf6d;border-radius:14px;background:#06131c;box-shadow:0 16px 45px #03101c88;justify-self:center}
-#eddie p{max-width:42ch;color:#d3e1e4;margin-block:12px}
-#eddie .actions{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;margin-top:20px}
-#eddie button{font:600 19px Barlow;color:var(--g);border:1px solid var(--g);background:transparent;cursor:pointer;border-radius:4px;padding:12px 18px}
-#eddie summary{cursor:pointer;padding-block:10px;color:#91decd}
-#eddie input{width:100%;font-size:16px}
-#eddie small{color:#e9c998}
-@media(max-width:700px){#eddie{grid-template-columns:1fr;padding-block:26px;gap:14px}#eddie video{grid-row:2;max-width:min(100%,max(250px,34svh))}#eddie .actions{margin-top:0}#eddie .pitch{display:contents}#eddie h2{margin-bottom:0}#eddie .lead-in p{margin-bottom:0}#eddie .kicker{font-size:14px;letter-spacing:.15em}}
+#market{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,340px);align-items:center;gap:5vw;padding-block:44px;padding-inline:max(6vw,calc((100% - 960px)/2));background:radial-gradient(ellipse at 78% 44%,#13423e 0%,#091d27 41%,#081523 78%);border-bottom:1px solid var(--line)}
+#market video{display:block;width:100%;aspect-ratio:390/844;max-width:clamp(250px,42vh,340px);border:1px solid #dbaf6d;border-radius:14px;background:#06131c;box-shadow:0 16px 45px #03101c88;justify-self:center}
+#market p{max-width:42ch;color:#d3e1e4;margin-block:12px}
+#market .actions{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;margin-top:20px}
+#market button{font:600 19px Barlow;color:var(--g);border:1px solid var(--g);background:transparent;cursor:pointer;border-radius:4px;padding:12px 18px}
+#market summary{cursor:pointer;padding-block:10px;color:#91decd}
+#market input{width:100%;font-size:16px}
+#market small{color:#e9c998}
+@media(max-width:700px){#market{grid-template-columns:1fr;padding-block:26px;gap:14px}#market video{grid-row:2;max-width:min(100%,max(250px,34svh))}#market .actions{margin-top:0}#market .pitch{display:contents}#market h2{margin-bottom:0}#market .lead-in p{margin-bottom:0}#market .kicker{font-size:14px;letter-spacing:.15em}}
 </style>
 <style>
 nav.edgs-links{--glow:#fac477;display:block;width:min(92%,1160px);margin:clamp(56px,7vw,100px) auto 54px;padding:0;border:0;text-align:left;color:#fff7e8;scroll-margin-top:30px}
@@ -185,7 +185,7 @@ body footer img.studio-logo{display:block;width:144px;height:auto;max-width:100%
 <div class="year">2027</div>
 <p class="lead">New York, 1927. Two bosses. One neighborhood. Secure a shop, start a racket and get the cash home before your rival does.</p>
 <a class="button" href="#releases">Get Build 06 <span aria-hidden="true">↓</span></a>
-<a class="release-link" href="#eddie">▶ Watch Eddie’s first trip · 15 seconds</a>
+<a class="release-link" href="#market">▶ Watch Leo at the market · 10 seconds</a>
 <div class="score">
 <audio id="theme" src="back-room.mp3" loop preload="metadata"></audio>
 <button id="listen" type="button" aria-controls="theme">♫ Play theme</button>
@@ -194,27 +194,27 @@ body footer img.studio-logo{display:block;width:144px;height:auto;max-width:100%
 </div>
 </div>
 </section>
-<section id="eddie" aria-labelledby="preview-title">
+<section id="market" aria-labelledby="preview-title">
 <div class="pitch">
-<div class="lead-in"><div class="kicker">3D Mac preview &nbsp;◆&nbsp; 15 seconds</div>
-<h2 id="preview-title">Eddie takes the wheel</h2>
-<p>Eddie’s got two seats and four blocks to work with. Watch him pick up Leo and Vince for a ride through Little Italy.</p></div>
-<div><div class="actions"><a class="button" download href="art/market/Ride.mp4">Save video ↓</a><button id="send-clip" type="button">Share link ↗</button></div>
-<input hidden readonly aria-label="Link to Eddie’s first trip" id="clip-link"><span role="status" id="share-status"></span>
-<p><small>Silent footage from a staged Mac playtest. The 3D streets and sedan are in private testing. The public phone downloads are still Build 06.</small></p>
+<div class="lead-in"><div class="kicker">3D Mac preview &nbsp;◆&nbsp; 10 seconds</div>
+<h2 id="preview-title">A deal at the fruit market</h2>
+<p>Watch the shopper in teal as Leo approaches the fruit market. Then see what changes when Eddie becomes a Soldier.</p></div>
+<div><div class="actions"><a class="button" download href="art/streets/Market.mp4">Save video ↓</a><button id="send-clip" type="button">Share link ↗</button></div>
+<input hidden readonly aria-label="Link to the fruit market clip" id="clip-link"><span role="status" id="share-status"></span>
+<p><small>Silent footage from a staged Mac playtest. The street reactions and promotion changes are in private testing. The public phone downloads are still Build 06.</small></p>
 <a class="release-link" href="#gallery">See the latest screenshots ↓</a></div>
 </div>
-<video controls playsinline preload="none" poster="art/market/Sedan.png" src="art/market/Ride.mp4" aria-label="Eddie picks up Leo and Vince and drives across Little Italy"></video>
+<video controls playsinline preload="none" poster="art/streets/Market.png" src="art/streets/Market.mp4" aria-label="Leo approaches the fruit market and Eddie earns his Soldier rank"></video>
 </section>
 <section id="gallery" aria-labelledby="shots">
 <div class="kicker">Little Italy &nbsp;◆&nbsp; Mac screenshots</div>
 <h2 id="shots">On the street</h2>
 <div class="latest">
-<figure><a href="art/market/Eddie.png"><img loading="lazy" width="390" height="844" src="art/market/Eddie.png" alt="Eddie waits by the market in a teal cap"></a><figcaption>Eddie Costa · Driver</figcaption></figure>
-<figure><a href="art/market/Manifest.png"><img loading="lazy" width="390" height="844" src="art/market/Manifest.png" alt="Leo and Vince selected with the drop-off points marked"></a><figcaption>Choose a route</figcaption></figure>
-<figure><a href="art/market/Watch.png"><img loading="lazy" width="390" height="844" src="art/market/Watch.png" alt="Watch mode with the Social Club, train tracks and street traffic"></a><figcaption>Watch Little Italy</figcaption></figure>
+<figure><a href="art/streets/Market.png"><img loading="lazy" width="390" height="844" src="art/streets/Market.png" alt="Leo walks past a shopper outside the fruit market"></a><figcaption>The fruit market</figcaption></figure>
+<figure><a href="art/streets/Driver.png"><img loading="lazy" width="390" height="844" src="art/streets/Driver.png" alt="Eddie keeps his driving job and gains one health point"></a><figcaption>Eddie · Soldier and driver</figcaption></figure>
+<figure><a href="art/streets/Wide.png"><img loading="lazy" width="390" height="844" src="art/streets/Wide.png" alt="Dusk over the Social Club and the waterfront"></a><figcaption>Little Italy at dusk</figcaption></figure>
 </div>
-<p>Two paying shops unlock six specialists in the 3D preview. Pick a stop for Eddie or put the orders aside and watch the neighborhood go by.</p>
+<p>In the Mac preview, specialists can earn Soldier rank and keep their jobs. A regular Soldier can still become Capo.</p>
 <p><a class="release-link" href="crew/#lineup">Meet the crew ↗</a></p>
 </section>
 <section id="releases" aria-labelledby="download-heading">
@@ -275,7 +275,8 @@ body footer img.studio-logo{display:block;width:144px;height:auto;max-width:100%
 <div class="tools"><button aria-label="Previous artwork">←</button><span aria-live="polite"></span><button aria-label="Next artwork">→</button><button aria-label="Close viewer">×</button></div>
 </dialog>
 <script>
-if (['#lou-and-benny','#leo','#walkthrough','#collector-route'].includes(location.hash)) location.replace('#eddie');
+if (location.hash==='#eddie') location.replace('journal/archive.html#wheels');
+if (['#lou-and-benny','#leo','#walkthrough','#collector-route'].includes(location.hash)) location.replace('#market');
 const music=document.querySelector('#theme'),listen=document.querySelector('#listen'),gain=document.querySelector('#gain');
 function remember(value){try{localStorage.setItem('lc-theme',value)}catch{}}
 function label(){listen.textContent=music.paused?'♫ Play theme':'Ⅱ Pause theme'}
@@ -305,11 +306,11 @@ for(const player of players)player.addEventListener('play',()=>{
   for(const other of players)if(other!==player)other.pause();
 });
 const clipLink=document.querySelector('#clip-link'),shareStatus=document.querySelector('#share-status');
-clipLink.value=new URL('art/market/Ride.mp4',location.href).href;
+clipLink.value=new URL('art/streets/Market.mp4',location.href).href;
 document.querySelector('#send-clip').onclick=async()=>{
   shareStatus.textContent='';
   if(navigator.share){
-    try{await navigator.share({title:'Eddie’s first trip · Legal Crime 2027',url:clipLink.value});return}
+    try{await navigator.share({title:'A deal at the fruit market · Legal Crime 2027',url:clipLink.value});return}
     catch(e){if(e.name==='AbortError')return}
   }
   try{await navigator.clipboard.writeText(clipLink.value);shareStatus.textContent='Video link copied.'}

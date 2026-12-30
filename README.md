@@ -12,15 +12,15 @@
 
 <div align="center">
 
-### [▶ Eddie takes the wheel · 15 seconds](https://calke96861.github.io/LegalCrime2027-Releases/#eddie)
+### [▶ A deal at the fruit market · 10 seconds](https://calke96861.github.io/LegalCrime2027-Releases/#market)
 
-<a href="art/market/Eddie.png"><img src="art/market/Eddie.png" width="30%" alt="Eddie at the market"></a>
-<a href="art/market/Manifest.png"><img src="art/market/Manifest.png" width="30%" alt="Choose two passengers"></a>
-<a href="art/market/Watch.png"><img src="art/market/Watch.png" width="30%" alt="Watch Little Italy"></a>
+<a href="art/streets/Market.png"><img src="art/streets/Market.png" width="30%" alt="Leo at the fruit market"></a>
+<a href="art/streets/Driver.png"><img src="art/streets/Driver.png" width="30%" alt="Eddie earns Soldier rank"></a>
+<a href="art/streets/Wide.png"><img src="art/streets/Wide.png" width="30%" alt="Little Italy at dusk"></a>
 
-[Share the silent clip](https://calke96861.github.io/LegalCrime2027-Releases/art/market/Ride.mp4)
+[Share the silent clip](https://calke96861.github.io/LegalCrime2027-Releases/art/streets/Market.mp4)
 
-*Mac development preview with scripted taps. The 3D streets shown here aren’t in the Build 06 phone downloads.*
+*Staged gameplay recorded on Mac. The 3D streets shown here aren’t in the Build 06 phone downloads.*
 
 <img width="84" src="art/AppIcon05.png" alt="Leo, the game icon">
 
