@@ -12,9 +12,9 @@ We’re testing Build 09. Downloads for iPhone and Android are paused.
 
 [Watch the 10-second street preview](https://calke96861.github.io/LegalCrime2027-Releases/#market) · [Meet the crew](https://calke96861.github.io/LegalCrime2027-Releases/crew/#lineup) · [Development journal](https://calke96861.github.io/LegalCrime2027-Releases/journal/)
 
-Build 08 brings 3D streets, six hireable specialists and a family sedan to Little Italy. The clip was staged on Mac.
+Build 09 adds longer blocks and crew wages. The street preview was staged on Mac.
 
-[Build 08 test report](https://calke96861.github.io/LegalCrime2027-Releases/journal/#solo08) · [Match results](art/play08/matches.csv)
+[Previous Build 08 test report](https://calke96861.github.io/LegalCrime2027-Releases/journal/#solo08) · [Match results](art/play08/matches.csv)
 
 ---
 

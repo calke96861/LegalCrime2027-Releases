@@ -180,29 +180,29 @@ footer .studio-end em{font:italic 500 14px/1.45 system-ui,sans-serif;color:inher
 <section id="releases" aria-labelledby="download-heading">
 <div class="kicker">iPhone &nbsp;◆&nbsp; Android</div>
 <h2 id="download-heading">Coming soon</h2>
-<p><strong>Still testing.</strong> We’ve paused phone downloads while we work on Build 09. The preview below shows Build 08 on Mac.</p>
+<p><strong>Still testing.</strong> We’ve paused phone downloads while we work on Build 09. The preview shows the game running on Mac.</p>
 </section>
 <section id="market" aria-labelledby="preview-title">
 <div class="pitch">
-<div class="lead-in"><div class="kicker">Build 08 &nbsp;◆&nbsp; 10 seconds</div>
+<div class="lead-in"><div class="kicker">Build 09 &nbsp;◆&nbsp; 10 seconds</div>
 <h2 id="preview-title">A deal at the fruit market</h2>
 <p>Watch the shopper in teal as Leo approaches the fruit market.</p><p><small>Staged gameplay recorded on Mac · Silent</small></p>
-<div class="actions"><a class="button" download href="art/streets/Crossing.mp4">Save video ↓</a><button id="send-clip" type="button">Share link ↗</button></div>
+<div class="actions"><a class="button" download href="art/streets/Street09.mp4">Save video ↓</a><button id="send-clip" type="button">Share link ↗</button></div>
 <input hidden readonly aria-label="Link to the fruit market clip" id="clip-link"><span role="status" id="share-status"></span>
 
 <a class="release-link" style="display:inline-block;margin-top:14px;padding-bottom:6px" href="journal/#gallery">View screenshots in the journal ↗</a></div>
 </div>
-<video controls playsinline preload="none" poster="art/streets/Crossing.png" src="art/streets/Crossing.mp4" aria-label="Leo approaches the fruit market"></video>
+<video controls playsinline preload="none" poster="art/streets/Street09.png" src="art/streets/Street09.mp4" aria-label="Leo approaches the fruit market"></video>
 </section>
 <section id="game">
 <div class="game-copy">
 <div style="max-width:76ch">
-<div class="kicker">Solo strategy &nbsp;◆&nbsp; Build 08</div>
+<div class="kicker">Solo strategy &nbsp;◆&nbsp; Build 09</div>
 <h2>Little Italy</h2>
-<p>Face a computer rival. Raid their Social Club from the next block. Bring its five health points down to zero. You can also win by wiping out a crew that can’t afford to rebuild. Choose Beginner, Novice, Advanced or Expert. Secure the corner shops, then decide whether a richer business is worth a police call.</p>
+<p>Face a computer rival. Raid their Social Club from the next block. Bring its five health points down to zero. You can also win if your rival can’t replace a fallen crew or misses payroll three times in a row. Choose Beginner, Novice, Advanced or Expert. Secure the corner shops, then decide whether a richer business is worth a police call.</p>
 </div>
 <div class="game-grid">
-<article><h3><span>Your crew</span>Two actions each</h3><p>Choose Leo or Vince, then tap a highlighted block. Spend an action to move, demand a cut from a shop or attack. Tap Next to find a ready member. Two paying shops unlock six specialists at your Social Club, including Eddie and his sedan.</p></article>
+<article><h3><span>Your crew</span>Two actions each</h3><p>Choose Leo or Vince, then tap a highlighted block. Spend an action to move, demand a cut from a shop or attack. Tap Next to find a ready member. Two paying shops unlock six specialists at your Social Club, including Eddie and his sedan. Leo and Vince start free. New hires earn $5 per payday, or $10 for a specialist.</p></article>
 <article><h3><span>Your income</span>Pick a racket</h3><p>Tap Cash, then My shops. Run numbers at the deli or host a card game at the cinema. Every investment costs cash and draws more police attention.</p></article>
 <article><h3><span>Your territory</span>Protect the payday</h3><p>Collectors move automatically. Tap a gold bag to check its route, guard a delivery or intercept a rival’s cash. Each family can turn one shop into a Collection Center. Collectors take the shortest route to the Center or Club. That shop stops earning.</p></article>
 </div>
@@ -253,7 +253,7 @@ for(const player of players)player.addEventListener('play',()=>{
   for(const other of players)if(other!==player)other.pause();
 });
 const clipLink=document.querySelector('#clip-link'),shareStatus=document.querySelector('#share-status');
-clipLink.value=new URL('art/streets/Crossing.mp4',location.href).href;
+clipLink.value=new URL('art/streets/Street09.mp4',location.href).href;
 document.querySelector('#send-clip').onclick=async()=>{
   shareStatus.textContent='';
   if(navigator.share){
