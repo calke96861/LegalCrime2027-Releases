@@ -4,7 +4,7 @@
 
 ---
 
-![Explosive Designs Game Studio](https://raw.githubusercontent.com/calke96861/LegalCrime2027-Releases/main/art/explosive-designs.png)
+![Explosive Designs Game Studio](https://raw.githubusercontent.com/calke96861/FriendOfOurs-Releases/main/art/explosive-designs.png)
 
 **EXPLOSIVE DESIGNS GAME STUDIO** · EDGS
 
