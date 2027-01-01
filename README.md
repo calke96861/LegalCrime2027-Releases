@@ -14,7 +14,7 @@ iPhone and Android downloads are paused while we test. [Explore the Little Italy
 
 [Watch the 10-second street preview](https://calke96861.github.io/FriendOfOurs-Releases/#market) · [Meet the crew](https://calke96861.github.io/FriendOfOurs-Releases/crew/#lineup) · [Development journal](https://calke96861.github.io/FriendOfOurs-Releases/journal/)
 
-The city study above covers part of a 28-block reconstruction of Little Italy in 1928. We’ve mapped 642 properties and linked 182 to historical records. [View the full map](art/city/Blocks.png) · [Visit Hester Street](art/city/Hester.png)
+The city study above covers part of a 28-block reconstruction of Little Italy in 1928. We’ve mapped 642 properties and linked 192 to historical records. [View the full map](art/city/Blocks.png) · [Visit Hester Street](art/city/Hester.png)
 
 The street video shows an earlier prototype, Build 09, staged on Mac. The city study is separate from that build.
 
