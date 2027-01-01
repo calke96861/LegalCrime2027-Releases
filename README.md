@@ -1,14 +1,16 @@
-# Legal Crime 2027
+# Friend of Ours
 
-Run a crew in Little Italy, 1927. Take over shops, get your cash home and bring down a rival Social Club in this turn-based solo game.
+**1920s Mob Strategy** · *Nobody saw nothin’.*
+
+Run a crew in Little Italy during Prohibition. Collect from shops, protect the payday and challenge a rival boss in this single-player turn-based strategy game.
 
 **Coming soon · Still testing**
 
-We’re testing Build 09. Downloads for iPhone and Android are paused.
+iPhone and Android downloads are paused while we test. [Read about the new name and our plans for Little Italy](https://calke96861.github.io/LegalCrime2027-Releases/journal/#family).
 
 [Visit the website](https://calke96861.github.io/LegalCrime2027-Releases/) · [How to play](https://calke96861.github.io/LegalCrime2027-Releases/#game)
 
-<p align="center"><a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="art/Mulberry.jpg" width="100%" alt="Legal Crime 2027"></a></p>
+<p align="center"><a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="art/Mulberry.jpg" width="100%" alt="A boss overlooking Mulberry Street at sunset"></a></p>
 
 [Watch the 10-second street preview](https://calke96861.github.io/LegalCrime2027-Releases/#market) · [Meet the crew](https://calke96861.github.io/LegalCrime2027-Releases/crew/#lineup) · [Development journal](https://calke96861.github.io/LegalCrime2027-Releases/journal/)
 
@@ -18,7 +20,7 @@ Build 09 adds longer blocks and crew wages. The street preview was staged on Mac
 
 ---
 
-Legal Crime 2027 is a working title for an independent project unaffiliated with Byte Enchanters.
+Friend of Ours is an independent project unaffiliated with Byte Enchanters.
 
 Website typography uses [Limelight](fonts/limelight-OFL.txt) and [Barlow Condensed](fonts/barlowcondensed-OFL.txt) under the SIL Open Font License.
 

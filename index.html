@@ -6,9 +6,9 @@
 <meta name="theme-color" content="#081523">
 <link rel="icon" type="image/png" href="art/AppIcon05.png">
 <link rel="apple-touch-icon" href="art/AppIcon05.png">
-<title>Legal Crime 2027 — Little Italy · Coming soon</title>
-<meta name="description" content="Challenge a rival boss in Little Italy. Preview a turn-based strategy game for Android and iPhone. Meet the crew and explore the streets of 1927 New York.">
-<meta property="og:title" content="Legal Crime 2027 · Coming soon">
+<title>Friend of Ours — Little Italy · Coming soon</title>
+<meta name="description" content="Run a crew in Little Italy during Prohibition. Watch a Mac preview of Friend of Ours, a single-player turn-based strategy game coming to iPhone and Android.">
+<meta property="og:title" content="Friend of Ours · Coming soon">
 <meta property="og:image" content="https://calke96861.github.io/LegalCrime2027-Releases/art/Mulberry.jpg">
 <meta property="og:type" content="website">
 <link rel="preload" href="fonts/Limelight-Regular.ttf" as="font" type="font/ttf" crossorigin>
@@ -27,13 +27,13 @@ nav a,.kicker,.button,figcaption{font:600 16px/1.3 Barlow,system-ui,sans-serif;l
 nav a{padding-block:15px}nav a:hover,footer a:hover{color:var(--g)}
 .hero{position:relative;justify-content:flex-end;isolation:isolate;display:flex;align-items:center;min-height:clamp(575px,54vw,940px);border-bottom:1px solid var(--line)}
 .hero img,.hero:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.hero:after{content:"";background:linear-gradient(270deg,#061320f7,rgba(6,19,32,.73) 30%,transparent 57%),linear-gradient(0deg,#08152398,transparent 30%);z-index:-1}
+.hero:after{content:"";background:linear-gradient(270deg,#061320f7,rgba(6,19,32,.80) 34%,rgba(6,19,32,.56) 46%,transparent 66%),linear-gradient(0deg,#08152398,transparent 30%);z-index:-1}
 .intro{padding-block:50px;width:40vw;max-width:600px}
 .kicker{color:var(--g);letter-spacing:.23em}
 h1,h2{font:400 1em Limelight,Georgia,serif}
-h1{font-size:clamp(68px,8.1vw,142px);line-height:.94;letter-spacing:-.055em;text-shadow:0 4px 24px #08152388;margin:26px 0 22px}
-h1 span{display:block}
-.year{display:flex;align-items:center;gap:16px;font:400 clamp(24px,2.4vw,40px) Limelight,Georgia;letter-spacing:.27em;color:var(--g);width:70%}
+h1{font-size:min(7.5vw,111px);line-height:.94;letter-spacing:-.055em;text-shadow:0 4px 24px #08152388;margin:26px 0 22px}
+h1 span{display:block;white-space:nowrap}h1 i{font-style:normal;font-size:.49em;vertical-align:.36em;color:var(--g)}
+.year{display:flex;align-items:center;gap:16px;font:400 clamp(17px,1.55vw,24px) Limelight,Georgia;letter-spacing:.025em;color:var(--g);width:min(100%,22em)}
 .year:before,.year:after{content:"";height:3px;flex:1;border-block:1px solid}
 .lead{margin:24px 0 28px;max-width:37ch;font-size:clamp(16px,1.34vw,22px);text-wrap:pretty}
 .button{display:inline-flex;align-items:center;justify-content:center;background:var(--g);color:#10202e;padding:16px 24px;border-radius:4px;gap:20px}
@@ -133,6 +133,8 @@ summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ff
 #market input{width:100%;font-size:16px}
 #market small{color:#e9c998}
 @media(max-width:700px){#market{grid-template-columns:1fr;padding-block:26px;gap:14px}#market video{grid-row:2;max-width:min(100%,max(250px,34svh))}#market .actions{margin-top:0}#market .pitch{display:contents}#market h2{margin-bottom:0}#market .lead-in p{margin-bottom:0}#market .kicker{font-size:14px;letter-spacing:.15em}}
+@media(max-width:900px){.intro .kicker{font-size:13px;letter-spacing:.12em}}
+@media(max-width:360px){.intro .button{padding-inline:14px;font-size:14px}}
 </style>
 <style>
 
@@ -164,10 +166,10 @@ footer .studio-end em{font:italic 500 14px/1.45 system-ui,sans-serif;color:inher
 <section class="hero">
 <img src="art/Mulberry.jpg" alt="A boss looks down Mulberry Street past festival flags, fire escapes and rooftop water tanks at sunset" fetchpriority="high">
 <div class="intro">
-<div class="kicker">Coming soon &nbsp;◆&nbsp; Still testing</div>
-<h1>LEGAL <span>CRIME</span></h1>
-<div class="year">2027</div>
-<p class="lead">New York, 1927. Two bosses. One neighborhood. Secure a shop, start a racket and get the cash home before your rival does.</p>
+<div class="kicker">1920s Mob Strategy &nbsp;◆&nbsp; Coming soon</div>
+<h1>FRIEND <span><i>OF</i> OURS</span></h1>
+<div class="year">Nobody saw nothin’.</div>
+<p class="lead">Little Italy, Prohibition-era New York. Run a crew, take a cut from the local shops and get the money home before a rival gets to it.</p>
 <a class="button" href="#market">▶ Watch the street preview</a>
 <div class="score">
 <audio id="theme" src="back-room.mp3" loop preload="metadata"></audio>
@@ -180,7 +182,7 @@ footer .studio-end em{font:italic 500 14px/1.45 system-ui,sans-serif;color:inher
 <section id="releases" aria-labelledby="download-heading">
 <div class="kicker">iPhone &nbsp;◆&nbsp; Android</div>
 <h2 id="download-heading">Coming soon</h2>
-<p><strong>Still testing.</strong> We’ve paused phone downloads while we work on Build 09. The preview shows the game running on Mac.</p>
+<p><strong>Still testing.</strong> Phone downloads are paused. The Mac preview shows Build 09. <a style="text-decoration:underline" href="journal/#family">See what we’re planning next</a>.</p>
 </section>
 <section id="market" aria-labelledby="preview-title">
 <div class="pitch">
@@ -219,7 +221,7 @@ footer .studio-end em{font:italic 500 14px/1.45 system-ui,sans-serif;color:inher
 <a class="edgs-game" href="https://calke96861.github.io/Core-Rush-Releases/">Core Rush</a>
 
 </nav>
-<footer><p>Legal Crime 2027 is a working title for an independent project unaffiliated with Byte Enchanters.</p><a href="#top">Back to top ↑</a><div class="studio-end"><a class="studio-sign" href="#" aria-label="Explosive Designs Game Studio, back to top"><img src="art/explosive-designs.png" alt="" width="48" height="48"><span class="studio-type">Explosive Designs<span>Game Studio</span></span></a><em>Serious about having fun.</em></div></footer>
+<footer><p>Friend of Ours is an independent project unaffiliated with Byte Enchanters.</p><a href="#top">Back to top ↑</a><div class="studio-end"><a class="studio-sign" href="#" aria-label="Explosive Designs Game Studio, back to top"><img src="art/explosive-designs.png" alt="" width="48" height="48"><span class="studio-type">Explosive Designs<span>Game Studio</span></span></a><em>Serious about having fun.</em></div></footer>
 <script>
 if (location.hash==='#eddie') location.replace('journal/archive.html#wheels');
 if (location.hash==='#gallery') location.replace('journal/#gallery');
@@ -257,7 +259,7 @@ clipLink.value=new URL('art/streets/Street09.mp4',location.href).href;
 document.querySelector('#send-clip').onclick=async()=>{
   shareStatus.textContent='';
   if(navigator.share){
-    try{await navigator.share({title:'A deal at the fruit market · Legal Crime 2027',url:clipLink.value});return}
+    try{await navigator.share({title:'A deal at the fruit market · Friend of Ours',url:clipLink.value});return}
     catch(e){if(e.name==='AbortError')return}
   }
   try{await navigator.clipboard.writeText(clipLink.value);shareStatus.textContent='Video link copied.'}

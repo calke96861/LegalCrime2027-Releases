@@ -1,4 +1,4 @@
-# [Game title] · [Version / build]
+# Friend of Ours · [Version / build]
 
 [Describe the changes and known issues. Include verified downloads, signing status and test platforms. Use current screenshots.]
 
