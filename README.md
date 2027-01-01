@@ -6,15 +6,17 @@ Run a crew in Little Italy during Prohibition. Collect from shops, protect the p
 
 **Coming soon · Still testing**
 
-iPhone and Android downloads are paused while we test. [Read about the new name and our plans for Little Italy](https://calke96861.github.io/LegalCrime2027-Releases/journal/#family).
+iPhone and Android downloads are paused while we test. [Explore the Little Italy reconstruction](https://calke96861.github.io/LegalCrime2027-Releases/journal/#family).
 
 [Visit the website](https://calke96861.github.io/LegalCrime2027-Releases/) · [How to play](https://calke96861.github.io/LegalCrime2027-Releases/#game)
 
-<p align="center"><a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="art/Mulberry.jpg" width="100%" alt="A boss overlooking Mulberry Street at sunset"></a></p>
+<p align="center"><a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="art/city/Grand.jpg" width="100%" alt="Grand Street rooftops in the Mac city study"></a></p>
 
 [Watch the 10-second street preview](https://calke96861.github.io/LegalCrime2027-Releases/#market) · [Meet the crew](https://calke96861.github.io/LegalCrime2027-Releases/crew/#lineup) · [Development journal](https://calke96861.github.io/LegalCrime2027-Releases/journal/)
 
-Build 09 adds longer blocks and crew wages. The street preview was staged on Mac.
+The city study above covers part of a 28-block reconstruction of Little Italy in 1928. We’ve mapped 642 properties and linked 158 to historical records. [View the full map](art/city/Blocks.png) · [Visit Hester Street](art/city/Hester.png)
+
+The street video shows an earlier prototype, Build 09, staged on Mac. The city study is separate from that build.
 
 [Previous Build 08 test report](https://calke96861.github.io/LegalCrime2027-Releases/journal/#solo08) · [Match results](art/play08/matches.csv)
 

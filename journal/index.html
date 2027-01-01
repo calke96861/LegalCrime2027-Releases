@@ -7,9 +7,9 @@
 <link rel="icon" type="image/png" href="../art/AppIcon05.png">
 <link rel="apple-touch-icon" href="../art/AppIcon05.png">
 <title>Building Little Italy · Friend of Ours development journal</title>
-<meta name="description" content="Inside Friend of Ours, from the streets of Little Italy to the first conversation behind a shop counter.">
+<meta name="description" content="Follow the reconstruction of 28 Little Italy blocks for Friend of Ours, from the 1928 street plan to the shops along Hester.">
 <meta property="og:title" content="Building Little Italy · Friend of Ours">
-<meta property="og:image" content="https://calke96861.github.io/LegalCrime2027-Releases/art/streets/Street09.png">
+<meta property="og:image" content="https://calke96861.github.io/LegalCrime2027-Releases/art/city/Grand.jpg">
 <meta property="og:type" content="article">
 <link rel="preload" href="../fonts/Limelight-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preload" href="../fonts/BarlowCondensed-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
@@ -49,7 +49,7 @@ nav a:hover,.contents a:hover,footer a:hover{color:var(--gold)}
 .entry{padding-block:clamp(36px,5vw,80px);border-bottom:1px solid var(--hair);scroll-margin:12px}
 .meta{flex-wrap:wrap;gap:.3rem 1rem;margin-bottom:1rem;color:var(--mint)}
 .meta span{border-left:1px solid var(--hair);padding-left:1rem}
-.entry p{margin-top:1rem}
+.entry p{margin-top:1rem}.entry figure,.entry p+h2{margin-top:2rem}
 .quartet,.pair,.trio,.archive,.split{display:grid;gap:clamp(12px,1.6vw,24px);margin-top:1.6rem}
 .quartet{grid-template-columns:repeat(4,1fr)}
 .pair{grid-template-columns:repeat(2,1fr)}
@@ -129,20 +129,18 @@ button{color:var(--gold);background:#112638;border:1px solid var(--hair);font-si
       <h1>Building<br> Little Italy</h1>
       <p class="intro">A new name for the game we started as Legal Crime 2027.</p>
     </div>
-    <div class="pair">
-      <img style="width:100%" src="../art/streets/Street09.png" alt="Leo at the fruit market">
-      <img style="width:100%" src="../art/streets/Blocks09.png" alt="The longer blocks beside the elevated train">
-    </div>
+    <figure><a href="../art/city/Grand.jpg"><img src="../art/city/Grand.jpg" alt="Brick tenements around Grand Street in the Mac city study"></a><figcaption>Grand Street area · Mac city study</figcaption></figure>
   </div>
   <article class="entry" id="family">
-    <div class="meta"><span>Design notes · Looking ahead</span></div>
-    <h2>Who gets to be a friend of ours?</h2>
-    <p>You introduce an associate as “a friend of mine.” After he earns his place in the family, you call him “a friend of ours.” We want you to remember the job that earned him that introduction.</p>
-    <h2>One shop, two visits</h2>
-    <p>The shopkeeper looks you in the eye. “It’s been a slow week.” Ask politely for your cut, press him for payment, make a threat or break something in the shop. You can walk away at any point. We want you to see his expression change before you decide how far to go.</p>
-    <p>Now come back a week later. Does he greet you by name or glance at the door? That second visit is how we’ll test whether your choices feel like they matter.</p>
-    <p>On the map, we’re studying 28 blocks of Little Italy. At 188 Hester, a four-story building faced the street and a five-story tenement stood across the yard. That’s the kind of detail we’re tracing in the <a href="https://twobridges.org/wp-content/uploads/chinatown-little-italyhd-nrn-final.pdf#page=35">district inventory ↗</a>.</p>
-    <p>These scenes and the historical map are development studies. The screenshots above show the earlier Mac prototype.</p>
+    <div class="meta"><span>City journal · 1928 reconstruction</span></div>
+    <h2>Twenty-eight blocks, one neighborhood</h2>
+    <p>We started with the streets. Then we traced 642 properties and found that a single address could hide two buildings. We’ve linked 158 properties to historical records so far. These are views from our working Mac model. The phone game is still in development.</p>
+    <figure><a href="../art/city/Blocks.png"><img src="../art/city/Blocks.png" alt="Overview of all 28 blocks with estimated buildings marked in amber"></a><figcaption>Full map · Tap any image to open it</figcaption></figure>
+    <p>Blue marks modern outlines associated with buildings dated to 1928 or earlier. Amber marks estimates. Mint marks buildings modeled from plans. Even a surviving building may have changed since 1928.</p>
+    <h2>Behind the shops on Hester</h2>
+    <p>At 188 Hester, the four-story building on the street had a taller neighbor hidden across the yard. The five-story rear tenement now has its own place in the model. We found the same arrangement on Baxter Street, with different heights. <a href="https://twobridges.org/wp-content/uploads/chinatown-little-italyhd-nrn-final.pdf#page=35">Read the district inventory ↗</a></p>
+    <figure><a href="../art/city/Hester.png"><img loading="lazy" src="../art/city/Hester.png" alt="Street study at 163 Hester with striped awnings, fire escapes, cars and pedestrians"></a><figcaption>163 Hester · Street study on Mac · Shop signs are illustrative</figcaption></figure>
+    <p>Some addresses are still open questions. The corner building at 38 Elizabeth dates to 1929. Until we find a record of what stood there a year earlier, its outline stays amber.</p>
   </article>
   <article class="entry" id="market">
     <div class="meta"><span>Build 09 · Still testing</span></div>

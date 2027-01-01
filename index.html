@@ -9,7 +9,7 @@
 <title>Friend of Ours — Little Italy · Coming soon</title>
 <meta name="description" content="Run a crew in Little Italy during Prohibition. Watch a Mac preview of Friend of Ours, a single-player turn-based strategy game coming to iPhone and Android.">
 <meta property="og:title" content="Friend of Ours · Coming soon">
-<meta property="og:image" content="https://calke96861.github.io/LegalCrime2027-Releases/art/Mulberry.jpg">
+<meta property="og:image" content="https://calke96861.github.io/LegalCrime2027-Releases/art/city/Grand.jpg">
 <meta property="og:type" content="website">
 <link rel="preload" href="fonts/Limelight-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preload" href="fonts/BarlowCondensed-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
@@ -159,6 +159,11 @@ footer .studio-end{display:flex;align-items:center;flex-direction:column;gap:7px
 footer .studio-end em{font:italic 500 14px/1.45 system-ui,sans-serif;color:inherit;letter-spacing:normal;text-transform:none}
 @media(max-width:480px){header a.studio-sign img{width:40px;height:40px}header a.studio-sign{gap:8px}header a.studio-sign .studio-type{font-size:18px}header a.studio-sign .studio-type span{font-size:9px}}
 @media(max-width:650px){body header{flex-direction:column;gap:2px;padding-top:12px}body header nav{justify-content:center;flex-wrap:wrap}}
+#city{padding-block:clamp(36px,5vw,80px);display:grid;grid-template-columns:1.45fr 1fr;align-items:center;gap:4vw;border-bottom:1px solid var(--line);background:#091a25}
+#city img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
+#city h2{text-wrap:balance}#city p{max-width:44ch;margin-bottom:18px;color:#d1dce4}
+#city figcaption{font-size:14px;color:var(--g);margin-top:10px}
+@media(max-width:780px){#city{grid-template-columns:1fr;gap:24px}#city div{grid-row:1}}
 </style></head>
 <body id="top">
 <header><a class="studio-sign" href="#top" aria-label="Explosive Designs Game Studio, back to top"><img src="art/explosive-designs.png" alt="" width="48" height="48"><span class="studio-type">Explosive Designs<span>Game Studio</span></span></a><nav><a href="#releases">Status</a><a href="journal/">Journal</a><a href="crew/">Crew</a></nav></header>
@@ -170,7 +175,7 @@ footer .studio-end em{font:italic 500 14px/1.45 system-ui,sans-serif;color:inher
 <h1>FRIEND <span><i>OF</i> OURS</span></h1>
 <div class="year">Nobody saw nothin’.</div>
 <p class="lead">Little Italy, Prohibition-era New York. Run a crew, take a cut from the local shops and get the money home before a rival gets to it.</p>
-<a class="button" href="#market">▶ Watch the street preview</a>
+<a class="button" href="#city">Explore Little Italy ↓</a>
 <div class="score">
 <audio id="theme" src="back-room.mp3" loop preload="metadata"></audio>
 <button id="listen" type="button" aria-controls="theme">♫ Play theme</button>
@@ -179,16 +184,25 @@ footer .studio-end em{font:italic 500 14px/1.45 system-ui,sans-serif;color:inher
 </div>
 </div>
 </section>
+<section id="city" aria-labelledby="city-title">
+<figure><a href="art/city/Grand.jpg"><img src="art/city/Grand.jpg" width="1440" height="900" alt="View across brick rooftops, long blocks and interior yards near Grand Street"></a>
+<figcaption>Grand Street area · 3D study on Mac</figcaption></figure>
+<div><div class="kicker">New York &nbsp;◆&nbsp; 1928</div>
+<h2 id="city-title">28 blocks of Little Italy</h2>
+<p>Look between the rooftops. Behind some storefronts, a narrow yard leads to a second building. We’re tracing those hidden spaces as we rebuild the neighborhood for <em>Friend of Ours</em>.</p>
+<p>Our working map covers 642 properties. We’ve linked 158 of them to historical records.</p>
+<a class="release-link" href="journal/#family">See the full map and street views ↗</a></div>
+</section>
 <section id="releases" aria-labelledby="download-heading">
 <div class="kicker">iPhone &nbsp;◆&nbsp; Android</div>
 <h2 id="download-heading">Coming soon</h2>
-<p><strong>Still testing.</strong> Phone downloads are paused. The Mac preview shows Build 09. <a style="text-decoration:underline" href="journal/#family">See what we’re planning next</a>.</p>
+<p><strong>Still testing.</strong> Phone downloads are paused. The clip below shows an earlier Mac prototype. <a style="text-decoration:underline" href="journal/#family">Read the city journal</a>.</p>
 </section>
 <section id="market" aria-labelledby="preview-title">
 <div class="pitch">
-<div class="lead-in"><div class="kicker">Build 09 &nbsp;◆&nbsp; 10 seconds</div>
+<div class="lead-in"><div class="kicker">Earlier prototype &nbsp;◆&nbsp; Build 09</div>
 <h2 id="preview-title">A deal at the fruit market</h2>
-<p>Watch the shopper in teal as Leo approaches the fruit market.</p><p><small>Staged gameplay recorded on Mac · Silent</small></p>
+<p>Watch the shopper in teal as Leo approaches the fruit market.</p><p><small>Staged on Mac · 10 seconds · Silent</small></p>
 <div class="actions"><a class="button" download href="art/streets/Street09.mp4">Save video ↓</a><button id="send-clip" type="button">Share link ↗</button></div>
 <input hidden readonly aria-label="Link to the fruit market clip" id="clip-link"><span role="status" id="share-status"></span>
 
